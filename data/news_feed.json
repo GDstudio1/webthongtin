@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 17:09:56",
+  "updated_at": "2026-12-19 17:19:15",
   "items": [
     {
       "category": "Công nghệ",
@@ -102,68 +102,80 @@
     },
     {
       "category": "Công nghệ",
-      "title": "Cybersecurity leaders are not alright",
+      "title": "Lãnh đạo an ninh mạng không ổn",
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "source": "TechCrunch",
       "lang": "en",
       "published": "2026-12-19T09:45+07:00",
-      "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "excerpt": "Sự gia tăng lớn trong các cuộc tấn công mạng do AI điều khiển khiến các CISO phải chú ý, cảnh giác và lo lắng về khả năng chống lại tội phạm mạng và những kẻ tấn công chính phủ của họ. Một số người tin rằng điều tồi tệ…",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+      "title_original": "Cybersecurity leaders are not alright",
+      "translated": true,
       "used": false
     },
     {
       "category": "AI",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "title": "Ngôi sao a16z Martin Casado về lý do tại sao chúng ta không nên lo sợ ngày tận thế về bảo mật AI",
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-19T06:43+07:00",
-      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "excerpt": "Nhà đầu tư AI ngôi sao của Andreessen Horowitz, Martin Casado, nói về tất cả những điều khiến ông bận tâm về AI (và ông có danh sách của mình), an ninh mạng không làm ông sợ hãi.",
       "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+      "title_original": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "translated": true,
       "used": false
     },
     {
       "category": "AI",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "title": "Điều khiển giọng nói Skydive của ChatGPT hiện đã có trên Windows",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge AI",
       "lang": "en",
       "published": "2026-12-19T06:04+07:00",
-      "excerpt": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
+      "excerpt": "OpenAI vừa ra mắt chế độ điều khiển giọng nói Skydive cho máy tính chạy macOS vào đầu tuần này, nhưng hiện tại nó đã có trên ứng dụng máy tính để bàn ChatGPT dành cho Windows, OpenAI đã công bố hôm nay. Công ty cũng…",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "ChatGPT’s Skydive voice control is now on Windows",
+      "translated": true,
       "used": false
     },
     {
       "category": "AI",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "title": "FTC và DOJ nói rằng việc mua lại ngược lại cần phải trải qua quá trình xem xét chống độc quyền",
       "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "source": "The Verge AI",
       "lang": "en",
       "published": "2026-12-19T05:37+07:00",
-      "excerpt": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
+      "excerpt": "Các thương vụ trong đó một công ty mua lại cả nhân tài và công nghệ từ một công ty khác đã trở nên phổ biến đối với những gã khổng lồ công nghệ nuốt chửng các công ty khởi nghiệp, đặc biệt là trong thời đại AI. Hiện nay…",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "translated": true,
       "used": false
     },
     {
       "category": "AI",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "title": "EFF kêu gọi Google cho phép mọi người tắt AI trong Tìm kiếm, ra mắt tiện ích mở rộng loại bỏ AI",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-19T05:19+07:00",
-      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "excerpt": "Nhóm quyền kỹ thuật số cũng giới thiệu một tiện ích mở rộng trình duyệt miễn phí giúp loại bỏ các bản tóm tắt do AI tạo ra khỏi Google và Bing.",
       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "title_original": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "translated": true,
       "used": false
     },
     {
       "category": "AI",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "title": "Anthropic muốn tăng tốc độ phát triển AI. Phố Wall đang đặt cược vào khả năng tăng tốc.",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "source": "TechCrunch AI",
       "lang": "en",
       "published": "2026-12-19T03:48+07:00",
-      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "excerpt": "Phố Wall dự kiến ​​doanh thu nghìn tỷ đô la cho Anthropic, ngay cả khi công ty AI, các nhà nghiên cứu an toàn và các nhà lập pháp thúc đẩy các hạn chế về tốc độ phát triển của các mô hình AI ngày càng mạnh mẽ.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "title_original": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "translated": true,
       "used": false
     },
     {
@@ -190,13 +202,15 @@
     },
     {
       "category": "AI",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "title": "Anthropic muốn các nhà khoa học kiểm tra hàng ngàn 'khám phá' sinh học của Claude",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "source": "The Verge AI",
       "lang": "en",
       "published": "2026-12-18T20:00+07:00",
-      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…",
+      "excerpt": "Anthropic cho biết các đặc vụ Claude AI của họ đã tạo ra “hàng chục nghìn” khám phá tiềm năng trong sinh học. Giờ đây, công ty cần các nhà khoa học con người giúp kiểm tra \"giả thuyết\" của Claude trong thế giới thực, và…",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "translated": true,
       "used": false
     },
     {
@@ -212,13 +226,15 @@
     },
     {
       "category": "AI",
-      "title": "These 10 charts show what changed in AI in 2026",
+      "title": "10 biểu đồ này cho thấy những gì đã thay đổi trong AI vào năm 2026",
       "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT Technology Review AI",
       "lang": "en",
       "published": "2026-12-17T16:40+07:00",
-      "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom…",
+      "excerpt": "Đó là một năm điên rồ đối với AI. Công nghệ này đang được sử dụng để khởi động các cuộc tấn công mạng quy mô lớn trên khắp thế giới, giải quyết một số vấn đề khó nhất trong toán học và thậm chí tự cải thiện chính nó…",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "title_original": "These 10 charts show what changed in AI in 2026",
+      "translated": true,
       "used": false
     },
     {
@@ -333,6 +349,17 @@
     },
     {
       "category": "Tài chính",
+      "title": "Khả năng siêu El Nino mạnh nhất lịch sử giảm",
+      "link": "https://thanhnien.vn/kha-nang-sieu-el-nino-manh-nhat-lich-su-giam-185261219170810084.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-19T17:16+07:00",
+      "excerpt": "Ở thời điểm hiện tại, El Nino có cường độ rất mạnh với chỉ số RONI là 2,2°C, song tin tích cực là khả năng nó trở thành sự kiện mạnh nhất lịch sử chỉ còn khoảng 25%.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-179722788955135496201669900842833549620166990084283195932de7bff9bf06f5c6bd29b6b1017-17976745357601101986270-153-0-1753-2560-crop-1797674788890428520218.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
       "title": "Ngày càng nhiều doanh nghiệp đề xuất sáng kiến, giải pháp phát triển kinh tế tư nhân",
       "link": "https://thanhnien.vn/ngay-cang-nhieu-doanh-nghiep-de-xuat-sang-kien-giai-phap-phat-trien-kinh-te-tu-nhan-185261219155236984.htm",
       "source": "Thanh Niên Kinh tế",
@@ -377,28 +404,6 @@
     },
     {
       "category": "Tài chính",
-      "title": "Nghề nuôi tôm hùm trên đất đảo Lý Sơn",
-      "link": "https://tuoitre.vn/nghe-nuoi-tom-hum-tren-dat-dao-ly-son-100261219150435402.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-19T16:23+07:00",
-      "excerpt": "Từ vài con tôm hùm nuôi làm cảnh nhưng không bán được, anh Mai Tấn Thanh (đặc khu Lý Sơn, tỉnh Quảng Ngãi) đưa vào hồ bê tông nuôi thử nghiệm, kết quả đàn tôm lên khoảng 1.000 con.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/nuoi-tom-hum-tren-dao-ly-son-6-17976671935661717461331-0-87-1440-2391-crop-17976672114771780972882.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Món \"khoái khẩu\" đuông dừa bị cấm, vẫn được rao bán tràn lan chợ mạng",
-      "link": "https://dantri.com.vn/kinh-doanh/mon-khoai-khau-duong-dua-bi-cam-van-duoc-rao-ban-tran-lan-cho-mang-20261219154837608.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-19T16:22+07:00",
-      "excerpt": "(Dân trí) - Đuông dừa được rao bán công khai với giá từ 10.000-15.000 đồng/con, dù ngành nông nghiệp đã nghiêm cấm nhân nuôi và phát tán.",
-      "image": "https://cdnphoto.dantri.com.vn/rGFHu3lLszfYO4sRc9OXjVrFsoA=/2026/12/19/207102952cd3af8df6c2-cropped-1797670023570.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
       "title": "Cục Hải quan yêu cầu doanh nghiệp làm sạch dữ liệu tài khoản trước 31/12",
       "link": "https://www.vietnamplus.vn/cuc-hai-quan-yeu-cau-doanh-nghiep-lam-sach-du-lieu-tai-khoan-truoc-3112-post1155604.vnp",
       "source": "VietnamPlus Kinh tế",
@@ -410,28 +415,6 @@
     },
     {
       "category": "Tài chính",
-      "title": "Doanh nghiệp Mỹ tìm cơ hội trồng quả mọng tại Việt Nam",
-      "link": "https://tuoitre.vn/doanh-nghiep-my-tim-co-hoi-trong-qua-mong-tai-viet-nam-100261219151316338.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-19T16:20+07:00",
-      "excerpt": "Một doanh nghiệp chuyên về quả mọng tại bang California (Mỹ) đang tìm kiếm cơ hội hợp tác với doanh nghiệp Việt Nam, hướng tới phát triển nguồn cung cho thị trường châu Á và Mỹ.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/1776865844658-1797667646776472901211-0-0-838-1341-crop-17976678759121838428518.jpeg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Còn chưa đầy hai tuần để làm sạch dữ liệu tài khoản khai hải quan điện tử",
-      "link": "https://tuoitre.vn/con-chua-day-hai-tuan-de-lam-sach-du-lieu-tai-khoan-khai-hai-quan-dien-tu-100261219143141315.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-19T16:19+07:00",
-      "excerpt": "Từ ngày 1-1-2027, cơ quan hải quan sẽ áp dụng biện pháp kiểm soát chặt chẽ đối với những doanh nghiệp chưa hoàn thành việc làm sạch dữ liệu tài khoản khai hải quan điện tử.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/du-lieu-hai-quan-1793160918251517108444-189-0-1387-1917-crop-17976649350972124021206.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
       "title": "Meey Global bước tiếp lộ trình niêm yết Mỹ, chọn BNY làm ngân hàng lưu ký",
       "link": "https://dantri.com.vn/kinh-doanh/meey-global-buoc-tiep-lo-trinh-niem-yet-my-chon-bny-lam-ngan-hang-luu-ky-20261219155644653.htm",
       "source": "Dân trí Kinh doanh",
@@ -439,6 +422,41 @@
       "published": "2026-12-19T16:14+07:00",
       "excerpt": "(Dân trí) - Meey Global Corp, công ty mẹ của Meey Group, vừa nộp bản sửa đổi hồ sơ đăng ký F-1 lên Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC) cho đợt chào bán lần đầu ra công chúng dự kiến.",
       "image": "https://cdnphoto.dantri.com.vn/aDYM7Wc01CB5r3yRSSKr1vvebBI=/2026/12/19/icon-am-ban-cropped-1797670490228.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Hiệp hội bán lẻ cho biết làn sóng mua sắm Giáng sinh muộn là 'thiết yếu'",
+      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-19T16:01+07:00",
+      "excerpt": "Hiệp hội Bán lẻ Scotland cho biết giao dịch đã bị ảnh hưởng bởi cuộc khủng hoảng chi phí sinh hoạt.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+      "title_original": "Late Christmas shopping surge 'essential' says retail association",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Nvidia hé lộ lý do đưa CEO Jensen Huang trở lại sau 11 ngày từ chức",
+      "link": "https://dantri.com.vn/kinh-doanh/nvidia-he-lo-ly-do-dua-ceo-jensen-huang-tro-lai-sau-11-ngay-tu-chuc-20261219153333265.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-19T15:56+07:00",
+      "excerpt": "(Dân trí) - Hội đồng quản trị Nvidia vừa tiết lộ những yếu tố chủ chốt dẫn tới quyết định đưa ông Jensen Huang trở lại vị trí CEO, sau cú quay xe bất ngờ khiến giới công nghệ xôn xao.",
+      "image": "https://cdnphoto.dantri.com.vn/JDmdZihAzkB-QB9DVo52T7XXsBg=/2026/12/19/huang-1797669057278.webp",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Nhật Bản thúc đẩy điện gió ngoài khơi thông qua hỗ trợ tài chính",
+      "link": "https://www.vietnamplus.vn/nhat-ban-thuc-day-dien-gio-ngoai-khoi-thong-qua-ho-tro-tai-chinh-post1155598.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-19T15:54+07:00",
+      "excerpt": "Nhằm đảm bảo nguồn cung ổn định và giảm bớt sự phụ thuộc vào nhiên liệu hóa thạch nhập khẩu, Nhật Bản dự định thiết lập các khu vực đặc biệt để phát triển điện gió ngoài khơi vào năm 2027. Điện gió ngoài khơi cần hợp…",
+      "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY13CzAV57fNnruY3tpb3y3xPeHUYu-t06XP00zaKnD4FXJzxK-GspOZAi4N03o8LHTyudgKFbUH5a-ujhk8iK3o8SxsLiaYD3Ok24LAJ_KYD8/ttxvn-nhat-ban-gia-can-ho-tai-trung-tam-tokyo-len-muc-cao-ky-luc.jpg.avif",
       "used": false
     },
     {
@@ -501,7 +519,7 @@
     {
       "source": "VnExpress Tin nổi bật",
       "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-      "error": "429 Client Error: Too Many Requests for url: https://vnexpress.net/rss/tin-noi-bat.rss"
+      "error": "HTTPSConnectionPool(host='vnexpress.net', port=443): Read timed out. (read timeout=20)"
     }
   ]
 }
