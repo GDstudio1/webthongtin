@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-19 17:19:15",
+  "updated_at": "2026-12-19 22:29:30",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Hướng dẫn quà tặng kỳ nghỉ năm 2026 của The Verge dành cho trẻ em",
+      "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2026-12-19T22:22+07:00",
+      "excerpt": "Mua một món quà tuyệt vời cho bạn bè hoặc người thân yêu đã khó, nhưng trẻ em còn khó hơn. Xu hướng đồ chơi và trò chơi thay đổi quá thường xuyên, đồng thời với rất nhiều độ tuổi và phong cách chơi cần cân nhắc, việc…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "The Verge’s 2026 holiday gift guide for kids",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "“Thương hiệu được yêu thích nhất 2026”: Quả ngọt từ hành trình phát triển của TopZone",
+      "link": "https://dantri.com.vn/cong-nghe/thuong-hieu-duoc-yeu-thich-nhat-2026-qua-ngot-tu-hanh-trinh-phat-trien-cua-topzone-20261219174435281.htm",
+      "source": "Dân trí Công nghệ",
+      "lang": "vi",
+      "published": "2026-12-19T21:05+07:00",
+      "excerpt": "(Dân trí) - Từ cột mốc doanh thu 1,2 tỷ USD sau 5 năm phát triển đến các kỷ lục mở bán iPhone và chiến dịch truyền thông giàu bản sắc Việt, TopZone khép lại năm 2026 với danh hiệu “Thương hiệu được yêu thích nhất 2026”…",
+      "image": "https://cdnphoto.dantri.com.vn/SOSEePXGZ0beQ5tFtMvv70dq9GI=/2026/12/19/1-cropped-1797681485936.jpg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Soundbar có thực sự đáng tiền như nhiều người vẫn nghĩ?",
+      "link": "https://thanhnien.vn/soundbar-co-thuc-su-dang-tien-nhu-nhieu-nguoi-van-nghi-185261219144337229.htm",
+      "source": "Thanh Niên Công nghệ",
+      "lang": "vi",
+      "published": "2026-12-19T20:29+07:00",
+      "excerpt": "Không phải cứ mua soundbar là có trải nghiệm âm thanh tốt hơn, bởi thiết bị này vẫn tồn tại những đánh đổi đáng cân nhắc.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-1-1797665916354977303785-55-0-805-1200-crop-17976659277431942876034-1797665970677551931095.jpg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Tài năng toán học của Anthropic xin lỗi vì 'hành vi bất thường'",
+      "link": "https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2026-12-19T20:28+07:00",
+      "excerpt": "Levent Alpöge, thành viên nhóm kỹ thuật tại Anthropic, xin lỗi vì những bài viết khó hiểu trên X và các bản chứng minh toán học lộn xộn.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/vnemath17956055472624179560562-8751-2267-1797683377.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jA0icFzrdvoMHmAc13ksUA",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Trump đặt mục tiêu củng cố các quy định lỏng lẻo về khí mê-tan đối với dầu khí",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "published": "2026-12-19T19:15+07:00",
+      "excerpt": "Chính quyền hy vọng sẽ chấm dứt cuộc chiến lâu dài về khí thải từ cơ sở hạ tầng mỏ dầu.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+      "title_original": "Trump aims to cement lax methane rules for oil and gas",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+      "link": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
+      "source": "Tuổi Trẻ Nhịp sống số",
+      "lang": "vi",
+      "published": "2026-12-19T17:34+07:00",
+      "excerpt": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/screenshot-2026-12-19-at-170103-1797674521166543633505-0-1-529-847-crop-17976745654361123376062.png",
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "Samsung để lộ dấu hiệu đầu tiên về Galaxy S27 FE",
@@ -32,18 +102,7 @@
       "published": "2026-12-19T15:57+07:00",
       "excerpt": "Google bị buộc phải hoàn tiền từ đợt điều chỉnh phí năm 2023 cho gói YouTube Premium và xin chấp thuận rõ ràng trước lần tăng giá tiếp theo, theo TechSpot.",
       "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-youtube-1756799611781746597756-17976497875442069125998-0-104-720-1256-crop-17976497966291537639341.jpg",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI",
-      "link": "https://thanhnien.vn/nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-18526121911392984.htm",
-      "source": "Thanh Niên Công nghệ",
-      "lang": "vi",
-      "published": "2026-12-19T15:48+07:00",
-      "excerpt": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/claude-voice-interface-at-work-17976547384001744473268-0-89-941-1595-crop-17976548078201081690149.png",
-      "used": false
+      "used": true
     },
     {
       "category": "Công nghệ",
@@ -57,59 +116,28 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Đông đảo người dùng nhìn lại một năm giải trí cùng FPT Playback 2026",
-      "link": "https://tuoitre.vn/dong-dao-nguoi-dung-nhin-lai-mot-nam-giai-tri-cung-fpt-playback-2026-100261219095800084.htm",
-      "source": "Tuổi Trẻ Nhịp sống số",
-      "lang": "vi",
-      "published": "2026-12-19T14:00+07:00",
-      "excerpt": "Chỉ sau hơn ba ngày ra mắt, tính năng FPT Playback 2026 đã thu hút đông đảo lượt người dùng FPT Play 'recap' hành trình giải trí một năm qua và đón nhận cơ hội trúng nhiều phần quà giá trị.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/thumbnail-1797648861866915406495-0-62-1080-1790-crop-17976488673841051147250.jpg",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "'Tích lũy năng lực công nghệ giúp quốc gia ứng phó trước biến động'",
-      "link": "https://vnexpress.net/tich-luy-nang-luc-cong-nghe-giup-quoc-gia-ung-pho-truoc-bien-dong-5157915.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-19T13:01+07:00",
-      "excerpt": "Theo Thứ trưởng Lê Xuân Định, giữa các quốc gia hiện cạnh tranh về năng lực khoa học, công nghệ, đổi mới sáng tạo, vì vậy Việt Nam cần nắm giữ những khâu có giá trị gia tăng cao để nâng khả năng tự chủ.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/fin-tt-dinh-jpeg-1797658445-3965-1797660014.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=StoyYP2kqmVV2GoFv_mJ7A",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Honor X9e Pro - smartphone tầm trung có pin 11.000 mAh",
-      "link": "https://vnexpress.net/honor-x9e-pro-smartphone-tam-trung-co-pin-11-000-mah-5157835.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-19T11:00+07:00",
-      "excerpt": "Honor X9e Pro vượt trội thị trường về dung lượng pin đi kèm sạc nhanh 80W, cùng độ bền được giới thiệu \"chịu được va đập ở độ cao 3 mét\".",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/dsc08024-1797646598-5597-1797646720.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FTKtVZvgHXJN4I5MyFrx2g",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "iPhone XS Max và iPhone 6s Plus bị Apple đưa vào danh sách lỗi thời",
-      "link": "https://dantri.com.vn/cong-nghe/iphone-xs-max-va-iphone-6s-plus-bi-apple-dua-vao-danh-sach-loi-thoi-20261219021251390.htm",
-      "source": "Dân trí Công nghệ",
-      "lang": "vi",
-      "published": "2026-12-19T09:46+07:00",
-      "excerpt": "(Dân trí) - Apple vừa bổ sung iPhone XS Max và iPhone 6s Plus vào danh sách sản phẩm lỗi thời. Điều này đồng nghĩa hai mẫu điện thoại trên không còn được hỗ trợ sửa chữa phần cứng tại hệ thống dịch vụ chính hãng.",
-      "image": "https://cdnphoto.dantri.com.vn/7pu3FQzZ8wNPyzubwh8ZHw4ZGMA=/2020/04/21/i-phone-xs-max-1587409716904.jpg",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Lãnh đạo an ninh mạng không ổn",
-      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
+      "category": "AI",
+      "title": "Năm AI trở nên tốt hơn và phản ứng dữ dội trở nên tồi tệ hơn",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
       "lang": "en",
-      "published": "2026-12-19T09:45+07:00",
-      "excerpt": "Sự gia tăng lớn trong các cuộc tấn công mạng do AI điều khiển khiến các CISO phải chú ý, cảnh giác và lo lắng về khả năng chống lại tội phạm mạng và những kẻ tấn công chính phủ của họ. Một số người tin rằng điều tồi tệ…",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
-      "title_original": "Cybersecurity leaders are not alright",
+      "published": "2026-12-19T12:56+07:00",
+      "excerpt": "Hôm nay, phóng viên AI cấp cao của Verge Hayden Field đã trở lại để thực hiện bài đánh giá AI cuối năm của chúng tôi, nơi chúng tôi tìm hiểu các câu hỏi của bạn về AI và cách chúng tôi đề cập đến nó. Và chúng tôi đã có…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "The year AI got better, and the backlash got worse",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "AI",
+      "title": "Tất nhiên AI không thể tạo ra GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "lang": "en",
+      "published": "2026-12-19T07:45+07:00",
+      "excerpt": "Phần văn hóa lớn nhất và có ảnh hưởng nhất trong năm nay đáng chú ý phần lớn là do nó được tạo ra bởi con người. Grand Theft Auto VI, trò chơi có màn ra mắt lớn nhất so với bất kỳ trò chơi điện tử nào từng có ở Mỹ, là…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Of course AI can’t make GTA VI",
       "translated": true,
       "used": false
     },
@@ -136,19 +164,6 @@
       "excerpt": "OpenAI vừa ra mắt chế độ điều khiển giọng nói Skydive cho máy tính chạy macOS vào đầu tuần này, nhưng hiện tại nó đã có trên ứng dụng máy tính để bàn ChatGPT dành cho Windows, OpenAI đã công bố hôm nay. Công ty cũng…",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
       "title_original": "ChatGPT’s Skydive voice control is now on Windows",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "FTC và DOJ nói rằng việc mua lại ngược lại cần phải trải qua quá trình xem xét chống độc quyền",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-19T05:37+07:00",
-      "excerpt": "Các thương vụ trong đó một công ty mua lại cả nhân tài và công nghệ từ một công ty khác đã trở nên phổ biến đối với những gã khổng lồ công nghệ nuốt chửng các công ty khởi nghiệp, đặc biệt là trong thời đại AI. Hiện nay…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "translated": true,
       "used": false
     },
@@ -187,7 +202,7 @@
       "published": "2026-12-19T00:00+07:00",
       "excerpt": "Tạp chí khoa học danh tiếng của Mỹ Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo (AI) là đột phá nghiên cứu quan trọng nhất năm 2026.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/DSC00354-JPG-5929-1797578709.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ow6KeCzRUK_Plyxk-xSNrw",
-      "used": false
+      "used": true
     },
     {
       "category": "AI",
@@ -198,19 +213,6 @@
       "published": "2026-12-18T20:23+07:00",
       "excerpt": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/mang-luoi-jpeg-1797601743-7702-1797601760.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ruP-wghI4Et75zYV-11wXw",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Anthropic muốn các nhà khoa học kiểm tra hàng ngàn 'khám phá' sinh học của Claude",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-18T20:00+07:00",
-      "excerpt": "Anthropic cho biết các đặc vụ Claude AI của họ đã tạo ra “hàng chục nghìn” khám phá tiềm năng trong sinh học. Giờ đây, công ty cần các nhà khoa học con người giúp kiểm tra \"giả thuyết\" của Claude trong thế giới thực, và…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "translated": true,
       "used": false
     },
     {
@@ -239,24 +241,68 @@
     },
     {
       "category": "Du lịch",
-      "title": "Thu hồi giấy phép lữ hành quốc tế của Saigon Tourism, doanh nghiệp nói gì?",
-      "link": "https://tuoitre.vn/thu-hoi-giay-phep-lu-hanh-quoc-te-cua-saigon-tourism-doanh-nghiep-noi-gi-100261219133653592.htm",
+      "title": "Hàng ngàn người dân, du khách thỏa sức vui chơi, mua sản phẩm OCOP ở Vĩnh Phong về ăn Tết",
+      "link": "https://tuoitre.vn/hang-ngan-nguoi-dan-du-khach-thoa-suc-vui-choi-mua-san-pham-ocop-o-vinh-phong-ve-an-tet-100261219195600284.htm",
       "source": "Tuổi Trẻ Du lịch",
       "lang": "vi",
-      "published": "2026-12-19T16:10+07:00",
-      "excerpt": "Cục Du lịch Quốc gia Việt Nam vừa ban hành Quyết định số 568/QĐ-CDLQGVN ngày 18-12-2026, về thu hồi giấy phép kinh doanh dịch vụ lữ hành quốc tế của Công ty TNHH Du lịch Saigon Tourism.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/timthumbphp-3-17976618903571320470406.jpeg",
+      "published": "2026-12-19T21:14+07:00",
+      "excerpt": "Hàng ngàn người dân và du khách đến Ngày hội Văn hóa, Thể thao và Ẩm thực ở Vĩnh Phong (tỉnh An Giang) vui chơi và mua sắm sản phẩm OCOP về ăn Tết.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/vp3-17976848080911679184077-309-725-1708-2963-crop-17976879816421583620132.jpg",
       "used": false
     },
     {
       "category": "Du lịch",
-      "title": "Cần Thơ quảng bá hình ảnh, con người và văn hóa qua du lịch nông nghiệp",
-      "link": "https://dantri.com.vn/du-lich/can-tho-quang-ba-hinh-anh-con-nguoi-va-van-hoa-qua-du-lich-nong-nghiep-20261218190524843.htm",
+      "title": "Nam du khách rơi xuống vực khi tham quan di tích Lầu Ông Hoàng",
+      "link": "https://dantri.com.vn/du-lich/nam-du-khach-roi-xuong-vuc-khi-tham-quan-di-tich-lau-ong-hoang-20261219193804845.htm",
       "source": "Dân trí Du lịch",
       "lang": "vi",
-      "published": "2026-12-19T16:05+07:00",
-      "excerpt": "(Dân trí) - Với hơn 530.000ha đất nông nghiệp và hàng trăm làng nghề, Cần Thơ đang tìm hướng khai thác lợi thế để phát triển du lịch nông nghiệp bền vững, quá đó quảng bá hình ảnh, con người và văn hóa miền Tây.",
-      "image": "https://cdnphoto.dantri.com.vn/cdvgcQULVki0B907Y4aEN2-KrBA=/2026/12/18/inh-te-du-lich-can-tho-1-1797595070431.jpg",
+      "published": "2026-12-19T20:25+07:00",
+      "excerpt": "(Dân trí) - Trong lúc di chuyển tham quan di tích Lầu Ông Hoàng ở Lâm Đồng, nam du khách nước ngoài bất ngờ trượt chân, rơi xuống vực sâu, bị thương.",
+      "image": "https://cdnphoto.dantri.com.vn/OSHIezrOrVPVYR9tsZFzXN1fqMs=/2026/12/19/dukhach-cropped-1797683808358.jpg",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Huế thử nghiệm “taxi đường sông”, đưa du khách khám phá thủy đạo cổ",
+      "link": "https://dantri.com.vn/du-lich/hue-thu-nghiem-taxi-duong-song-dua-du-khach-kham-pha-thuy-dao-co-20261219160107767.htm",
+      "source": "Dân trí Du lịch",
+      "lang": "vi",
+      "published": "2026-12-19T20:24+07:00",
+      "excerpt": "(Dân trí) - Thành phố Huế đang thử nghiệm tuyến thuyền điện kết nối sông Hương với hệ thống thủy đạo trong Kinh thành, mở thêm trải nghiệm du lịch gắn với di sản cố đô.",
+      "image": "https://cdnphoto.dantri.com.vn/CLoyYWRoXfn5VDJn7u2dZNN_B1Q=/2026/12/19/taxi-duong-song-o-hue-edited-1797670320457.jpg",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Gia Lai xin thí điểm taxi bay không người lái chở khách du lịch",
+      "link": "https://tuoitre.vn/gia-lai-xin-thi-diem-taxi-bay-khong-nguoi-lai-cho-khach-du-lich-100261219171242178.htm",
+      "source": "Tuổi Trẻ Du lịch",
+      "lang": "vi",
+      "published": "2026-12-19T18:32+07:00",
+      "excerpt": "Tỉnh Gia Lai xin phép Chính phủ cho triển khai đề án hoạt động thí điểm taxi bay không người lái tại cụm Quy Nhơn - Phù Cát với hai tuyến kết nối điểm du lịch và sân bay.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/anh-chup-man-hinh-2026-12-19-luc-170349-17976746492021294684080-26-138-738-1277-crop-1797674939519429936899.png",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Phú Quốc phổ cập tiếng Anh cho 2.500 lao động phục vụ khách quốc tế trước APEC 2027",
+      "link": "https://tuoitre.vn/phu-quoc-pho-cap-tieng-anh-cho-2500-lao-dong-phuc-vu-khach-quoc-te-truoc-apec-2027-100261219161639428.htm",
+      "source": "Tuổi Trẻ Du lịch",
+      "lang": "vi",
+      "published": "2026-12-19T17:50+07:00",
+      "excerpt": "Người lao động trực tiếp phục vụ du khách quốc tế tại Phú Quốc được trao tài khoản học tiếng Anh trực tuyến, góp phần chuẩn bị nhân lực cho APEC 2027.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/du-khach-1797677653102347199369-184-35-1334-1874-crop-1797677690545675287789.jpeg",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Bên trong ga ngầm đẹp nhất thế giới: Bảo tàng lòng đất 2.000 năm tuổi",
+      "link": "https://dantri.com.vn/du-lich/ben-trong-ga-ngam-dep-nhat-the-gioi-bao-tang-long-dat-2000-nam-tuoi-20261218072059439.htm",
+      "source": "Dân trí Du lịch",
+      "lang": "vi",
+      "published": "2026-12-19T17:17+07:00",
+      "excerpt": "(Dân trí) - Ga Colosseo - Fori Imperiali (Rome, Italy) là công trình ngầm sâu hơn 30m, kết hợp hạ tầng metro hiện đại với không gian trưng bày khảo cổ La Mã.",
+      "image": "https://cdnphoto.dantri.com.vn/LSx6D7C-LgjUw54Vqvhcy_cGToA=/2026/12/18/nha-ga-tau-dien-ngam-colosseo-fori-imperiali-dep-nhat-the-gioi-8-1797551293802.jpg",
       "used": false
     },
     {
@@ -272,17 +318,6 @@
     },
     {
       "category": "Du lịch",
-      "title": "Sắc trắng hoa sở gọi du khách đến miền biên cương đất mỏ",
-      "link": "https://tuoitre.vn/sac-trang-hoa-so-goi-du-khach-den-mien-bien-cuong-dat-mo-100261219151949923.htm",
-      "source": "Tuổi Trẻ Du lịch",
-      "lang": "vi",
-      "published": "2026-12-19T15:44+07:00",
-      "excerpt": "Giữa mùa đông, những cánh rừng sở bung nở hoa trắng tinh khôi, tạo nên điểm hẹn văn hóa, du lịch đặc sắc tại miền biên cương của xã Lục Hồn, TP Quảng Ninh.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/le-hoi-7-17976674247651135333465-79-0-1359-2048-crop-1797668184119927333474.jpg",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
       "title": "Trekking đỉnh Goga, đón bình minh giữa Vườn quốc gia Núi Chúa",
       "link": "https://thanhnien.vn/trekking-dinh-goga-don-binh-minh-giua-vuon-quoc-gia-nui-chua-185261219135008281.htm",
       "source": "Thanh Niên Du lịch",
@@ -290,17 +325,6 @@
       "published": "2026-12-19T14:49+07:00",
       "excerpt": "Chỉ mất hơn 10 phút trekking để lên đỉnh Goga, du khách có thể thu vào tầm mắt vẻ đẹp của vịnh Vĩnh Hy, những làng chài ven biển và đón bình minh giữa núi rừng Núi Chúa.",
       "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-anh-man-hinh-2026-12-19-luc-131837-17976612352241088190154-88-0-1378-2064-crop-1797662681550824496929.png",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
-      "title": "\"Nàng thơ\" diện váy 5 triệu đồng, xếp hàng chụp ảnh Giáng sinh ở Hà Nội",
-      "link": "https://dantri.com.vn/du-lich/nang-tho-dien-vay-5-trieu-dong-xep-hang-chup-anh-giang-sinh-o-ha-noi-20261219100102251.htm",
-      "source": "Dân trí Du lịch",
-      "lang": "vi",
-      "published": "2026-12-19T14:31+07:00",
-      "excerpt": "(Dân trí) - Những ngày cận Giáng sinh, nhiều bạn trẻ Hà Nội đầu tư váy áo, phụ kiện cầu kỳ, kiên nhẫn xếp hàng tại các quán cà phê để có bộ ảnh ưng ý.",
-      "image": "https://cdnphoto.dantri.com.vn/qKYAG8fWCPjBwWPOuX5658mLBWk=/2026/12/19/giang-sinh-ha-noi-1797647836108.jpg",
       "used": false
     },
     {
@@ -326,137 +350,157 @@
       "used": false
     },
     {
-      "category": "Du lịch",
-      "title": "Viet Phoenix Air đổi tên miền từ 31-12, khách hàng cần lưu ý",
-      "link": "https://tuoitre.vn/viet-phoenix-air-doi-ten-mien-tu-31-12-khach-hang-can-luu-y-100261219124632464.htm",
-      "source": "Tuổi Trẻ Du lịch",
-      "lang": "vi",
-      "published": "2026-12-19T13:29+07:00",
-      "excerpt": "Từ 31-12-2026, Viet Phoenix Air sẽ chuyển tên miền email từ Vietravelairlines.vn sang flyvpa.vn. Hãng đề nghị khách hàng và đối tác cập nhật thông tin liên hệ để tránh gián đoạn trao đổi.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/vietravel-1797658854324594727868-85-0-1685-2560-crop-17976590190281737125549.jpg",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
-      "title": "Khách Nga chi trung bình 85 triệu đồng ở Việt Nam, tiêu tiền mặt nhiều hơn",
-      "link": "https://dantri.com.vn/du-lich/khach-nga-chi-trung-binh-85-trieu-dong-o-viet-nam-tieu-tien-mat-nhieu-hon-20261218000504325.htm",
-      "source": "Dân trí Du lịch",
-      "lang": "vi",
-      "published": "2026-12-19T13:15+07:00",
-      "excerpt": "(Dân trí) - Mỗi tour đến Việt Nam trong tháng 12 của khách Nga có giá trung bình khoảng 266.000 rúp, cao hơn mặt bằng chung các điểm đến. Có gia đình chi gần 325 triệu đồng cho kỳ nghỉ 9 đêm ở Cam Ranh.",
-      "image": "https://cdnphoto.dantri.com.vn/6HjrtXM0GJBOUxztp3Wg-js_6Dk=/2026/12/18/gia-dinh-nguoi-nga-chi-gan-325-trieu-dong-tai-khach-san-5-sao-o-cam-ranh-2-edited-cropped-cropped-cropped-1797526997839.jpg",
-      "used": false
-    },
-    {
       "category": "Tài chính",
-      "title": "Khả năng siêu El Nino mạnh nhất lịch sử giảm",
-      "link": "https://thanhnien.vn/kha-nang-sieu-el-nino-manh-nhat-lich-su-giam-185261219170810084.htm",
-      "source": "Thanh Niên Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-19T17:16+07:00",
-      "excerpt": "Ở thời điểm hiện tại, El Nino có cường độ rất mạnh với chỉ số RONI là 2,2°C, song tin tích cực là khả năng nó trở thành sự kiện mạnh nhất lịch sử chỉ còn khoảng 25%.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-179722788955135496201669900842833549620166990084283195932de7bff9bf06f5c6bd29b6b1017-17976745357601101986270-153-0-1753-2560-crop-1797674788890428520218.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Ngày càng nhiều doanh nghiệp đề xuất sáng kiến, giải pháp phát triển kinh tế tư nhân",
-      "link": "https://thanhnien.vn/ngay-cang-nhieu-doanh-nghiep-de-xuat-sang-kien-giai-phap-phat-trien-kinh-te-tu-nhan-185261219155236984.htm",
-      "source": "Thanh Niên Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-19T16:41+07:00",
-      "excerpt": "Phiên cấp cao Diễn đàn Kinh tế tư nhân Việt Nam 2026 (VPSF 2026) sẽ diễn ra ngày 29.12 tới, tại Hà Nội, với chủ đề 'Doanh nhân trẻ - Tiên phong sáng tạo - Thúc đẩy tăng trưởng', sẽ đưa ra nhiều giải pháp phát triển kinh…",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/anh1-1797670173631740610795-0-0-1250-2000-crop-17976701792631273064402-23-36-1250-2000-crop-1797673288688725419552.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Bộ Công an đề nghị quy định kiểm soát số lượng người Việt vào casino",
-      "link": "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-19T16:27+07:00",
-      "excerpt": "Bộ Công an đề nghị Bộ Tài chính bổ sung quy định kiểm soát của cơ quan có thẩm quyền đối với việc doanh nghiệp kê khai số lượng người Việt Nam mua vé vào casino",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797672425461-17976724256741717688824.webp",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Lý do nhiều doanh nghiệp kéo dài đăng ký mua cổ phiếu",
-      "link": "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-19T16:26+07:00",
-      "excerpt": "Lần thứ 2, Công ty CP Đầu tư Thương mại SMC phải kéo dài thời gian đăng ký và nộp tiền mua gần 37 triệu đơn vị trong đợt phát hành cổ phiếu.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797672349813-17976723502861261389335.webp",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Nguồn cung tăng nhưng người dân vẫn khó mua nhà ở",
-      "link": "https://www.vietnamplus.vn/nguon-cung-tang-nhung-nguoi-dan-van-kho-mua-nha-o-post1155606.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-19T16:25+07:00",
-      "excerpt": "Kinh nghiệm quốc tế và thực tế Việt Nam cho thấy tăng nguồn cung nhà ở chưa đủ giải quyết nhu cầu nếu thiếu sản phẩm phù hợp thu nhập; cần tháo gỡ nút thắt đất đai, vốn, pháp lý và hạ tầng. Bất động sản công nghiệp Việt…",
-      "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6tsSPScWBUsqg_VAU7sNwV2jqZtYvL9x4yFUcFwNp4rbNbBHCkO-zQrXOsk8N1X8tMVe0r25XSC_E3MCRv4U__qzxbDNhmWNJ7SSFhHxKyBc2XC8LdlZSoZNfKUiQo3EcA/ttxvn-mua-nha-tp-ho-chi-minh-tang-toc-cap-so-hong-cho-nguoi-mua-nha-8829680.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Cục Hải quan yêu cầu doanh nghiệp làm sạch dữ liệu tài khoản trước 31/12",
-      "link": "https://www.vietnamplus.vn/cuc-hai-quan-yeu-cau-doanh-nghiep-lam-sach-du-lieu-tai-khoan-truoc-3112-post1155604.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-19T16:21+07:00",
-      "excerpt": "Cục Hải quan yêu cầu doanh nghiệp xuất nhập khẩu hoàn thành rà soát, chuẩn hóa dữ liệu tài khoản khai hải quan điện tử trước ngày 31/12/2026, nhằm bảo đảm an toàn thông tin và thông quan thông suốt. Phân cấp cấp C/O…",
-      "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6iPVn5_mPnM6LK6Bvsk7IDX7bq_sYQRpKZGvcWAGaBNyudIf0BVuwmwmYl2Wid5JrhwPQNT4JuV5euy8QxA1oBcWCDY-DMhddtS3QAmt7KjxbtZteFmE3tsqqw2NS5bzqw/ttxvn-hai-quan-day-manh-chuyen-doi-so-ho-tro-doanh-nghiep-xuat-nhap-khau-9086598.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Meey Global bước tiếp lộ trình niêm yết Mỹ, chọn BNY làm ngân hàng lưu ký",
-      "link": "https://dantri.com.vn/kinh-doanh/meey-global-buoc-tiep-lo-trinh-niem-yet-my-chon-bny-lam-ngan-hang-luu-ky-20261219155644653.htm",
+      "title": "\"Miếng bánh\" thị trường cà phê hòa tan hấp dẫn, doanh nghiệp đua rót vốn",
+      "link": "https://dantri.com.vn/kinh-doanh/mieng-banh-thi-truong-ca-phe-hoa-tan-hap-dan-doanh-nghiep-dua-rot-von-20261219213416302.htm",
       "source": "Dân trí Kinh doanh",
       "lang": "vi",
-      "published": "2026-12-19T16:14+07:00",
-      "excerpt": "(Dân trí) - Meey Global Corp, công ty mẹ của Meey Group, vừa nộp bản sửa đổi hồ sơ đăng ký F-1 lên Ủy ban Chứng khoán và Giao dịch Hoa Kỳ (SEC) cho đợt chào bán lần đầu ra công chúng dự kiến.",
-      "image": "https://cdnphoto.dantri.com.vn/aDYM7Wc01CB5r3yRSSKr1vvebBI=/2026/12/19/icon-am-ban-cropped-1797670490228.jpg",
+      "published": "2026-12-19T22:15+07:00",
+      "excerpt": "(Dân trí) - Lần đầu vượt Brazil về lượng xuất khẩu cà phê hòa tan trong năm 2026, ngành cà phê Việt Nam đang thu hút làn sóng đầu tư khi doanh nghiệp mạnh tay xây nhà máy ngàn tỷ đồng.",
+      "image": "https://cdnphoto.dantri.com.vn/65VugWBMPe0L-uuK7h-xWBYUDmY=/2026/12/19/phuc-sinh-2-cropped-1797693100766.jpg",
       "used": false
     },
     {
       "category": "Tài chính",
-      "title": "Hiệp hội bán lẻ cho biết làn sóng mua sắm Giáng sinh muộn là 'thiết yếu'",
-      "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-19T16:01+07:00",
-      "excerpt": "Hiệp hội Bán lẻ Scotland cho biết giao dịch đã bị ảnh hưởng bởi cuộc khủng hoảng chi phí sinh hoạt.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
-      "title_original": "Late Christmas shopping surge 'essential' says retail association",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Nvidia hé lộ lý do đưa CEO Jensen Huang trở lại sau 11 ngày từ chức",
-      "link": "https://dantri.com.vn/kinh-doanh/nvidia-he-lo-ly-do-dua-ceo-jensen-huang-tro-lai-sau-11-ngay-tu-chuc-20261219153333265.htm",
-      "source": "Dân trí Kinh doanh",
+      "title": "Nghịch lý 81 tỷ USD phải thu của Nvidia: Khi Big Tech phải mua chip AI 'trả góp' 1 năm vì...thiếu điện",
+      "link": "https://cafef.vn/nghich-ly-81-ty-usd-phai-thu-cua-nvidia-khi-big-tech-phai-mua-chip-ai-tra-gop-1-nam-vithieu-dien-188261219221016531.chn",
+      "source": "CafeF Chứng khoán",
       "lang": "vi",
-      "published": "2026-12-19T15:56+07:00",
-      "excerpt": "(Dân trí) - Hội đồng quản trị Nvidia vừa tiết lộ những yếu tố chủ chốt dẫn tới quyết định đưa ông Jensen Huang trở lại vị trí CEO, sau cú quay xe bất ngờ khiến giới công nghệ xôn xao.",
-      "image": "https://cdnphoto.dantri.com.vn/JDmdZihAzkB-QB9DVo52T7XXsBg=/2026/12/19/huang-1797669057278.webp",
+      "published": "2026-12-19T22:10+07:00",
+      "excerpt": "Nvidia vừa gây xôn xao giới tài chính khi cho phép Amazon trả chậm tiền mua chip AI tới 364 ngày và Meta nợ 90 ngày, đẩy khoản phải thu phình to lên 81 tỷ USD giữa lúc Big Tech chật vật chờ hạ tầng điện.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/19/avatar1797692979494-1797692980205242673694.jpg",
       "used": false
     },
     {
       "category": "Tài chính",
-      "title": "Nhật Bản thúc đẩy điện gió ngoài khơi thông qua hỗ trợ tài chính",
-      "link": "https://www.vietnamplus.vn/nhat-ban-thuc-day-dien-gio-ngoai-khoi-thong-qua-ho-tro-tai-chinh-post1155598.vnp",
+      "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+      "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+      "source": "Vietstock Cổ phiếu",
+      "lang": "vi",
+      "published": "2026-12-19T20:30+07:00",
+      "excerpt": "VN-Index chịu tác động trái chiều từ nhóm cổ phiếu Vingroup và ngân hàng trong tuần qua, nhưng theo xu hướng chung giảm điểm, qua đó đi lùi gần 17 điểm. Ngược lại, HNX-Index tăng gần 13 điểm nhờ đóng góp nổi bật của…",
+      "image": "https://image.vietstock.vn/2026/12/19/cp-anh-huong-19-12-2026-1_1029308.png",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "DCL dứt chuỗi giảm sàn",
+      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
+      "source": "Vietstock Cổ phiếu",
+      "lang": "vi",
+      "published": "2026-12-19T20:30+07:00",
+      "excerpt": "Chuỗi khóa sàn liên tục 21 phiên của cổ phiếu DCL (CTCP Dược phẩm Cửu Long) bất ngờ chấm dứt tại phiên thứ 22, với hơn 18.4 triệu cp được giao dịch trong phiên 18/12.",
+      "image": "https://image.vietstock.vn/2026/12/19/bo-gau-giai-cuu-dcl_1138725.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Pháp thông qua ngân sách năm 2027 sau khi bác kiến nghị bất tín nhiệm",
+      "link": "https://www.vietnamplus.vn/phap-thong-qua-ngan-sach-nam-2027-sau-khi-bac-kien-nghi-bat-tin-nhiem-post1155636.vnp",
       "source": "VietnamPlus Kinh tế",
       "lang": "vi",
-      "published": "2026-12-19T15:54+07:00",
-      "excerpt": "Nhằm đảm bảo nguồn cung ổn định và giảm bớt sự phụ thuộc vào nhiên liệu hóa thạch nhập khẩu, Nhật Bản dự định thiết lập các khu vực đặc biệt để phát triển điện gió ngoài khơi vào năm 2027. Điện gió ngoài khơi cần hợp…",
-      "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY13CzAV57fNnruY3tpb3y3xPeHUYu-t06XP00zaKnD4FXJzxK-GspOZAi4N03o8LHTyudgKFbUH5a-ujhk8iK3o8SxsLiaYD3Ok24LAJ_KYD8/ttxvn-nhat-ban-gia-can-ho-tai-trung-tam-tokyo-len-muc-cao-ky-luc.jpg.avif",
+      "published": "2026-12-19T20:17+07:00",
+      "excerpt": "Hạ viện Pháp bác 4 kiến nghị bất tín nhiệm, mở đường thông qua ngân sách nhà nước và ngân sách an sinh xã hội năm 2027 của chính phủ Thủ tướng Lecornu. Chính phủ Pháp sử dụng quyền hiến định để thông qua ngân sách Pháp…",
+      "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb-k0aG_L2FBvmOeWNoqWzYfkUpXtybwtJasGdW4C7JV-p09rG_5wsyA3cseXkCDO-g/ttxvn_sebastien-lecornu.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "'Ông chủ' Zara chi 280 triệu euro mua bất động sản cao cấp tại Đức",
+      "link": "https://tuoitre.vn/ong-chu-zara-chi-280-trieu-euro-mua-bat-dong-san-cao-cap-tai-duc-100261219190316113.htm",
+      "source": "Tuổi Trẻ Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-19T20:13+07:00",
+      "excerpt": "Gia đình tỉ phú Tây Ban Nha Amancio Ortega, nhà sáng lập tập đoàn thời trang Inditex sở hữu thương hiệu Zara, đang đẩy mạnh đầu tư bất động sản tại Đức.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/amancio-ortega-zara-1797681381786483622537-17976863694251944470791-282-461-994-1600-crop-17976864263531848368812.png",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Kịch bản mới nhất về giá vàng trong tuần Giáng sinh",
+      "link": "https://dantri.com.vn/kinh-doanh/kich-ban-moi-nhat-ve-gia-vang-trong-tuan-giang-sinh-20261219183728726.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-19T20:00+07:00",
+      "excerpt": "(Dân trí) - Khép lại tuần giao dịch giằng co, giá vàng thế giới lùi về quanh 3.657 USD/ounce. Trước tuần nghỉ lễ Giáng sinh, giới phân tích chia rẽ về khả năng vàng tạo đáy hay tiếp tục giảm sâu.",
+      "image": "https://cdnphoto.dantri.com.vn/jWNkAkQoQJhwOpAjkaz94JXlMgk=/2026/12/07/gold-1796651323163.webp",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Doanh thu 2026 vượt 3 tỉ, hộ kinh doanh loay hoay chưa biết tính thuế thế nào",
+      "link": "https://thanhnien.vn/doanh-thu-2026-vuot-3-ti-ho-kinh-doanh-loay-hoay-chua-biet-tinh-thue-the-nao-185261219182730996.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-19T19:43+07:00",
+      "excerpt": "Do dự kiến doanh thu 2026 dưới 3 tỉ đồng, từ đầu năm, nhiều hộ kinh doanh chọn tính thuế thu nhập cá nhân theo doanh thu. Đến nay, khi doanh thu thực tế vượt 3 tỉ đồng, các hộ băn khoăn chưa biết tính thuế thế nào cho…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-ho-kinh-doanh-1762400551668556982485-17976784280821505262251-64-0-976-1459-crop-17976784758481823665863.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "TPBank nhận giải thưởng về quản trị công nghệ và chuyển đổi số",
+      "link": "https://www.vietnamplus.vn/tpbank-nhan-giai-thuong-ve-quan-tri-cong-nghe-va-chuyen-doi-so-post1155633.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-19T19:38+07:00",
+      "excerpt": "Với hơn 99,5% giao dịch thực hiện qua kênh số cùng việc ứng dụng sâu công nghệ vào vận hành và quản trị, TPBank vừa được xướng tên tại Diễn đàn ESG Việt Nam 2026. TPBank ghi dấu ấn tại FChoice Awards 2026 với cú…",
+      "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb_LzxhP2mqkayxn5_Absj71fUEIBvtkeAvFLZPR7MDoR/tpbank-1.png.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Nutifood sở hữu thương hiệu dinh dưỡng Mỹ",
+      "link": "https://vnexpress.net/nutifood-so-huu-thuong-hieu-dinh-duong-my-5158012.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-19T19:30+07:00",
+      "excerpt": "Nutifood tiếp nhận quyền sở hữu Nourisha - thương hiệu dinh dưỡng cho người trưởng thành Mỹ, hướng đến nâng cao chất lượng sản phẩm và mở rộng thị trường quốc tế.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/19/1-1797682915-6546-1797682970.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=gdXXJmuLwqDeBCBunDRGeA",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Thanh khoản chứng khoán: Hàng nghìn tỉ đồng cổ phiếu đổi chủ giữa lúc sức mua suy giảm",
+      "link": "https://tuoitre.vn/thanh-khoan-chung-khoan-hang-nghin-ti-dong-co-phieu-doi-chu-giua-luc-suc-mua-suy-giam-100261219185601118.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-19T22:07+07:00",
+      "excerpt": "Giao dịch thỏa thuận ngày càng chiếm tỉ trọng lớn trong tổng giá trị mua bán cổ phiếu, trong khi hoạt động đặt lệnh thu hẹp ở cả chiều mua và bán.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/chung-khoan-tuan-moi-17627443816081322897795-17976804923681886221378-0-0-469-750-crop-17976808843482122603545.png",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Ngoại giao văn hóa: Mềm mại mà bền chặt",
+      "link": "https://tuoitre.vn/ngoai-giao-van-hoa-mem-mai-ma-ben-chat-100261219205010242.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-19T22:02+07:00",
+      "excerpt": "Những bức tranh, tấm lụa hay một bát phở sẽ góp phần gắn kết bền chặt tình hữu nghị giữa Việt Nam với hai nước Singapore và Thái Lan.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/phu-nhan-ngo-phuong-ly-nam-ninh-15-17764338806402038006822-47-107-1580-2560-crop-17976927166871160924403.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Trời rét đậm, người Hà Nội vẫn lên phố ăn kem, đón Giáng sinh sớm",
+      "link": "https://tuoitre.vn/troi-ret-dam-nguoi-ha-noi-van-len-pho-an-kem-don-giang-sinh-som-100261219211546666.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-19T22:01+07:00",
+      "excerpt": "Dù trời rét đậm, nhiều bạn trẻ vẫn mặc áo khoác dày, quàng khăn kín cổ, rủ nhau lên hồ Gươm, Nhà thờ Lớn vui chơi, chụp ảnh đón Giáng sinh sớm.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/hjyuk-1797689280926219476915-9-0-1609-2560-crop-17976898676811597457306.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Á hậu Khánh Như: 'Tôi không vội kết hôn'",
+      "link": "https://vnexpress.net/a-hau-khanh-nhu-toi-khong-voi-ket-hon-5154160.html",
+      "source": "VnExpress Giải trí",
+      "lang": "vi",
+      "published": "2026-12-19T19:26+07:00",
+      "excerpt": "Người đẹp Khánh Như nói cô cùng nam vương Tuấn Ngọc ưu tiên phát triển sự nghiệp thay vì áp lực kết hôn ở tuổi đôi mươi.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/19/954504431117219946563032638766-2768-7254-1797683534.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O9kXRNNpJAZ7075zfaPHEw",
       "used": false
     },
     {
@@ -468,29 +512,7 @@
       "published": "2026-12-19T16:27+07:00",
       "excerpt": "Khoảnh khắc diễn viên Margaret Qualley \"đi giày như không\" tới buổi quảng bá phim hay Justin Bieber mặc quần đùi lên sân khấu hút nhiều bình luận.",
       "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/19/phong-cach-gay-tranh-cai-1797658595.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=BXAWrqZ0ygTYiMGK2kGicQ",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Phát huy bản lĩnh, trách nhiệm của lực lượng gìn giữ hòa bình Việt Nam tại Abyei",
-      "link": "https://tuoitre.vn/phat-huy-ban-linh-trach-nhiem-cua-luc-luong-gin-giu-hoa-binh-viet-nam-tai-abyei-10026121912354463.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-19T16:00+07:00",
-      "excerpt": "Trong khuôn khổ chuyến công tác tại khu vực Abyei, Đoàn công tác liên ngành Việt Nam do Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, Tổ trưởng Tổ công tác liên ngành về việc Việt Nam tham gia hoạt động…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/img6556-17976581123241759760679-85-0-1366-2049-crop-17976584661971102405715.jpg",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Tình cảm đặc biệt của người dân Abyei dành cho đoàn công tác liên ngành Việt Nam",
-      "link": "https://tuoitre.vn/tinh-cam-dac-biet-cua-nguoi-dan-abyei-danh-cho-doan-cong-tac-lien-nganh-viet-nam-100261219105943139.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-19T16:00+07:00",
-      "excerpt": "Đoàn công tác liên ngành Việt Nam do Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, làm trưởng đoàn, đã được người dân Abyei đón tiếp nồng hậu trong chuyến thăm và làm việc tại phái bộ UNISFA.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/img6508-1797652408351461463177-107-0-1707-2560-crop-17976526147781180574514-229-0-1250-1633-crop-17976716008991044844475.jpg",
-      "used": false
+      "used": true
     },
     {
       "category": "Trending",
@@ -505,21 +527,37 @@
     },
     {
       "category": "Trending",
-      "title": "Võ Hạ Trâm treo cao người hát giữa phố đi bộ",
-      "link": "https://vnexpress.net/vo-ha-tram-treo-cao-nguoi-hat-giua-pho-di-bo-5157899.html",
-      "source": "VnExpress Giải trí",
+      "title": "Giám đốc Công ty Sài Gòn House bị bắt",
+      "link": "https://vnexpress.net/giam-doc-cong-ty-sai-gon-house-bi-bat-5157889.html",
+      "source": "VnExpress Tin nổi bật",
       "lang": "vi",
-      "published": "2026-12-19T14:56+07:00",
-      "excerpt": "Ca sĩ Võ Hạ Trâm được cổ vũ khi vừa thể hiện nốt cao vừa treo người giữa phố đi bộ Nguyễn Huệ, trước hàng nghìn khán giả.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/19/vohatramtop22-1797657223-1914-1797657459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fDpXN0a-rHoRFRbFHm2uBQ",
+      "published": "2026-12-19T11:25+07:00",
+      "excerpt": "Trần Tấn Đạt, Giám đốc Công ty Sài Gòn House, đưa thông tin gian dối về bất động sản, dùng giấy tờ giả để huy động vốn của nhiều người.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/111-1797654322-2433-1797654351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBaO2f2FeLEcaO9MuuWeOA",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
+      "link": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2026-12-19T11:00+07:00",
+      "excerpt": "Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/afp-d8rt6kx-v1-highres-philipp-2874-4169-1797567524.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VvOv4aCsVLStym1Vn6P6yw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Hàng xóm vụ cháy ở Cần Thơ: 'Lửa bùng lên chỉ vài phút'",
+      "link": "https://vnexpress.net/hang-xom-vu-chay-o-can-tho-lua-bung-len-chi-vai-phut-5157846.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2026-12-19T10:13+07:00",
+      "excerpt": "Sống gần dãy nhà cháy ở chợ Trung An, chị Nhật Thảo nghe tiếng hàng xóm hô hoán cầu cứu khi 5 người trong một gia đình mắc kẹt, nhiều người tìm cách dập lửa nhưng bất thành.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Lark20261219102313-1797650616-8328-1797650640.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=en-1GzLV5CL5fRSVCoLwhg&t=image",
       "used": false
     }
   ],
-  "errors": [
-    {
-      "source": "VnExpress Tin nổi bật",
-      "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-      "error": "HTTPSConnectionPool(host='vnexpress.net', port=443): Read timed out. (read timeout=20)"
-    }
-  ]
+  "errors": []
 }
