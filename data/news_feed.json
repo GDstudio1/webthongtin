@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 02:52:11",
+  "updated_at": "2026-12-20 06:08:40",
   "items": [
     {
       "category": "Công nghệ",
@@ -29,39 +29,13 @@
     },
     {
       "category": "Công nghệ",
-      "title": "Xteink X4 Classic là một thiết bị đọc sách mini tuyệt vời nhưng không thực sự gây xao lãng",
-      "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-20T01:00+07:00",
-      "excerpt": "Với mức giá 59 USD hiện đang được bán, X4 Classic có sức hấp dẫn khá lớn, nhưng hãy cẩn thận với sức hấp dẫn của cửa hàng ứng dụng của nó.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
-      "title_original": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Những tiện ích tốt nhất giúp việc đi lại dễ dàng hơn trong mùa lễ này",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-20T00:23+07:00",
-      "excerpt": "Du lịch có thể căng thẳng và mệt mỏi, đặc biệt là những chuyến bay đường dài hoặc những chuyến đi đường dài, nhưng việc trang bị những thiết bị và phụ kiện phù hợp có thể giúp mọi hành trình trở nên thoải mái và thuận…",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
-      "title_original": "The best gadgets to make traveling easier this holiday season",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
       "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
       "link": "https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html",
       "source": "VnExpress Số hóa",
       "lang": "vi",
       "published": "2026-12-20T00:00+07:00",
       "excerpt": "Việc SpaceX ngừng sử dụng tàu Dragon để phát triển tên lửa Starship đang đẩy các công ty vận hành trạm vũ trụ tư nhân vào thế khó khi không có phương tiện chở người lên quỹ đạo.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/VNECrew-1797504964-8873-1797505220.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5qAQbmFpCnkgXWMqAey8KQ",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/17/VNECrew-1797504964-8873-1797505220.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5qAQbmFpCnkgXWMqAey8KQ",
       "used": false
     },
     {
@@ -107,7 +81,7 @@
       "lang": "vi",
       "published": "2026-12-19T20:28+07:00",
       "excerpt": "Levent Alpöge, thành viên nhóm kỹ thuật tại Anthropic, xin lỗi vì những bài viết khó hiểu trên X và các bản chứng minh toán học lộn xộn.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/vnemath17956055472624179560562-8751-2267-1797683377.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jA0icFzrdvoMHmAc13ksUA",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/vnemath17956055472624179560562-8751-2267-1797683377.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jA0icFzrdvoMHmAc13ksUA",
       "used": false
     },
     {
@@ -121,6 +95,28 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
       "title_original": "Trump aims to cement lax methane rules for oil and gas",
       "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+      "link": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
+      "source": "Tuổi Trẻ Nhịp sống số",
+      "lang": "vi",
+      "published": "2026-12-19T17:34+07:00",
+      "excerpt": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/screenshot-2026-12-19-at-170103-1797674521166543633505-0-1-529-847-crop-17976745654361123376062.png",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Samsung để lộ dấu hiệu đầu tiên về Galaxy S27 FE",
+      "link": "https://thanhnien.vn/samsung-de-lo-dau-hieu-dau-tien-ve-galaxy-s27-fe-185261219112254965.htm",
+      "source": "Thanh Niên Công nghệ",
+      "lang": "vi",
+      "published": "2026-12-19T16:30+07:00",
+      "excerpt": "Hồ sơ hải quan vừa hé lộ mã hiệu mới của Samsung, làm dấy lên đồn đoán về sự xuất hiện của Galaxy S27 FE.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/1-1797654009152390171464-0-21-810-1317-crop-17976540156301578921185.jpg",
       "used": false
     },
     {
@@ -164,39 +160,13 @@
     },
     {
       "category": "AI",
-      "title": "EFF kêu gọi Google cho phép mọi người tắt AI trong Tìm kiếm, ra mắt tiện ích mở rộng loại bỏ AI",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-19T05:19+07:00",
-      "excerpt": "Nhóm quyền kỹ thuật số cũng giới thiệu một tiện ích mở rộng trình duyệt miễn phí giúp loại bỏ các bản tóm tắt do AI tạo ra khỏi Google và Bing.",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-      "title_original": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Anthropic muốn tăng tốc độ phát triển AI. Phố Wall đang đặt cược vào khả năng tăng tốc.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-19T03:48+07:00",
-      "excerpt": "Phố Wall dự kiến ​​doanh thu nghìn tỷ đô la cho Anthropic, ngay cả khi công ty AI, các nhà nghiên cứu an toàn và các nhà lập pháp thúc đẩy các hạn chế về tốc độ phát triển của các mô hình AI ngày càng mạnh mẽ.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-      "title_original": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
       "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
       "link": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html",
       "source": "VnExpress Khoa học",
       "lang": "vi",
       "published": "2026-12-19T00:00+07:00",
       "excerpt": "Tạp chí khoa học danh tiếng của Mỹ Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo (AI) là đột phá nghiên cứu quan trọng nhất năm 2026.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/DSC00354-JPG-5929-1797578709.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ow6KeCzRUK_Plyxk-xSNrw",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/DSC00354-JPG-5929-1797578709.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ow6KeCzRUK_Plyxk-xSNrw",
       "used": true
     },
     {
@@ -207,7 +177,7 @@
       "lang": "vi",
       "published": "2026-12-18T20:23+07:00",
       "excerpt": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/mang-luoi-jpeg-1797601743-7702-1797601760.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ruP-wghI4Et75zYV-11wXw",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/mang-luoi-jpeg-1797601743-7702-1797601760.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ruP-wghI4Et75zYV-11wXw",
       "used": false
     },
     {
@@ -218,7 +188,7 @@
       "lang": "vi",
       "published": "2026-12-18T14:00+07:00",
       "excerpt": "Jack Clark, nhà đồng sáng lập Anthropic, dự báo tốc độ phát triển AI năm 2027 sẽ gấp 10 lần năm nay, nhưng cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/dsc50591-1797565501-1587-1797565962.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YjUm3IVgTqEIhZ2NO0-qFQ",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/18/dsc50591-1797565501-1587-1797565962.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YjUm3IVgTqEIhZ2NO0-qFQ",
       "used": false
     },
     {
@@ -308,7 +278,7 @@
       "lang": "vi",
       "published": "2026-12-19T15:54+07:00",
       "excerpt": "Người đàn ông cuối cùng của một bộ tộc chưa rõ tên sống một mình ít nhất 26 năm giữa rừng Amazon và sau khi ông mất, khu rừng thành vườn quốc gia.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/19/anh-man-hinh-luc-1797656349-4709-1797656740.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OWswIZ2S4DC6grNOuCSU7g",
+      "image": "https://i1-dulich.vnecdn.net/2026/12/19/anh-man-hinh-luc-1797656349-4709-1797656740.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=OWswIZ2S4DC6grNOuCSU7g",
       "used": false
     },
     {
@@ -346,6 +316,17 @@
     },
     {
       "category": "Tài chính",
+      "title": "Mạch ngầm kiều hối",
+      "link": "https://thanhnien.vn/mach-ngam-kieu-hoi-185261219220111768.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-20T06:00+07:00",
+      "excerpt": "Mỗi dịp tết đến xuân về, nhiều gia đình nhận được kiều hối từ người thân ở nước ngoài gửi về, và đây là dòng vốn \"vàng\" góp phần phát triển kinh tế - xã hội của đất nước nhiều năm qua.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-1-luong-kieu-hoi-am-tham-chay-ve-vn-hang-nam-la-dong-von-vang-de-phat-trien-dat-nuocanh-ngoc-thang-17976919075481115045887-0-0-1600-2560-crop-17976920002191804349922-17976920158311885423633.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
       "title": "Tin tức sáng 20-12: TP.HCM rà soát hộ nghèo, cận nghèo, mới thoát nghèo; Đồng Nai tuyển nhiều lao động",
       "link": "https://tuoitre.vn/tin-tuc-sang-20-12-tphcm-ra-soat-ho-ngheo-can-ngheo-moi-thoat-ngheo-dong-nai-tuyen-nhieu-lao-dong-100261219230239081.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -363,7 +344,7 @@
       "lang": "vi",
       "published": "2026-12-20T00:13+07:00",
       "excerpt": "Thị trường biến động mở ra cơ hội mua cổ phiếu giá thấp, nhưng cũng tiềm ẩn rủi ro bắt đáy sớm, cần lưu ý gì trước khi xuống tiền?",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/19/chungkhoan-jpg-1797645025-9966-1797645046.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ppZC34gQm_WRMF0j6HiQxQ",
+      "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/19/chungkhoan-jpg-1797645025-9966-1797645046.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ppZC34gQm_WRMF0j6HiQxQ",
       "used": false
     },
     {
@@ -444,14 +425,14 @@
       "used": false
     },
     {
-      "category": "Tài chính",
-      "title": "DCL dứt chuỗi giảm sàn",
-      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
-      "source": "Vietstock Cổ phiếu",
+      "category": "Trending",
+      "title": "Cody Gakpo lập cú đúp đưa Liverpool lên vị trí thứ ba",
+      "link": "https://tuoitre.vn/cody-gakpo-lap-cu-dup-dua-liverpool-len-vi-tri-thu-ba-100261220050235939.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
       "lang": "vi",
-      "published": "2026-12-19T20:30+07:00",
-      "excerpt": "Chuỗi khóa sàn liên tục 21 phiên của cổ phiếu DCL (CTCP Dược phẩm Cửu Long) bất ngờ chấm dứt tại phiên thứ 22, với hơn 18.4 triệu cp được giao dịch trong phiên 18/12.",
-      "image": "https://image.vietstock.vn/2026/12/19/bo-gau-giai-cuu-dcl_1138725.jpg",
+      "published": "2026-12-20T05:16+07:00",
+      "excerpt": "Tiền đạo người Hà Lan Cody Gakpo đã giúp Liverpool đánh bại Tottenham 2-1 trên sân nhà Anfield, qua đó đưa đoàn quân của HLV Andoni Iraola vươn lên vị trí thứ ba tại Premier League.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/capture-1797717605143666313928-0-0-384-615-crop-1797717721200414083743.jpg",
       "used": false
     },
     {
@@ -467,24 +448,13 @@
     },
     {
       "category": "Trending",
-      "title": "Haaland lập cú đúp giúp Man City đánh bại Hull City",
-      "link": "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-20T00:45+07:00",
-      "excerpt": "Tiền đạo Erling Haaland tỏa sáng với hai bàn thắng, giúp Man City giành chiến thắng trước Hull City.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/19/haaland-17977006212121849016999-0-26-315-530-crop-17977009146111433037522.jpg",
-      "used": false
-    },
-    {
-      "category": "Trending",
       "title": "The Face Vietnam 2026 trao hai giải quán quân",
       "link": "https://vnexpress.net/the-face-vietnam-2026-trao-hai-giai-quan-quan-5158039.html",
       "source": "VnExpress Giải trí",
       "lang": "vi",
       "published": "2026-12-20T00:00+07:00",
       "excerpt": "Cô gái 1,48 m Thư Thor và người mẫu 1,82 m Hương Nguyên cùng đoạt quán quân The Face Vietnam mùa thứ năm.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/19/Top1-1797698122-3474-1797698798.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zdpNxLjzHMH-yYPxP_ll3Q",
+      "image": "https://i1-giaitri.vnecdn.net/2026/12/19/Top1-1797698122-3474-1797698798.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zdpNxLjzHMH-yYPxP_ll3Q",
       "used": false
     },
     {
@@ -495,7 +465,7 @@
       "lang": "vi",
       "published": "2026-12-20T00:00+07:00",
       "excerpt": "Từ cuốn sổ gạo, tấm tem phiếu ở Hà Nội đến tờ áp phích cải lương được nâng niu ở TP HCM, những kỷ vật thời bao cấp lưu giữ ký ức về một giai đoạn thiếu thốn mà đậm tình người.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/16/hinhminhhoa3-1797401320-5397-1797401470.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2s1RvyAKWUCeTtksTTZSbA",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/16/hinhminhhoa3-1797401320-5397-1797401470.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2s1RvyAKWUCeTtksTTZSbA",
       "used": false
     },
     {
@@ -506,40 +476,40 @@
       "lang": "vi",
       "published": "2026-12-20T00:00+07:00",
       "excerpt": "Món mì nóng cùng trứng luộc, nắm cơm onigiri ở thế giới Ghibli được Hayao Miyazaki khắc họa tỉ mỉ, trở thành dấu ấn trong tác phẩm hoạt hình.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/19/12191-1797695996-2486-1797696226.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=DeANIcSb9mBGb3-TOd0sOg&t=image",
+      "image": "https://i1-giaitri.vnecdn.net/2026/12/19/12191-1797695996-2486-1797696226.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=DeANIcSb9mBGb3-TOd0sOg&t=image",
       "used": false
     },
     {
       "category": "Trending",
-      "title": "Giám đốc Công ty Sài Gòn House bị bắt",
-      "link": "https://vnexpress.net/giam-doc-cong-ty-sai-gon-house-bi-bat-5157889.html",
+      "title": "Cháy dãy nhà trong chợ ở Cần Thơ, tìm kiếm 5 người mất tích",
+      "link": "https://vnexpress.net/chay-day-nha-trong-cho-o-can-tho-tim-kiem-5-nguoi-mat-tich-5157815.html",
       "source": "VnExpress Tin nổi bật",
       "lang": "vi",
-      "published": "2026-12-19T11:25+07:00",
-      "excerpt": "Trần Tấn Đạt, Giám đốc Công ty Sài Gòn House, đưa thông tin gian dối về bất động sản, dùng giấy tờ giả để huy động vốn của nhiều người.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/111-1797654322-2433-1797654351.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nBaO2f2FeLEcaO9MuuWeOA",
+      "published": "2026-12-19T08:05+07:00",
+      "excerpt": "Sáu căn nhà tại khu vực chợ Trung An, phường Trung Nhứt bốc cháy dữ dội rạng sáng 19/12, lực lượng chức năng đang tìm kiếm 5 người nghi mắc kẹt bên trong.",
+      "image": "https://i1-vnexpress.vnecdn.net/2026/12/19/958280114-n-1797642456-7387-1797642461.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=XGQXRaCRDgaW0C5M8mp3DA",
       "used": false
     },
     {
       "category": "Trending",
-      "title": "Hành trình trỗi dậy và sụp đổ của 'nữ hoàng drama' Philippines",
-      "link": "https://vnexpress.net/hanh-trinh-troi-day-va-sup-do-cua-nu-hoang-drama-philippines-5157431.html",
+      "title": "Giải mật thể thao: Ý nghĩa đường bán nguyệt trước vùng cấm trên sân bóng",
+      "link": "https://vnexpress.net/giai-mat-the-thao-y-nghia-duong-ban-nguyet-truoc-vung-cam-tren-san-bong-5157659.html",
       "source": "VnExpress Tin nổi bật",
       "lang": "vi",
-      "published": "2026-12-19T11:00+07:00",
-      "excerpt": "Từng đưa ông Marcos lên chiếc ghế Tổng thống Philippines bằng liên minh hai gia tộc quyền lực, bà Sara Duterte nay lại gục ngã trước bản án phế truất.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/afp-d8rt6kx-v1-highres-philipp-2874-4169-1797567524.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VvOv4aCsVLStym1Vn6P6yw",
+      "published": "2026-12-19T07:03+07:00",
+      "excerpt": "Đường bán nguyệt hay đường chữ D trước vùng cấm địa là biểu tượng và gắn liền với lịch sử phát triển của sân bóng đá hiện đại, dù mục đích đơn giản chỉ là đảm bảo tính công bằng.",
+      "image": "https://i1-thethao.vnecdn.net/2026/12/18/Vsaolicmtngbnnguytngaybnngoivn-6685-6197-1797580811.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vLzUoKwRmLK4fPPw7IcM3Q",
       "used": false
     },
     {
       "category": "Trending",
-      "title": "Hàng xóm vụ cháy ở Cần Thơ: 'Lửa bùng lên chỉ vài phút'",
-      "link": "https://vnexpress.net/hang-xom-vu-chay-o-can-tho-lua-bung-len-chi-vai-phut-5157846.html",
+      "title": "Vợ chồng Hà Nội bán đất trong ngày, về biển nuôi con",
+      "link": "https://vnexpress.net/vo-chong-ha-noi-ban-dat-trong-ngay-ve-bien-nuoi-con-5156061.html",
       "source": "VnExpress Tin nổi bật",
       "lang": "vi",
-      "published": "2026-12-19T10:13+07:00",
-      "excerpt": "Sống gần dãy nhà cháy ở chợ Trung An, chị Nhật Thảo nghe tiếng hàng xóm hô hoán cầu cứu khi 5 người trong một gia đình mắc kẹt, nhiều người tìm cách dập lửa nhưng bất thành.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/Lark20261219102313-1797650616-8328-1797650640.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=en-1GzLV5CL5fRSVCoLwhg&t=image",
+      "published": "2026-12-19T06:30+07:00",
+      "excerpt": "Quyết định rời thủ đô ngay khi con nằm viện, vợ chồng anh Nguyễn Anh Tú chấp nhận giảm nửa thu nhập để đổi lấy sức khỏe cho bốn con.",
+      "image": "https://i1-giadinh.vnecdn.net/2026/12/18/nha-trang-1797611232-9728-1797611590.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=prg3s9TuFSjs8oaHgapY5A",
       "used": false
     }
   ],
