@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-12-09",
+  "source": "Endless Social radar - TikTok Việt Nam, 09/12/2026 12:48 UTC",
+  "note": "Xếp theo tổng lượt xem hashtag do TikTok công bố; growth ghi khung thời gian ghi nhận.",
+  "trends": [
+    {
+      "hashtag": "#capcut",
+      "platform": "TikTok",
+      "views": "18,2T lượt xem",
+      "growth": "7 ngày",
+      "summary": "Hashtag có tổng lượt xem lớn nhất trong nhóm theo dõi, gắn với video dựng bằng CapCut."
+    },
+    {
+      "hashtag": "#xuhuong",
+      "platform": "TikTok",
+      "views": "6,4T lượt xem",
+      "growth": "7 ngày",
+      "summary": "Vẫn là hashtag phổ quát nhất của TikTok Việt Nam, nơi nội dung mới được gắn để tiếp cận đề xuất."
+    },
+    {
+      "hashtag": "#xuhuongtiktok",
+      "platform": "TikTok",
+      "views": "2,2T lượt xem",
+      "growth": "7 ngày",
+      "summary": "Biến thể của #xuhuong, thường dùng cho video giải trí ngắn và thử thách mới."
+    },
+    {
+      "hashtag": "#learnontiktok",
+      "platform": "TikTok",
+      "views": "1,6T lượt xem",
+      "growth": "7 ngày",
+      "summary": "Nhóm nội dung giáo dục, mẹo vặt và kiến thức ngắn tiếp tục được đề xuất mạnh."
+    },
+    {
+      "hashtag": "#xh",
+      "platform": "TikTok",
+      "views": "1,4T lượt xem",
+      "growth": "7 ngày",
+      "summary": "Dạng viết tắt của xu hướng, xuất hiện dày trong phần mô tả video đời sống."
+    }
+  ]
+}

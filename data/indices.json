@@ -1,0 +1,111 @@
+{
+  "updated_at": "2026-12-19 17:01:40",
+  "items": [
+    {
+      "id": "gold_sjc",
+      "name": "Vàng SJC",
+      "symbol": "SJC",
+      "price": "135,5 Tr",
+      "change": "—",
+      "is_up": true,
+      "category": "Vàng & Kim loại",
+      "_baseline": {
+        "date": "2026-12-19",
+        "value": 135.5,
+        "prev_value": null
+      },
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40",
+      "flat": true
+    },
+    {
+      "id": "gold_xau",
+      "name": "Vàng Thế Giới",
+      "symbol": "XAU/USD",
+      "price": "$3.657,61",
+      "change": "-1,51%",
+      "is_up": false,
+      "category": "Vàng & Kim loại",
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40"
+    },
+    {
+      "id": "oil_brent",
+      "name": "Dầu Brent",
+      "symbol": "BRENT",
+      "price": "$90,02",
+      "change": "+0,40%",
+      "is_up": true,
+      "category": "Năng lượng",
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40"
+    },
+    {
+      "id": "oil_wti",
+      "name": "Dầu WTI",
+      "symbol": "WTI",
+      "price": "$80,69",
+      "change": "-0,27%",
+      "is_up": false,
+      "category": "Năng lượng",
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40"
+    },
+    {
+      "id": "xang_ron95",
+      "name": "Xăng RON 95",
+      "symbol": "E10 RON95",
+      "unit": "đ/lít",
+      "category": "Năng lượng",
+      "price": "18.040",
+      "_baseline": {
+        "date": "2026-12-19",
+        "value": 18040.0,
+        "prev_value": null
+      },
+      "change": "—",
+      "is_up": true,
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40",
+      "flat": true
+    },
+    {
+      "id": "vnindex",
+      "name": "VN-Index",
+      "symbol": "VNINDEX",
+      "price": "1.657,60",
+      "change": "-0,10%",
+      "is_up": false,
+      "category": "Chứng khoán",
+      "updated_at": "2026-12-16 16:00:00"
+    },
+    {
+      "id": "btc_usd",
+      "name": "Bitcoin",
+      "symbol": "BTC/USD",
+      "price": "$47.023",
+      "change": "+5,88%",
+      "is_up": true,
+      "category": "Tiền số",
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40"
+    },
+    {
+      "id": "usd_vnd",
+      "name": "Tỷ giá USD/VND",
+      "symbol": "USD/VND",
+      "price": "26.250",
+      "change": "—",
+      "is_up": true,
+      "category": "Ngoại tệ",
+      "_baseline": {
+        "date": "2026-12-19",
+        "value": 26250.0,
+        "prev_value": null
+      },
+      "source": "webgia.com",
+      "updated_at": "2026-12-19 17:01:40",
+      "flat": true
+    }
+  ]
+}

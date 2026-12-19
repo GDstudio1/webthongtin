@@ -1,0 +1,46 @@
+{
+  "_ghi_chu": "Danh sách nguồn RSS uy tín theo chuyên mục. Thêm/bớt nguồn bằng cách sửa mảng bên dưới rồi chạy: python scripts/fetch_rss.py",
+  "max_age_days": 3,
+  "max_items_per_category": 10,
+  "sources": {
+    "Công nghệ": [
+      { "name": "VnExpress Số hóa", "url": "https://vnexpress.net/rss/so-hoa.rss", "lang": "vi" },
+      { "name": "Tuổi Trẻ Nhịp sống số", "url": "https://tuoitre.vn/rss/nhip-song-so.rss", "lang": "vi" },
+      { "name": "Thanh Niên Công nghệ", "url": "https://thanhnien.vn/rss/cong-nghe.rss", "lang": "vi" },
+      { "name": "Dân trí Công nghệ", "url": "https://dantri.com.vn/rss/cong-nghe.rss", "lang": "vi" },
+      { "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "lang": "en" },
+      { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en" },
+      { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "lang": "en" },
+      { "name": "BBC Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "lang": "en" }
+    ],
+    "AI": [
+      { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "lang": "en" },
+      { "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "lang": "en" },
+      { "name": "MIT Technology Review AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "lang": "en" },
+      { "name": "VnExpress Khoa học", "url": "https://vnexpress.net/rss/khoa-hoc.rss", "lang": "vi", "keywords": ["AI", "trí tuệ nhân tạo", "ChatGPT", "Gemini", "Claude", "OpenAI", "robot", "chatbot", "mô hình ngôn ngữ"] }
+    ],
+    "Du lịch": [
+      { "name": "VnExpress Du lịch", "url": "https://vnexpress.net/rss/du-lich.rss", "lang": "vi" },
+      { "name": "Tuổi Trẻ Du lịch", "url": "https://tuoitre.vn/rss/du-lich.rss", "lang": "vi" },
+      { "name": "Thanh Niên Du lịch", "url": "https://thanhnien.vn/rss/du-lich.rss", "lang": "vi" },
+      { "name": "Dân trí Du lịch", "url": "https://dantri.com.vn/rss/du-lich.rss", "lang": "vi" },
+      { "name": "Skift", "url": "https://skift.com/feed/", "lang": "en" }
+    ],
+    "Tài chính": [
+      { "name": "VnExpress Kinh doanh", "url": "https://vnexpress.net/rss/kinh-doanh.rss", "lang": "vi" },
+      { "name": "Tuổi Trẻ Kinh doanh", "url": "https://tuoitre.vn/rss/kinh-doanh.rss", "lang": "vi" },
+      { "name": "Thanh Niên Kinh tế", "url": "https://thanhnien.vn/rss/kinh-te.rss", "lang": "vi" },
+      { "name": "Dân trí Kinh doanh", "url": "https://dantri.com.vn/rss/kinh-doanh.rss", "lang": "vi" },
+      { "name": "VietnamPlus Kinh tế", "url": "https://www.vietnamplus.vn/rss/kinhte-311.rss", "lang": "vi" },
+      { "name": "CafeF Chứng khoán", "url": "https://cafef.vn/thi-truong-chung-khoan.rss", "lang": "vi" },
+      { "name": "Vietstock Cổ phiếu", "url": "https://vietstock.vn/830/chung-khoan/co-phieu.rss", "lang": "vi" },
+      { "name": "CNBC Finance", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html", "lang": "en" },
+      { "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "lang": "en" }
+    ],
+    "Trending": [
+      { "name": "VnExpress Tin nổi bật", "url": "https://vnexpress.net/rss/tin-noi-bat.rss", "lang": "vi" },
+      { "name": "Tuổi Trẻ Tin mới nhất", "url": "https://tuoitre.vn/rss/tin-moi-nhat.rss", "lang": "vi" },
+      { "name": "VnExpress Giải trí", "url": "https://vnexpress.net/rss/giai-tri.rss", "lang": "vi" }
+    ]
+  }
+}

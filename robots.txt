@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gdstudio1.github.io/webthongtin/sitemap.xml

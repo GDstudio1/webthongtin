@@ -1,0 +1,87 @@
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # Mỗi giờ (phút 17, giờ UTC): lấy tin RSS + giá webgia.com rồi đăng lại web.
+    # GitHub có thể chạy trễ vài phút đến vài chục phút khi hệ thống bận.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit lại data/news_feed.json + data/indices.json
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Lần chạy theo lịch / bấm tay: lấy dữ liệu mới. Lỗi mạng không chặn việc deploy.
+      - name: Fetch latest RSS news
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python scripts/fetch_rss.py
+
+      - name: Update prices from webgia.com
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python scripts/fetch_webgia.py
+
+      - name: Validate data
+        run: python scripts/validate_data.py
+
+      # Lưu dữ liệu mới vào repo để giữ giá hôm trước (so sánh tăng/giảm) cho lần chạy sau
+      - name: Commit refreshed data
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news_feed.json data/indices.json
+          if git diff --cached --quiet; then
+            echo "Không có dữ liệu mới để commit."
+            exit 0
+          fi
+          git commit -m "Tự động cập nhật tin RSS và chỉ số giá"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Build article pages, feed, robots
+        run: python scripts/build_article_pages.py
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

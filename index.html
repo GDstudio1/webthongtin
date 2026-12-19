@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THÔNG TIN 24/7 — Công nghệ, AI, Tài chính, Du lịch & Trending</title>
+  <meta name="description" content="THÔNG TIN 24/7 — tạp chí tin tức tổng hợp về công nghệ, AI, tài chính, du lịch và xu hướng số." />
+  <link rel="canonical" href="./" />
+  <meta name="theme-color" content="#0e7aff" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="THÔNG TIN 24/7" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="THÔNG TIN 24/7 — Công nghệ, AI, Tài chính, Du lịch & Trending" />
+  <meta property="og:description" content="Tạp chí tin tức tổng hợp về công nghệ, AI, tài chính, du lịch và xu hướng số." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="THÔNG TIN 24/7 — Công nghệ, AI, Tài chính, Du lịch & Trending" />
+  <meta name="twitter:description" content="Tạp chí tin tức tổng hợp về công nghệ, AI, tài chính, du lịch và xu hướng số." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230e7aff'/%3E%3Ctext x='50' y='68' font-size='44' font-family='Arial' font-weight='900' fill='white' text-anchor='middle'%3E24%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=4" />
+
+  <script>
+    // Áp dụng theme trước khi vẽ để tránh nháy sáng/tối
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      document.documentElement.setAttribute("data-theme", savedTheme === "dark" ? "dark" : "light");
+    } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "THÔNG TIN 24/7",
+    "inLanguage": "vi-VN",
+    "description": "Tạp chí tin tức tổng hợp về công nghệ, AI, tài chính, du lịch và xu hướng số."
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng, đến nội dung</a>
+
+  <!-- Thanh chỉ số thị trường -->
+  <div class="ticker">
+    <div class="container ticker-inner">
+      <span class="ticker-label">CHỈ SỐ 24/7</span>
+      <div class="ticker-track">
+        <div id="indices-ticker" class="ticker-marquee"></div>
+      </div>
+      <button class="btn-pause" type="button" onclick="toggleTicker(this)" aria-label="Tạm dừng chạy chỉ số" aria-pressed="false">⏸</button>
+      <button class="btn-ticker" type="button" onclick="openIndicesModal()">Bảng giá chi tiết</button>
+    </div>
+  </div>
+
+  <!-- Header & điều hướng -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#/">THÔNG TIN <span>24/7</span></a>
+
+      <nav class="navbar" id="category-nav" aria-label="Chuyên mục"></nav>
+
+      <div class="header-actions">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg>
+          <input id="search-input" type="search" placeholder="Tìm bài viết, hashtag..." oninput="handleSearch(this.value)" aria-label="Tìm kiếm bài viết" autocomplete="off" />
+        </div>
+        <button class="icon-btn" type="button" onclick="toggleTheme()" title="Đổi giao diện Sáng/Tối" aria-label="Đổi giao diện Sáng/Tối">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <p id="search-status" class="sr-only" aria-live="polite"></p>
+
+  <!-- Nội dung chính -->
+  <main class="container main" id="main-content">
+    <div id="app-content">
+      <div class="empty">Đang tải dữ liệu tin tức...</div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="wordmark">THÔNG TIN <span>24/7</span></div>
+        <p>Hệ thống tổng hợp tin tức tự động hóa bằng AI — cập nhật công nghệ, AI, tài chính, du lịch và xu hướng số mỗi ngày.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Chuyên mục</h4>
+        <ul>
+          <li><a href="#/muc/cong-nghe">Công nghệ</a></li>
+          <li><a href="#/muc/ai">AI</a></li>
+          <li><a href="#/muc/du-lich">Du lịch</a></li>
+          <li><a href="#/muc/tai-chinh">Tài chính</a></li>
+          <li><a href="#/muc/trending">Trending</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Dữ liệu &amp; Tự động hóa</h4>
+        <ul>
+          <li><a href="#" onclick="openIndicesModal(); return false;">Bảng chỉ số thị trường</a></li>
+          <li><a href="data/articles.json" target="_blank" rel="noopener">Kho bài viết (JSON)</a></li>
+          <li><a href="feed.xml" target="_blank" rel="noopener">RSS feed</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 THÔNG TIN 24/7 — Hệ thống tổng hợp tin tức tự động hóa bằng AI.</span>
+      <span>Số liệu thị trường chỉ mang tính tham khảo.</span>
+    </div>
+  </footer>
+
+  <!-- Modal bảng giá chi tiết -->
+  <div id="indices-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="indices-modal-title" onclick="if(event.target===this) closeIndicesModal()">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="indices-modal-title">Bảng chỉ số thị trường chi tiết</h3>
+        <button class="modal-close" type="button" onclick="closeIndicesModal()" aria-label="Đóng bảng giá">✕</button>
+      </div>
+      <p id="indices-updated-at" style="color:var(--muted);font-size:12px;margin:0 0 12px"></p>
+      <div id="indices-table-container"></div>
+      <p style="color:var(--muted);font-size:12px;margin:14px 0 0">Số liệu chỉ mang tính tham khảo, không phải khuyến nghị đầu tư.</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="container" style="padding:20px 0">
+      <div class="notice">Trang cần JavaScript để hiển thị tin tức. Bạn vẫn có thể xem dữ liệu tại
+        <a href="data/articles.json">data/articles.json</a>.</div>
+    </div>
+  </noscript>
+
+  <script src="assets/js/app.js?v=4"></script>
+</body>
+</html>
