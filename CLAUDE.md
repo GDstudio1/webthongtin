@@ -18,6 +18,7 @@
   - `scripts/build_article_pages.py`: Sinh trang bài viết + RSS + robots + 404 (+ sitemap nếu có `site_url`).
   - `scripts/analyze_trending.py`: Chuẩn hóa `trending_raw.json` → `trending.json`, không scrape, không bịa số.
   - `scripts/fetch_rss.py`: Đọc `rss_sources.json` → ghi `news_feed.json` (hiển thị khối "Tin nhanh").
+    Mọi tin hiển thị phải là tiếng Việt: nguồn `"lang": "en"` được tự dịch (nhãn "Bản dịch"), dịch lỗi thì bỏ tin.
   - `scripts/fetch_webgia.py`: Lấy giá từ webgia.com (không có RSS) → cập nhật `indices.json`
     (Vàng SJC, XAU, WTI, Brent, BTC, USD/VND Vietcombank, xăng RON 95). VN-Index vẫn cập nhật tay.
   - `scripts/generate_articles.py`: (tùy chọn) Sinh bài bằng freellmapi, cần `FREELLM_API_KEY`; dùng chung nguồn trong `rss_sources.json`.

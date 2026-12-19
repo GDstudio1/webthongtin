@@ -473,7 +473,10 @@ function renderSidebar() {
 /* ---------- Tin nhanh từ RSS (data/news_feed.json) ---------- */
 
 function renderFeedItem(item, showCategory, showExcerpt) {
-  const lang = item.lang === "en" ? ' <span class="feed-lang">EN</span>' : "";
+  // Tin dịch tự động từ nguồn tiếng Anh: gắn nhãn, rê chuột xem tiêu đề gốc
+  const lang = item.translated
+    ? ' <span class="feed-lang" title="Dịch tự động. Tiêu đề gốc: ' + esc(item.title_original) + '">Bản dịch</span>'
+    : "";
   const link = esc(item.link);
   // Ảnh lấy từ báo gốc; nếu báo chặn hotlink thì ẩn khung ảnh đi
   const thumb = item.image

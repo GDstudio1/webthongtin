@@ -6,12 +6,15 @@ và ghi ra data/news_feed.json để hiển thị khối "Tin nhanh" trên web.
 - Chỉ lưu tiêu đề, trích đoạn ngắn, tên nguồn và link gốc (không chép toàn văn).
 - Bỏ tin cũ hơn `max_age_days`, gộp trùng theo link, mỗi nguồn tối đa 3 tin/chuyên mục.
 - Đánh dấu `used: true` nếu link đã được dùng làm source_url trong data/articles.json.
+- Nguồn tiếng Anh (`"lang": "en"`) được dịch tiêu đề + trích đoạn sang tiếng Việt
+  (`translated: true`, giữ `title_original`); dịch lỗi thì bỏ tin, không hiện tiếng Anh.
 
 Chạy: python scripts/fetch_rss.py
 """
 import re
 import sys
 import html
+import unicodedata
 import concurrent.futures as cf
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -157,6 +160,54 @@ def fetch_source(category: str, source: dict):
     return items
 
 
+TRANSLATE_URL = "https://translate.googleapis.com/translate_a/single"
+VI_MARKS = re.compile(r"[đĐ̛̣̀́̂̃̆̉]")
+
+
+def looks_vietnamese(text: str) -> bool:
+    """Có dấu tiếng Việt (sau khi tách dấu NFD) → coi là tiếng Việt."""
+    return bool(VI_MARKS.search(unicodedata.normalize("NFD", text or "")))
+
+
+def translate_vi(text: str) -> str:
+    """Dịch Anh → Việt qua dịch vụ Google Translate công khai (không cần API key)."""
+    if not text:
+        return ""
+    resp = requests.get(TRANSLATE_URL, headers=HEADERS, timeout=15, params={
+        "client": "gtx", "sl": "en", "tl": "vi", "dt": "t", "q": text,
+    })
+    resp.raise_for_status()
+    return "".join(seg[0] for seg in resp.json()[0] if seg and seg[0]).strip()
+
+
+def localize(item: dict, cache: dict, stats: dict) -> bool:
+    """Tin nguồn tiếng Anh → dịch tiêu đề + trích đoạn. Trả False nếu không dịch được (bỏ tin)."""
+    if item.get("lang", "vi") == "vi":
+        return True
+    original = item["title"]
+    old = cache.get(normalize_link(item["link"]))
+    if old and old.get("title_original") == original:
+        item["title"], item["excerpt"] = old["title"], old.get("excerpt", "")
+        stats["reused"] += 1
+    else:
+        try:
+            title_vi = translate_vi(original)
+            excerpt_vi = clean_text(translate_vi(item["excerpt"]))
+        except Exception as exc:
+            print(f"  ⚠ Không dịch được '{original[:50]}': {exc}")
+            stats["failed"] += 1
+            return False
+        if not looks_vietnamese(title_vi):
+            stats["failed"] += 1
+            return False
+        item["title"], item["excerpt"] = clean_text(title_vi), excerpt_vi
+        stats["new"] += 1
+    item["title"] = item["title"][:1].upper() + item["title"][1:]  # máy dịch hay để chữ đầu viết thường
+    item["title_original"] = original
+    item["translated"] = True
+    return True
+
+
 def main() -> int:
     config = load_json(SOURCES_FILE, None)
     if not config or not isinstance(config.get("sources"), dict):
@@ -182,6 +233,11 @@ def main() -> int:
                 errors.append({"source": src["name"], "url": src["url"], "error": str(exc)[:200]})
                 print(f"  ⚠ {src['name']}: {exc}")
 
+    # Bản dịch của lần chạy trước (theo link) để không phải dịch lại mỗi giờ
+    previous = load_json(OUTPUT_FILE, {}) or {}
+    cache = {normalize_link(it["link"]): it for it in previous.get("items", []) if it.get("translated")}
+    stats = {"new": 0, "reused": 0, "failed": 0}
+
     seen = set()
     output = []
     for cat, srcs in config["sources"].items():
@@ -201,6 +257,8 @@ def main() -> int:
             if key in seen:
                 continue
             seen.add(key)
+            if not localize(it, cache, stats):
+                continue  # không dịch được → bỏ, lấy tin kế tiếp
             it["used"] = key in used_links
             it["published"] = it["published"].isoformat(timespec="minutes")
             output.append(it)
@@ -219,6 +277,7 @@ def main() -> int:
             for it, img in zip(missing, pool.map(lambda it: fetch_og_image(it["link"]), missing)):
                 it["image"] = img
     print(f"  🖼 Có ảnh: {sum(1 for it in output if it['image'])}/{len(output)} tin")
+    print(f"  🌐 Dịch sang tiếng Việt: {stats['new']} mới, {stats['reused']} dùng lại, {stats['failed']} bỏ (lỗi dịch)")
 
     atomic_write_json(OUTPUT_FILE, {
         "updated_at": now.strftime("%Y-%m-%d %H:%M:%S"),
