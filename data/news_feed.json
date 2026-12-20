@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-21 03:08:32",
+  "updated_at": "2026-12-21 06:39:53",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Năm AI trở nên tốt hơn và phản ứng dữ dội trở nên tồi tệ hơn",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2026-12-21T06:34+07:00",
+      "excerpt": "Hôm nay, phóng viên AI cấp cao của Verge Hayden Field đã trở lại để thực hiện bài đánh giá AI cuối năm của chúng tôi, nơi chúng tôi tìm hiểu các câu hỏi của bạn về AI và cách chúng tôi đề cập đến nó. Và chúng tôi đã có…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "The year AI got better, and the backlash got worse",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "30 năm trước, Microsoft đưa Windows lên thiết bị chỉ có 2 MB RAM",
+      "link": "https://thanhnien.vn/30-nam-truoc-microsoft-dua-windows-len-thiet-bi-chi-co-2-mb-ram-185261220223615887.htm",
+      "source": "Thanh Niên Công nghệ",
+      "lang": "vi",
+      "published": "2026-12-21T06:00+07:00",
+      "excerpt": "Năm 1996, Microsoft đưa Windows CE lên máy tính bỏ túi chỉ có 2 MB RAM, mở đầu tham vọng chinh phục thiết bị di động.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/1-17977807635941677851048-16-0-1266-2000-crop-1797780768235785642384.jpg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Đạo diễn ‘Dune’ nói ‘không có AI trong phim’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-21T04:48+07:00",
+      "excerpt": "“Nếu nó thay thế sự sáng tạo của con người thì sẽ có vấn đề.”",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "title_original": "‘Dune’ director says ‘there’s no AI in the film’",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Thượng viện Mỹ thông qua các biện pháp kiểm soát xuất khẩu chip mới",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-21T04:05+07:00",
+      "excerpt": "Hạ viện có thể thông qua dự luật vào thứ Hai.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "title_original": "US Senate passes new chip export controls",
+      "translated": true,
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "Những thú vui bị đánh giá thấp của đài phát thanh internet",
@@ -29,32 +79,6 @@
     },
     {
       "category": "Công nghệ",
-      "title": "Timothée Chalamet kết thúc SNL với lời cầu xin các rào chắn AI",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-21T00:26+07:00",
-      "excerpt": "Timothée Chalamet đã kết thúc lần thứ tư dẫn chương trình “Saturday NIght Live” bằng một quả bom F và lời kêu gọi đối với ngành công nghiệp AI.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
-      "title_original": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "TechCrunch Mobility: Từ việc bán bia đến kinh doanh xe tải không người lái",
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-21T00:05+07:00",
-      "excerpt": "Chào mừng bạn quay trở lại TechCrunch Mobility, trung tâm của bạn cho tương lai của ngành vận tải và hơn bao giờ hết, vai trò của AI trong đó.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
-      "title_original": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
       "title": "Nữ lãnh đạo Anthropic giàu nhất nước Mỹ dù không học công nghệ",
       "link": "https://dantri.com.vn/cong-nghe/nu-lanh-dao-anthropic-giau-nhat-nuoc-my-du-khong-hoc-cong-nghe-20261219002146961.htm",
       "source": "Dân trí Công nghệ",
@@ -73,17 +97,6 @@
       "published": "2026-12-20T20:37+07:00",
       "excerpt": "(Dân trí) - Công ty Viettel Campuchia (Metfone) ngày 20/12 khởi công xây dựng Trung tâm Dữ liệu Ta Khmau, với tổng vốn đầu tư hơn 60 triệu USD.",
       "image": "https://cdnphoto.dantri.com.vn/-pPrk2XRRi4p76Sx-o_oiLR-m4Y=/2026/12/20/viettel-1797766928392.png",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Viettel xây trung tâm dữ liệu tại Campuchia",
-      "link": "https://vnexpress.net/viettel-xay-trung-tam-du-lieu-tai-campuchia-5158189.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-20T19:06+07:00",
-      "excerpt": "Viettel Campuchia khởi công trung tâm dữ liệu Ta Khmau với công suất 7,5 MW, quy mô thiết kế 750 tủ rack, dự kiến vận hành năm 2028.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/viettel-cam-1797767902-1351-1797768014.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gBb62grEFLBqr1270PQz7Q",
       "used": false
     },
     {
@@ -113,27 +126,38 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
-      "link": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
-      "source": "VnExpress Số hóa",
+      "category": "AI",
+      "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
+      "link": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html",
+      "source": "VnExpress Khoa học",
       "lang": "vi",
-      "published": "2026-12-20T18:50+07:00",
-      "excerpt": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/VNEGoogle-1797760382-1143-1797760452.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=uuuEJAuvUkgfkax-ZHuxKQ",
+      "published": "2026-12-21T05:00+07:00",
+      "excerpt": "Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/VNEStudent-1797747355-3148-1797747440.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3w0mvg7hJdCMjohWQj7hYQ",
       "used": false
     },
     {
       "category": "AI",
-      "title": "Martin Casado của a16z đã rất thành công trong lĩnh vực AI, anh ấy đang xây dựng Westworld của riêng mình",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "title": "Timothée Chalamet kết thúc SNL với lời cầu xin các rào chắn AI",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "source": "TechCrunch AI",
       "lang": "en",
-      "published": "2026-12-20T23:10+07:00",
-      "excerpt": "Martin Casado đã tập trung toàn lực vào AI đến mức anh ấy đang xây dựng một thế giới bền bỉ lấy cảm hứng từ Westworld và anh ấy đã chuyển giao ngôi nhà của mình cho Grokbot và để nó xây dựng một ngôi nhà \"Khoa học kỳ…",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-      "title_original": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "published": "2026-12-21T00:26+07:00",
+      "excerpt": "Timothée Chalamet đã kết thúc lần thứ tư dẫn chương trình “Saturday NIght Live” bằng một quả bom F và lời kêu gọi đối với ngành công nghiệp AI.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+      "title_original": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "translated": true,
+      "used": false
+    },
+    {
+      "category": "AI",
+      "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+      "link": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
+      "source": "VnExpress Khoa học",
+      "lang": "vi",
+      "published": "2026-12-20T18:50+07:00",
+      "excerpt": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/VNEGoogle-1797760382-1143-1797760452.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=uuuEJAuvUkgfkax-ZHuxKQ",
       "used": false
     },
     {
@@ -145,43 +169,6 @@
       "published": "2026-12-20T11:00+07:00",
       "excerpt": "Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/IMG-20261030-110638-4698-1797679988.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RWyDW7UKIz_BAGADacl3lQ",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Việt Nam cần kỹ sư AI có thể làm chủ công nghệ lõi",
-      "link": "https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html",
-      "source": "VnExpress Khoa học",
-      "lang": "vi",
-      "published": "2026-12-20T09:00+07:00",
-      "excerpt": "Việt Nam có hàng chục nghìn nhà phát triển AI, nhưng vẫn cần thêm đội ngũ đủ năng lực huấn luyện mô hình ngôn ngữ lớn, theo các chuyên gia.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/1000117798-1797689351-5148-1797689369.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iQFY9puRMu42WULYMobHvA",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Năm AI trở nên tốt hơn và phản ứng dữ dội trở nên tồi tệ hơn",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-20T07:06+07:00",
-      "excerpt": "Hôm nay, phóng viên AI cấp cao của Verge Hayden Field đã trở lại để thực hiện bài đánh giá AI cuối năm của chúng tôi, nơi chúng tôi tìm hiểu các câu hỏi của bạn về AI và cách chúng tôi đề cập đến nó. Và chúng tôi đã có…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "The year AI got better, and the backlash got worse",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Người tố cáo FAA cho biết việc triển khai AI đang khiến các nhân viên kiểm soát không lưu 'bối rối và thất vọng'",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-20T03:43+07:00",
-      "excerpt": "Một nhân viên kiểm soát không lưu của Cục Hàng không Liên bang cho biết việc “tích hợp vội vàng” một công cụ AI có tên là hệ thống SMART đã khiến các đồng nghiệp của anh “bối rối và thất vọng”.",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-      "title_original": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "translated": true,
       "used": false
     },
     {
@@ -199,13 +186,13 @@
     },
     {
       "category": "Du lịch",
-      "title": "Trận tuyết lịch sử ở Sa Pa 13 năm trước",
-      "link": "https://vnexpress.net/tran-tuyet-lich-su-o-sa-pa-13-nam-truoc-5157960.html",
-      "source": "VnExpress Du lịch",
+      "title": "Bên trong nhà hàng đẹp nhất thế giới, phục vụ món cơm sinh vật phù du",
+      "link": "https://dantri.com.vn/du-lich/ben-trong-nha-hang-dep-nhat-the-gioi-phuc-vu-mon-com-sinh-vat-phu-du-20261218094649824.htm",
+      "source": "Dân trí Du lịch",
       "lang": "vi",
-      "published": "2026-12-21T00:00+07:00",
-      "excerpt": "Tháng 12/2013, Sa Pa ghi nhận trận mưa tuyết lớn đầu tiên trong vòng 30 năm, có nơi tuyết phủ dày tới 50 cm.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/20/tuyetlaocai-1797775919.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QXpXy56-CJwSHbR0G_zhww",
+      "published": "2026-12-21T05:54+07:00",
+      "excerpt": "(Dân trí) - Nằm trong khách sạn Mount Nelson ở Cape Town, Amura by Ángel León chinh phục giải thưởng kiến trúc quốc tế Prix Versailles 2026 nhờ không gian đậm cảm hứng biển cả.",
+      "image": "https://cdnphoto.dantri.com.vn/zDLlJ7MJziv3QTdaGcycVQYI3XI=/2026/12/18/nha-hang-dep-nhat-the-gioi-amura-by-angel-leon-2-cropped-1797561944226.jpg",
       "used": false
     },
     {
@@ -232,17 +219,6 @@
     },
     {
       "category": "Du lịch",
-      "title": "Vườn quốc gia Côn Đảo tạm dừng thu phí tham quan",
-      "link": "https://vnexpress.net/vuon-quoc-gia-con-dao-tam-dung-thu-phi-tham-quan-5158147.html",
-      "source": "VnExpress Du lịch",
-      "lang": "vi",
-      "published": "2026-12-20T15:26+07:00",
-      "excerpt": "Du khách được miễn phí tham quan Vườn quốc gia Côn Đảo, giá 10.000-60.000 đồng mỗi lượt, nhưng cần đăng ký với cơ quan chức năng để đảm bảo an toàn.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/20/condao-1797751390-2113-1797751523.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aMX-6qhkuCu684J8bnDXSg",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
       "title": "Nha Trang - Khánh Hòa tung loạt lễ hội, đếm ngược chào năm mới 2027",
       "link": "https://tuoitre.vn/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027-100261220145742973.htm",
       "source": "Tuổi Trẻ Du lịch",
@@ -265,17 +241,6 @@
     },
     {
       "category": "Du lịch",
-      "title": "Bên trong ga tàu điện ngầm đẹp nhất thế giới năm 2026",
-      "link": "https://vnexpress.net/ben-trong-ga-tau-dien-ngam-dep-nhat-the-gioi-nam-2026-5158081.html",
-      "source": "VnExpress Du lịch",
-      "lang": "vi",
-      "published": "2026-12-20T13:05+07:00",
-      "excerpt": "Nhà ga Colosseo - Fori Imperiali, nằm cạnh Đấu trường La Mã, được vinh danh đẹp nhất thế giới nhờ kiến trúc hiện đại kết hợp với nhiều cổ vật hàng nghìn năm tuổi.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/20/nha-ga-tau-dien-ngam-colosseo-fori-imperiali-dep-nhat-the-gioi-sd-1797553114009-1797731086.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=2UESh24XG8cFQqJi56hAdw",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
       "title": "Bí ẩn cặp rồng đá hơn 600 năm tuổi, bị mất đầu ở Thành nhà Hồ",
       "link": "https://dantri.com.vn/dt360/bi-an-cap-rong-da-hon-600-nam-tuoi-bi-mat-dau-o-thanh-nha-ho-20261220111948489.htm",
       "source": "Dân trí Du lịch",
@@ -283,17 +248,6 @@
       "published": "2026-12-20T12:11+07:00",
       "excerpt": "(Dân trí) - Giữa lòng Thành nhà Hồ (Thanh Hóa) hơn 600 năm tuổi, cặp rồng đá uy nghi vẫn còn nguyên thân, bờm nhưng cả 2 đều mất đầu. Câu chuyện ly kỳ này đến nay vẫn chưa có lời giải, khiến nhiều du khách tò mò.",
       "image": "https://cdnphoto.dantri.com.vn/LgV7VtwRU5bF3XMyueKh9HPUh5c=/2025/03/25/cap-rong-dathanh-nha-ho4-1742899464776.jpg",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
-      "title": "Du khách vượt đường đèo 2,5 giờ ngắm hồ nước đẹp như tranh ở Sa Pa",
-      "link": "https://dantri.com.vn/du-lich/du-khach-vuot-duong-deo-25-gio-ngam-ho-nuoc-dep-nhu-tranh-o-sa-pa-20261219184027735.htm",
-      "source": "Dân trí Du lịch",
-      "lang": "vi",
-      "published": "2026-12-20T11:24+07:00",
-      "excerpt": "(Dân trí) - Hồ Séo Mý Tỷ (Lào Cai) thu hút du khách bởi mặt nước xanh trong, bao quanh là núi rừng trùng điệp, tạo nên khung cảnh đẹp như thước phim điện ảnh.",
-      "image": "https://cdnphoto.dantri.com.vn/-QQtVpPU9CX6Cz_UOQW3goTMuZg=/2026/12/19/1797676590376184861751796784006251647149623035018777af82880d4f1ff00bdf64112994d29d4-edited-1797677337574.jpg",
       "used": false
     },
     {
@@ -308,6 +262,140 @@
       "used": false
     },
     {
+      "category": "Du lịch",
+      "title": "Nhận Huân chương Lao động hạng Nhì, TSTtourist hướng tới top lữ hành hàng đầu châu Á",
+      "link": "https://thanhnien.vn/nhan-huan-chuong-lao-dong-hang-nhi-tsttourist-huong-toi-top-lu-hanh-hang-dau-chau-a-185261220095320924.htm",
+      "source": "Thanh Niên Du lịch",
+      "lang": "vi",
+      "published": "2026-12-20T10:27+07:00",
+      "excerpt": "Sau hơn ba thập kỷ đồng hành cùng ngành du lịch Việt Nam, TSTtourist cùng ông Lại Minh Duy - Chủ tịch HĐQT kiêm Tổng giám đốc doanh nghiệp - vừa vinh dự đón nhận Huân chương Lao động hạng Nhì vì những thành tích nổi bật…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/hanh-trinh-mice-duoc-tsttourist-thiet-ke-gan-voi-muc-tieu-ket-noi-va-trai-nghiem-cua-doanh-nghiep-17977349990891506001999-181-0-1086-1448-crop-17977350820601144560893.jpg",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Saigontourist Group khẳng định không liên quan Công ty TNHH Du lịch Saigon Tourism",
+      "link": "https://thanhnien.vn/saigontourist-group-khang-dinh-khong-lien-quan-cong-ty-tnhh-du-lich-saigon-tourism-185261220063456788.htm",
+      "source": "Thanh Niên Du lịch",
+      "lang": "vi",
+      "published": "2026-12-20T06:36+07:00",
+      "excerpt": "Saigontourist Group khẳng định không liên quan Công ty TNHH Du lịch Saigon Tourism vừa bị thu hồi giấy phép lữ hành quốc tế.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/19/tnw-saigontourist-group-doc-lap-6-17774316126811708225265-1797723112237117379001-15-0-1615-2560-crop-1797723257133646674449.jpg",
+      "used": false
+    },
+    {
+      "category": "Du lịch",
+      "title": "Mục tiêu Capex năm 2027 của Carnival tăng 60%, hầu hết vượt xa các tàu mới",
+      "link": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/",
+      "source": "Skift",
+      "lang": "en",
+      "published": "2026-12-19T03:15+07:00",
+      "excerpt": "Chi tiêu vốn của Carnival sẽ quay trở lại gần mức trước đại dịch vào năm 2027, nhưng phần lớn số tiền đó sẽ được chuyển cho đội tàu mà nó đã có.",
+      "image": "https://skift.com/wp-content/uploads/2026/05/beach-sea-water-nature-ocean-sky-1024007-pxhere.com_.jpg?w=1024",
+      "title_original": "Carnival’s 2027 Capex Target Jumps 60%, With Most Going Beyond New Ships",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Hiệp định ART Việt-Mỹ: Doanh nghiệp Việt cần tăng giá trị nội địa trong hàng xuất khẩu",
+      "link": "https://www.vietnamplus.vn/hiep-dinh-art-viet-my-doanh-nghiep-viet-can-tang-gia-tri-noi-dia-trong-hang-xuat-khau-post1155822.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-21T06:19+07:00",
+      "excerpt": "Giáo sư Vũ Mạnh Chiến cho rằng Việt Nam cần xác định những khâu mà doanh nghiệp trong nước có thể đảm nhận và theo dõi phần giá trị được tạo ra tại Việt Nam trong từng ngành hàng xuất khẩu. Hoàn tất đàm phán ART Việt…",
+      "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFWCLORQ5pBlFtggLW5b--NifBxVg-EWNMZjg3ozVXc5brAxXqy4VTkBWqwtsym7Uhg/ttxvn_doanh-nghiep-ha-noi-8371.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "21/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/2112-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1525638.htm",
+      "source": "Vietstock Cổ phiếu",
+      "lang": "vi",
+      "published": "2026-12-21T06:02+07:00",
+      "excerpt": "Cùng điểm lại những tin tức tài chính - kinh tế trong nước và quốc tế đáng chú ý trong những ngày cuối tuần trước giờ giao dịch hôm nay.",
+      "image": "https://image.vietstock.vn/2026/12/20/20261220_docgi_ava_2133810.png",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Thị trường trang trí Noel: Khách giảm chi, chủ hàng giảm giá",
+      "link": "https://thanhnien.vn/thi-truong-trang-tri-noel-khach-giam-chi-chu-hang-giam-gia-18526122018135297.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-21T06:00+07:00",
+      "excerpt": "Vài ngày nữa là đến Giáng sinh, nhưng thị trường đồ trang trí Noel tại Hà Nội khá trầm lắng. Sức mua giảm khiến không ít cửa hàng phải thu hẹp lượng hàng nhập, cắt giảm nhân viên, trong khi người tiêu dùng thắt chặt chi…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/tnw-17975879725746939454092573707329693945409257370732984066012b7bd43acb4ba2424e2f2ad66-1797764780352347164854-259-0-1859-2560-crop-179776484478868139110.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "4 tín hiệu kỹ thuật cho thấy chứng khoán Mỹ có thể gặp khó đầu năm 2027",
+      "link": "https://dantri.com.vn/kinh-doanh/4-tin-hieu-ky-thuat-cho-thay-chung-khoan-my-co-the-gap-kho-dau-nam-2027-20261220220259552.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-21T06:00+07:00",
+      "excerpt": "(Dân trí) - Dù thị trường vừa có nhịp hồi phục ngắn hạn, Bank of America nhận định các chỉ báo kỹ thuật đang cho thấy chứng khoán Mỹ có thể đối diện nhiều thách thức trong năm 2027.",
+      "image": "https://cdnphoto.dantri.com.vn/ik08hwWWVR1GK0TSK2qNyU35_so=/2026/12/20/108127006-17437961972025-04-04t194746z1071352293rc27rdalxdstrtrmadp0usa-stocks-cropped-1797778767310.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "ĐBSCL đối diện mùa hạn mặn lịch sử",
+      "link": "https://thanhnien.vn/dbscl-doi-dien-mua-han-man-lich-su-185261220184746003.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-21T05:47+07:00",
+      "excerpt": "Ngay đợt xâm nhập mặn đầu mùa khô năm nay, ranh mặn 4‰ có thể vào sâu hơn 50 km, đỉnh điểm của đợt xâm nhập mặn này xuất hiện từ ngày 22 - 24.12.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/tnw-photo-1797767108201-1797767109617611607060-1797767172739651706575-0-9-1202-1932-crop-17977671775921823728447.jpeg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Đề xuất lùi khai thác sân bay Long Thành sang cuối 2027",
+      "link": "https://thanhnien.vn/de-xuat-lui-khai-thac-san-bay-long-thanh-sang-cuoi-2027-185261220205835039.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-21T05:46+07:00",
+      "excerpt": "Bộ Xây dựng vừa chính thức báo cáo Chính phủ về việc điều chỉnh thời điểm đưa Cảng hàng không quốc tế Long Thành giai đoạn 1 vào khai thác thương mại từ tháng 10.2027, thay vì tháng 12 năm nay.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/20/p1-1797774790247405333284-36-0-676-1024-crop-17977748280701030266132.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Bộ Tài chính nói rõ quy định hóa đơn khi thu mua nông sản từ nông dân",
+      "link": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-noi-ro-quy-dinh-hoa-don-khi-thu-mua-nong-san-tu-nong-dan-20261220213719471.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-21T05:39+07:00",
+      "excerpt": "(Dân trí) - Hộ gia đình, cá nhân trực tiếp sản xuất nông sản chưa qua chế biến hoặc chỉ qua sơ chế thông thường không phải sử dụng hóa đơn điện tử khi bán hàng, trừ trường hợp đăng ký sử dụng.",
+      "image": "https://cdnphoto.dantri.com.vn/ug4A5FewO3wBl92nPTdMAyuaJ6Y=/2026/12/20/img9171-1676358979334-1797777376955.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "EUDR của EU hiệu lực từ 30/12: Ai được lùi hạn, hàng nào được miễn?",
+      "link": "https://dantri.com.vn/kinh-doanh/eudr-cua-eu-hieu-luc-tu-3012-ai-duoc-lui-han-hang-nao-duoc-mien-20261220132029588.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-21T05:12+07:00",
+      "excerpt": "(Dân trí) - Trước mốc EUDR có hiệu lực ngày 30/12, Ủy ban châu Âu vừa mở hai kho dữ liệu hỗ trợ. Quy định có nhiều điểm phân loại theo mã hàng và lộ trình chuyển tiếp mà doanh nghiệp cần lưu ý.",
+      "image": "https://cdnphoto.dantri.com.vn/eEPCVVJIwsTQnLhK3gZvLMNCJuI=/2026/12/20/eudr-regulation-commodities-cropped-1797747284322.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
+      "link": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-21T05:00+07:00",
+      "excerpt": "Khối bộ, ngành mới thực hiện 76% vốn đầu tư công tính đến ngày 10/12, thấp hơn nhiều mức 94% của địa phương, và đang giữ hai phần năm lượng vốn chưa giải ngân của cả nước.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/wm1-final-settop-dtc-1797581972.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=UguouCH6gyYpwSE0MBkfEA",
+      "used": false
+    },
+    {
       "category": "Tài chính",
       "title": "Nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất?",
       "link": "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html",
@@ -316,105 +404,6 @@
       "published": "2026-12-21T00:05+07:00",
       "excerpt": "Hội đồng Vàng Thế giới cho rằng vàng nên chiếm 6% danh mục theo dữ liệu lịch sử, có thể tăng lên 9% khi lãi suất giảm và điều kiện tài chính nới lỏng.",
       "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/20/wm1-wm1-233a0863-1797752640-1249-1797752821.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rAlJ6ZkwhhNV3J2Be-EV_Q",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Trước đề xuất mới về trái phiếu, chuyên gia chỉ ra nhóm công ty chứng khoán chịu tác động mạnh nhất",
-      "link": "https://cafef.vn/truoc-de-xuat-moi-ve-trai-phieu-chuyen-gia-chi-ra-nhom-cong-ty-chung-khoan-chiu-tac-dong-manh-nhat-188261220223913804.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-21T00:05+07:00",
-      "excerpt": "Bộ Tài chính đề xuất bổ sung giới hạn đầu tư trái phiếu của một tổ chức phát hành ở mức 15% vốn chủ sở hữu của công ty chứng khoán.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797781142168-17977811424441171720972.jpeg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Ông lớn Phố Wall liên tiếp hạ dự báo giá bạc năm 2027",
-      "link": "https://cafef.vn/ong-lon-pho-wall-lien-tiep-ha-du-bao-gia-bac-nam-2027-18826122023490218.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-21T00:04+07:00",
-      "excerpt": "Đáng chú ý, một trong những ngành công nghiệp từng được kỳ vọng thúc đẩy nhu cầu bạc đang trở thành lực cản đối với kim loại quý này.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797785315498-17977853161511713908161.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Chủ tịch VNDirect tiết lộ lý do giấu việc làm ở công ty chứng khoán",
-      "link": "https://cafef.vn/chu-tich-vndirect-tiet-lo-ly-do-giau-viec-lam-o-cong-ty-chung-khoan-188261220234929808.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-21T00:03+07:00",
-      "excerpt": "Bà Phạm Minh Hương nhận thấy mọi người thường tìm đến hỏi bà nên mua cổ phiếu nào khi thị trường trở nên sôi động, thay vì những thời điểm thị trường có nhiều lựa chọn đầu tư dễ tiếp cận hơn.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/20/avatar1797785350602-1797785351319803502358.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Jeff Bezos và 2 quỹ tỷ phú rót vốn cho starup hút CO2 của cựu bộ trưởng Mỹ",
-      "link": "https://dantri.com.vn/kinh-doanh/jeff-bezos-va-2-quy-ty-phu-rot-von-cho-starup-hut-co2-cua-cuu-bo-truong-my-20261220130001620.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-20T23:17+07:00",
-      "excerpt": "(Dân trí) - Startup Catharos do nhà khoa học đoạt giải Nobel Steven Chu đồng sáng lập huy động 68 triệu USD, hướng tới giảm chi phí công nghệ thu giữ CO2 trực tiếp từ khí quyển.",
-      "image": "https://cdnphoto.dantri.com.vn/LP6O_UCdAWnhO8jyJNzWhsdex7Q=/2026/12/20/gettyimages-1148401100-cropped-1797746275027.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Xoài, dứa, dưa hấu Việt Nam được hưởng thuế nhập khẩu 0% tại Campuchia",
-      "link": "https://dantri.com.vn/kinh-doanh/xoai-dua-dua-hau-viet-nam-duoc-huong-thue-nhap-khau-0-tai-campuchia-20261220215006336.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-20T22:11+07:00",
-      "excerpt": "(Dân trí) - Từ năm 2027, nhiều mặt hàng nông sản Việt Nam như xoài, dứa, măng cụt, dưa hấu và các loại rau, củ, quả sẽ được hưởng thuế nhập khẩu 0% khi vào Campuchia.",
-      "image": "https://cdnphoto.dantri.com.vn/aY-qgODn__pKyusWo3Vu3frbMUQ=/2026/12/20/xoai-dua-dua-hau-viet-nam-duoc-huong-thue-nhap-khau-0-tai-campuchia-cropped-1797778186268.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Động lực mới giúp Việt Nam thu hút đầu tư chất lượng cao từ Mỹ",
-      "link": "https://www.vietnamplus.vn/dong-luc-moi-giup-viet-nam-thu-hut-dau-tu-chat-luong-cao-tu-my-post1155804.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-20T21:35+07:00",
-      "excerpt": "Để thu hút làn sóng đầu tư chất lượng cao từ các tập đoàn công nghệ, hàng không và năng lượng của Mỹ, Giáo sư Vũ Minh Khương cho rằng Việt Nam cần ưu tiên đào tạo nguồn nhân lực chất lượng cao. Hiệp định ART: Mở ra…",
-      "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY1503WjypNEd04ryYS3OU8_idM4BItfplZ25ElwtlqkcbUGwet_WoOc0kziVj7J1Dag/ttxvn-giao-su-vu-minh-khuong.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa",
-      "link": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html",
-      "source": "VnExpress Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-20T21:31+07:00",
-      "excerpt": "Bộ Công Thương đang làm việc với một số tập đoàn trong nước để phát triển thêm nền tảng thương mại điện tử đủ sức cạnh tranh trong 1-2 năm tới, theo Cục trưởng Thương mại điện tử.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/20/le-hoang-oanh-1797775914-7009-1797777061.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2oJhV39mQloWgpOhnMj1mQ",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Tuần tới, gần 300 cổ phiếu chuyển sang sàn HoSE, nhà đầu tư lưu ý điều này",
-      "link": "https://dantri.com.vn/kinh-doanh/tuan-toi-gan-300-co-phieu-chuyen-sang-san-hose-nha-dau-tu-luu-y-dieu-nay-20261220211814297.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-20T21:27+07:00",
-      "excerpt": "(Dân trí) - Trong hai ngày 24 và 25/12, gần 300 cổ phiếu trên sàn HNX sẽ tạm ngừng giao dịch để chuyển sang sàn HoSE, nhà đầu tư cần chủ động rà soát, đặt lệnh để tránh phát sinh rủi ro.",
-      "image": "https://cdnphoto.dantri.com.vn/nJViL61ibDbnMBa8wAtzkJUSLmc=/2026/12/12/chung-khoan-crop-crop-cropped-1797063985593.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "9 ngân hàng 'ôm' hơn 4,5 triệu tỉ đồng bất động sản thế chấp",
-      "link": "https://tuoitre.vn/9-ngan-hang-om-hon-45-trieu-ti-dong-bat-dong-san-the-chap-100261220183733391.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-20T21:01+07:00",
-      "excerpt": "Đến cuối tháng 9-2026, tổng giá trị tài sản bảo đảm được thuyết minh tại 9 ngân hàng lên tới gần 11 triệu tỉ đồng, trong đó bất động sản chiếm hơn 4,53 triệu tỉ đồng. Riêng tại Vietcombank, giá trị bất động sản thế chấp…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/20/bdssss-1797766138566988590441-0-0-1250-2000-crop-1797766143239306022569.jpg",
       "used": false
     },
     {
@@ -482,12 +471,50 @@
       "excerpt": "Sức hút của Kylie Jenner và Timothée Chalamet đến từ sự tương phản giữa vẻ quyến rũ và nét bất cần.",
       "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/20/doi-uyen-uong-mac-dep-nhat-2026-1797742163.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LL_SsNRBidn8-5S1rEMLJg",
       "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Cháy tầng hầm chung cư ở TP HCM, hàng trăm cư dân sơ tán",
+      "link": "https://vnexpress.net/chay-tang-ham-chung-cu-o-tp-hcm-hang-tram-cu-dan-so-tan-5158103.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2026-12-20T10:17+07:00",
+      "excerpt": "Lửa bùng lên từ buồng điện ở tầng hầm chung cư Samsora Riverside, phường Đông Hòa, khói đen tỏa mù mịt khiến hàng trăm cư dân phải sơ tán, sáng 20/12.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/20/74f5ce2b006246a493fd079bf0a0e7-3213-4616-1797738122.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=D_l0NHDzGs5vE9RNbFIFkw&t=image",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Trung tâm hội nghị kiến trúc 'bó tre' bên biển Quy Nhơn",
+      "link": "https://vnexpress.net/trung-tam-hoi-nghi-kien-truc-bo-tre-ben-bien-quy-nhon-5156840.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2026-12-20T10:00+07:00",
+      "excerpt": "Trung tâm hội nghị Anya Center có tổng đầu tư gần 300 tỷ đồng, với kiến trúc lấy cảm hứng từ hình tượng bó tre và hàng nghìn cây xanh.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/dji-fly-photo-1797655998.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=igdRQZSRPThfL8PW7Tfsaw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Vì sao nhiều CĐV Man Utd muốn đội nhà xuống hạng?",
+      "link": "https://vnexpress.net/vi-sao-nhieu-cdv-man-utd-muon-doi-nha-xuong-hang-5158050.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2026-12-20T10:00+07:00",
+      "excerpt": "Nhiều CĐV Man Utd, thậm chí cựu đội trưởng Patrice Evra, chấp nhận viễn cảnh xuống Championship với hy vọng cú sốc này sẽ giúp CLB làm lại và thúc đẩy nhà Glazer ra đi.",
+      "image": "https://vcdn1-thethao.vnecdn.net/2026/12/20/afp-e2eg8kk-v1-highres-fblengp-5609-7686-1797735896.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qrpIYPuqBVSlf06zurjORw",
+      "used": false
     }
   ],
   "errors": [
     {
-      "source": "VnExpress Tin nổi bật",
-      "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
+      "source": "VnExpress Số hóa",
+      "url": "https://vnexpress.net/rss/so-hoa.rss",
+      "error": "503 Server Error: Service Unavailable for url: https://vnexpress.net/rss/so-hoa.rss"
+    },
+    {
+      "source": "VnExpress Du lịch",
+      "url": "https://vnexpress.net/rss/du-lich.rss",
       "error": "HTTPSConnectionPool(host='vnexpress.net', port=443): Read timed out. (read timeout=20)"
     }
   ]

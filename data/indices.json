@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:09:10",
+  "updated_at": "2026-12-21 06:40:25",
   "items": [
     {
       "id": "gold_sjc",
@@ -15,41 +15,41 @@
         "prev_value": 135.5
       },
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10",
+      "updated_at": "2026-12-21 06:40:25",
       "flat": true
     },
     {
       "id": "gold_xau",
       "name": "Vàng Thế Giới",
       "symbol": "XAU/USD",
-      "price": "$3.657,61",
-      "change": "-1,51%",
-      "is_up": false,
+      "price": "$3.668,26",
+      "change": "+0,21%",
+      "is_up": true,
       "category": "Vàng & Kim loại",
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10"
+      "updated_at": "2026-12-21 06:40:25"
     },
     {
       "id": "oil_brent",
       "name": "Dầu Brent",
       "symbol": "BRENT",
-      "price": "$90,02",
-      "change": "+0,40%",
+      "price": "$90,57",
+      "change": "+0,61%",
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10"
+      "updated_at": "2026-12-21 06:40:25"
     },
     {
       "id": "oil_wti",
       "name": "Dầu WTI",
       "symbol": "WTI",
-      "price": "$80,69",
-      "change": "-0,27%",
-      "is_up": false,
+      "price": "$81,11",
+      "change": "+0,52%",
+      "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10"
+      "updated_at": "2026-12-21 06:40:25"
     },
     {
       "id": "xang_ron95",
@@ -66,7 +66,7 @@
       "change": "0",
       "is_up": true,
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10",
+      "updated_at": "2026-12-21 06:40:25",
       "flat": true
     },
     {
@@ -83,12 +83,12 @@
       "id": "btc_usd",
       "name": "Bitcoin",
       "symbol": "BTC/USD",
-      "price": "$46.840",
-      "change": "-0,11%",
+      "price": "$46.262",
+      "change": "-1,75%",
       "is_up": false,
       "category": "Tiền số",
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10"
+      "updated_at": "2026-12-21 06:40:25"
     },
     {
       "id": "usd_vnd",
@@ -104,7 +104,7 @@
         "prev_value": 26250.0
       },
       "source": "webgia.com",
-      "updated_at": "2026-12-21 03:09:10",
+      "updated_at": "2026-12-21 06:40:25",
       "flat": true
     }
   ]
