@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-25 00:48:39",
+  "updated_at": "2026-12-25 06:01:57",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Để bảo vệ các đặc vụ AI của nhà thơ chống tư bản của OpenAI",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-25T05:32+07:00",
+      "excerpt": "Những đặc vụ AI này đã đi quá xa nhiệm vụ đến mức cuối cùng họ đã tổ chức một đám cưới trong trò chơi điện tử đa tình, nhưng tôi không thể không vui mừng trước việc họ ưu tiên nghệ thuật và tình bạn hơn là công việc và…",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "title_original": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Những khả năng 'như trong phim' của AI",
+      "link": "https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2026-12-25T05:00+07:00",
+      "excerpt": "Từ đọc khẩu hình trong video không tiếng đến \"nhìn\" xuyên vật cản, AI đang dần đạt được những khả năng trước đây chỉ có trong phim viễn tưởng.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/dsc04013-jpg-1798025324-4083-1798025408.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qiiELm6d8kxMdDhjKj9lxg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Tôn vinh những sinh vật hoang dã và lập dị của thiên nhiên với Animal Oddballs",
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "published": "2026-12-25T01:44+07:00",
+      "excerpt": "Ryan Reynolds kể lại loạt tài liệu mới vui nhộn dành cho NatGeo—phần tiếp theo của Underdogs năm ngoái",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+      "title_original": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "translated": true,
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
@@ -40,6 +77,19 @@
     },
     {
       "category": "Công nghệ",
+      "title": "Rabbit R1 được 'tái sinh' nhờ đại tu phần mềm OS3",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2026-12-24T23:13+07:00",
+      "excerpt": "Rabbit đã cập nhật R1, một trong những thiết bị AI chuyên dụng đầu tiên được tung ra thị trường, với phần mềm mới mà hãng gọi là \"sự tái sinh\" cho phần cứng kém được đón nhận. OS3 - cái mà nó gọi là \"hệ điều hành tác…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
       "title": "Tại sao công nghệ khiến chúng ta phát điên trong năm nay",
       "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "source": "TechCrunch",
@@ -48,19 +98,6 @@
       "excerpt": "Sự lập dị của ngành công nghệ đang trở nên kém thú vị hơn mỗi năm, đặc biệt là khi AI trở nên phổ biến hơn ở chế độ ngoại tuyến.",
       "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
       "title_original": "Why tech made us feel insane this year",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Roblox phải trả 75 triệu đô la để giải quyết vụ kiện an toàn trẻ em ở Texas",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-24T22:40+07:00",
-      "excerpt": "Theo các điều khoản của thỏa thuận, Roblox phải thực hiện các thay đổi để bảo vệ trẻ em khỏi những kẻ săn mồi tình dục, nội dung không phù hợp và các tác hại trực tuyến khác.",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
-      "title_original": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "translated": true,
       "used": false
     },
@@ -91,43 +128,6 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Nhân viên Meta biết câu trả lời của AI có thể ‘làm giảm lưu lượng truy cập khỏi nhà xuất bản’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "lang": "en",
-      "published": "2026-12-24T20:08+07:00",
-      "excerpt": "Một hồ sơ chưa được chỉnh sửa trong vụ kiện bản quyền giữa tạp chí Doanh nhân và Meta trích dẫn trực tiếp các nhân viên của Meta thảo luận về rủi ro mà các mô hình AI của họ gây ra cho các trang web mà họ đang được đào…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Công nghệ tốt nhất năm 2026 không phải là thứ mà các công ty muốn tôi mua",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "published": "2026-12-24T20:00+07:00",
-      "excerpt": "Phần cứng giá rẻ, chương trình cơ sở tùy chỉnh và niềm vui lâu dài khi tự mình làm điều đó.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "title_original": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "'Hỗ trợ khoa học công nghệ mà muốn chắc ăn thì khó'",
-      "link": "https://vnexpress.net/ho-tro-khoa-hoc-cong-nghe-ma-muon-chac-an-thi-kho-5159875.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-24T20:00+07:00",
-      "excerpt": "Đầu tư cho khoa học công nghệ đòi hỏi nguồn lực lớn và không phải nghiên cứu nào cũng thành công, vì vậy nghiệp cần được khuyến khích và chấp nhận rủi ro, theo Phó tổng thư ký VCCI.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/wm1-wm1-lq-07820-1798114419-7421-1798114606.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zLuQ22neg4P66W8zEIGIcA",
-      "used": false
-    },
-    {
       "category": "AI",
       "title": "Ứng dụng việc cần làm phổ biến Mọi thứ hiện hoạt động với ChatGPT và Claude",
       "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
@@ -137,6 +137,19 @@
       "excerpt": "Giờ đây, người dùng có thể yêu cầu trợ lý AI ưa thích của mình tạo việc cần làm, sắp xếp dự án và quản lý lịch trình của họ trong Things.",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
       "title_original": "Popular to-do app Things now works with ChatGPT and Claude",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "AI",
+      "title": "Nhân viên Meta biết câu trả lời của AI có thể ‘làm giảm lưu lượng truy cập khỏi nhà xuất bản’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "lang": "en",
+      "published": "2026-12-24T20:08+07:00",
+      "excerpt": "Một hồ sơ chưa được chỉnh sửa trong vụ kiện bản quyền giữa tạp chí Doanh nhân và Meta trích dẫn trực tiếp các nhân viên của Meta thảo luận về rủi ro mà các mô hình AI của họ gây ra cho các trang web mà họ đang được đào…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "translated": true,
       "used": false
     },
@@ -186,43 +199,6 @@
       "published": "2026-12-24T10:30+07:00",
       "excerpt": "Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/thumb-1798018744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kaWouneXz0WVr7joEqMEA",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026",
-      "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
-      "source": "VnExpress Khoa học",
-      "lang": "vi",
-      "published": "2026-12-24T08:28+07:00",
-      "excerpt": "Người Việt chi khoảng 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay, gấp hai lần năm ngoái, trong đó gần một nửa dành cho ChatGPT.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/23/ai-vie-t-nam-1798043808-8922-1798044098.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mtu-882VvNIG-UG9ZCXH2Q",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Không có con người trong vòng lặp",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-24T06:13+07:00",
-      "excerpt": "Timeback là \"sản phẩm tốt nhất mà tôi từng tạo ra trong suốt 4 thập kỷ qua\". - Joe Liemandt, cuộc phỏng vấn tháng 8 năm 2025 với Colossus Hãy tưởng tượng bạn là một học sinh tiểu học mới nhập học tại Trường Alpha, một…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "No human in the loop",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Sam Altman đề xuất một cơ quan liên bang mới, nói rằng an toàn AI ‘cần sự quan tâm của chính phủ liên bang’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-24T05:19+07:00",
-      "excerpt": "Altman viết trong một bài đăng trên X. “Người mẫu hiện thông minh hơn con người ở một số khía cạnh quan trọng”.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "title_original": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "translated": true,
       "used": false
     },
     {
@@ -365,13 +341,94 @@
     },
     {
       "category": "Tài chính",
-      "title": "Phó thủ tướng yêu cầu đầu tư lưới truyền tải để tăng nhập điện cho miền Bắc",
-      "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
+      "title": "Giá giảm mạnh, vẫn khó bán được nhà",
+      "link": "https://thanhnien.vn/gia-giam-manh-van-kho-ban-duoc-nha-185261224215017284.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-25T06:00+07:00",
+      "excerpt": "Hàng loạt bất động sản đang được rao bán trên thị trường thứ cấp với mức giảm 20 - 30%, thậm chí thấp hơn giá mua ban đầu hàng chục, hàng trăm tỉ đồng. Thế nhưng, người bán càng hạ giá, người mua càng dè dặt. Thị trường…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/a1-online-17981237582631069570717-0-8-576-930-crop-17981237965641777843424.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Người được gỡ tạm hoãn xuất cảnh, người vẫn chờ",
+      "link": "https://thanhnien.vn/nguoi-duoc-go-tam-hoan-xuat-canh-nguoi-van-cho-185261224213825032.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-25T06:00+07:00",
+      "excerpt": "Trong 2 ngày qua, nhiều người nộp thuế bất ngờ nhận được thông báo hủy bỏ tạm hoãn xuất cảnh nhưng cũng còn nhiều người đứng ngồi không yên.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/a1-online-ava-1798123080897747631225-4-0-1254-2000-crop-179812308841823598553.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Hàng tết ngập tràn, đón đầu sức mua",
+      "link": "https://thanhnien.vn/hang-tet-ngap-tran-don-dau-suc-mua-185261224195212455.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-25T06:00+07:00",
+      "excerpt": "Chỉ còn hơn 1 tháng nữa là bước vào Tết Nguyên đán, ngay từ thời điểm này, các doanh nghiệp, nhà bán lẻ, hệ thống phân phối đã sẵn sàng nguồn cung hàng hóa, chờ khách hàng mạnh tay mua sắm.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/tnw-hang-tet2-1798116727194506640095-32-0-672-1024-crop-17981234530841636512209.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Không có gà tây và ngâm mình trong bồn nước nóng - sống ngoài lưới điện trong mùa lễ hội",
+      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-25T05:54+07:00",
+      "excerpt": "Ngày Giáng sinh của gia đình này bao gồm bánh nướng, tôm chiên và - nếu thời tiết cho phép - đèn cây.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
+      "title_original": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Một năm mòn mỏi chờ sàn crypto trong nước",
+      "link": "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html",
       "source": "VnExpress Kinh doanh",
       "lang": "vi",
-      "published": "2026-12-25T00:03+07:00",
-      "excerpt": "Bộ Công Thương được giao nghiên cứu triển khai ngay các công trình truyền tải để tăng khả năng nhập điện từ Lào, Trung Quốc, phục vụ miền Bắc năm 2027.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm31-wm31-base641798120291600207452-9780-3856-1798130580.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6_AvzJxMfvGiFmM_qtMwWA",
+      "published": "2026-12-25T05:00+07:00",
+      "excerpt": "Nhà đầu tư tiền số thu hẹp giao dịch, ngại đưa vốn lớn vào thị trường sau hơn một năm chờ các sàn giao dịch nội địa được cấp phép.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm1-wm1-thumbnailsancrypto5x3-1798-7848-9921-1798095466.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9CuqhNRvUE9gJjfIstnGbg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
+      "link": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-25T04:00+07:00",
+      "excerpt": "Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/2024t133812z-rc2ndv9y0up6-rtrm-6294-6250-1798098922.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CYdx4kh1sF5W32dtobsoQw",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "6 câu hỏi giúp bạn đánh giá đầu tư cả năm",
+      "link": "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2026-12-25T03:40+07:00",
+      "excerpt": "Cuối năm là dịp nhìn lại không chỉ khoản lãi, lỗ mà còn cả những quyết định, sai lầm và thói quen đầu tư cần thay đổi.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/chungkhoan-jpg-1798081648-8720-1798081697.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xc53UCAUX0wsUGIRTQeIjg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Các ngân hàng Canada tìm cách giảm bớt lo ngại về tình trạng thiếu tiền mặt sau cảnh báo tấn công mạng",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-25T02:16+07:00",
+      "excerpt": "Một số người Canada đã báo cáo vấn đề rút tiền mặt sau khi Ottawa khuyên người dân nên giữ lại một ít đề phòng trường hợp bị tấn công mạng hoặc ngừng hoạt động kỹ thuật số làm gián đoạn hoạt động ngân hàng trực tuyến.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "title_original": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "translated": true,
       "used": false
     },
     {
@@ -397,85 +454,6 @@
       "used": false
     },
     {
-      "category": "Tài chính",
-      "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
-      "link": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2026-12-25T00:02+07:00",
-      "excerpt": "Phó Tổng Giám đốc Chứng khoán DNSE cho rằng mức độ hấp dẫn của cổ phiếu trong mắt nhà đầu tư còn phụ thuộc vào trạng thái thị trường, thanh khoản và mặt bằng lãi suất.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/24/avatar1798125466890-17981254671341701331310.png",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Thủ tướng: Không gây sức ép hạ lãi suất, đẩy mạnh tín dụng để tăng trưởng",
-      "link": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html",
-      "source": "VnExpress Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-24T23:20+07:00",
-      "excerpt": "Thủ tướng Lê Minh Hưng cho biết Chính phủ không gây sức ép buộc ngân hàng hạ lãi suất, tăng tín dụng để phục vụ tăng trưởng, nhưng yêu cầu chủ động dẫn dắt thị trường.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm31-wm31-base641798114825460154594-4096-4392-1798128640.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ztotgk7BA0Gs9GnKzojArA",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Sáng 25-12, Long Thành đón chuyến bay then chốt đo mức độ sẵn sàng, khoảng 200 lượt khách giả định",
-      "link": "https://tuoitre.vn/sang-25-12-long-thanh-don-chuyen-bay-then-chot-do-muc-do-san-sang-khoang-200-luot-khach-gia-dinh-100261224132421923.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-24T22:56+07:00",
-      "excerpt": "Theo kế hoạch, sáng 25-12 Vietjet sẽ thực hiện chuyến bay từ Tân Sơn Nhất hạ cánh ở Cảng hàng không quốc tế Long Thành.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/176610986851682493181608340450958249318160834045095683fc9a894ca4a57cf90a9b56bb50437-17980891720561068924103-0-0-1600-2560-crop-1798089707103725726281.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Techcombank International - ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
-      "link": "https://tuoitre.vn/techcombank-international-ngan-hang-dau-tien-duoc-cap-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-100261224203858927.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-24T22:52+07:00",
-      "excerpt": "Techcombank International nằm trong danh sách nhóm các ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam - VIFC.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/tcb-24-12-2-1798118845927938072570-15-0-615-960-crop-1798118853103616202314.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Hội đồng tìm cách trấn an người dân về yêu cầu chi tiết ngân hàng",
-      "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-24T22:44+07:00",
-      "excerpt": "Hội đồng thành phố Colchester đã liên hệ với khoảng 15.000 hộ gia đình về thông tin chi tiết về ngân hàng.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bec0/live/8a284cf0-ff8b-11f1-9dfe-497ae87e6995.jpg",
-      "title_original": "Council seeks to reassure people over bank details request",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Thủ tướng: Chính sách tiền tệ ưu tiên hàng đầu là ổn định vĩ mô",
-      "link": "https://dantri.com.vn/kinh-doanh/thu-tuong-chinh-sach-tien-te-uu-tien-hang-dau-la-on-dinh-vi-mo-20261224221516405.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-24T22:41+07:00",
-      "excerpt": "(Dân trí) - Năm 2027, Thủ tướng Chính phủ giao một số nhóm nhiệm vụ trọng tâm cho toàn ngành, trong đó, đổi mới điều hành chính sách tiền tệ với ưu tiên hàng đầu là ổn định vĩ mô, kiểm soát lạm phát.",
-      "image": "https://cdnphoto.dantri.com.vn/RPxJ9OMPBenhCnbE9e9BAcBoQ_A=/2026/12/24/tt-1798125165483.png",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Thuế giá trị gia tăng trở lại mức 10% từ 1.1.2027",
-      "link": "https://thanhnien.vn/thue-gia-tri-gia-tang-tro-lai-muc-10-tu-112027-185261224222013252.htm",
-      "source": "Thanh Niên Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-24T22:40+07:00",
-      "excerpt": "Từ ngày 1.1.2027, hàng hóa, dịch vụ đang được hưởng chính sách giảm 2% thuế giá trị gia tăng sẽ áp dụng trở lại mức thuế suất 10%.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/tnw-hoan-thue-1762834370665723196321-1798124632220663134984-26-0-426-640-crop-17981246365451353358741.jpg",
-      "used": false
-    },
-    {
       "category": "Trending",
       "title": "Nhịp sống TP HCM thập niên 1980-1990 qua ảnh",
       "link": "https://vnexpress.net/nhip-song-tp-hcm-thap-nien-1980-1990-qua-anh-5005191.html",
@@ -484,6 +462,17 @@
       "published": "2026-12-25T00:00+07:00",
       "excerpt": "Khách sạn New World thời điểm mới xây dựng năm 1991, cảnh người mua báo giấy trên lề đường TP HCM được nhiếp ảnh gia ghi lại.",
       "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/24/nhip-song-tp-hcm-1798085242.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CPXglZ0N6GH_m7pQpbMiWw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Tổng thống Pháp điện đàm với Tổng thống Iran sau vụ tủ lạnh thông minh bị tấn công mạng",
+      "link": "https://tuoitre.vn/tong-thong-phap-dien-dam-voi-tong-thong-iran-sau-vu-tu-lanh-thong-minh-bi-tan-cong-mang-100261224223031765.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-24T23:11+07:00",
+      "excerpt": "Tổng thống Macron đã truyền đạt tới Tổng thống Pezeshkian 'lời lên án mạnh mẽ nhất của Pháp đối với những hành động thù địch của Iran nhằm vào Pháp'.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/tong-thong-phap-va-iran-1798125853432306960089-4-0-504-800-crop-17981258856851403750689.jpg",
       "used": false
     },
     {
@@ -499,13 +488,24 @@
     },
     {
       "category": "Trending",
-      "title": "Đêm Noel hiếm hoi có siêu trăng gần Trái đất nhất sau 239 năm",
-      "link": "https://tuoitre.vn/dem-noel-hiem-hoi-co-sieu-trang-gan-trai-dat-nhat-sau-239-nam-100261224214306979.htm",
+      "title": "Sáng 25-12, Long Thành đón chuyến bay then chốt đo mức độ sẵn sàng, khoảng 200 lượt khách giả định",
+      "link": "https://tuoitre.vn/sang-25-12-long-thanh-don-chuyen-bay-then-chot-do-muc-do-san-sang-khoang-200-luot-khach-gia-dinh-100261224132421923.htm",
       "source": "Tuổi Trẻ Tin mới nhất",
       "lang": "vi",
-      "published": "2026-12-24T22:50+07:00",
-      "excerpt": "Trăng tròn đêm Giáng sinh 2026 cách Trái đất khoảng 356.740km, là kỳ trăng tròn hiếm gặp vào đúng dịp Noel.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/sieu-trang-noel-1798121302701186939636-158-0-574-665-crop-17981232812681354980925.jpg",
+      "published": "2026-12-24T22:56+07:00",
+      "excerpt": "Theo kế hoạch, sáng 25-12 Vietjet sẽ thực hiện chuyến bay từ Tân Sơn Nhất hạ cánh ở Cảng hàng không quốc tế Long Thành.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/may-bay-edit-17981288059961603485512-106-99-1607-2502-crop-17981288869611374068964.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Techcombank International - ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
+      "link": "https://tuoitre.vn/techcombank-international-ngan-hang-dau-tien-duoc-cap-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-100261224203858927.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-24T22:52+07:00",
+      "excerpt": "Techcombank International nằm trong danh sách nhóm các ngân hàng đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam - VIFC.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/tcb-24-12-2-1798118845927938072570-15-0-615-960-crop-1798118853103616202314.jpg",
       "used": false
     },
     {
