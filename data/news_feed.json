@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-26 00:49:29",
+  "updated_at": "2026-12-26 06:02:02",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Lộ ảnh mô hình của iPhone 18, 18e và Air 2",
+      "link": "https://vnexpress.net/lo-anh-mo-hinh-cua-iphone-18-18e-va-air-2-5159922.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2026-12-26T05:00+07:00",
+      "excerpt": "Ảnh mô hình thực tế cho thấy bộ đôi iPhone 18 và 18e có thiết kế gần tương đồng, trong khi iPhone Air 2 bổ sung ống kính thứ hai.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/sonny-dickson-iphonee-air-dumm-4619-6335-1798124442.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=qpCn4WhkWg7_mzIc0rMzpA",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Tàu Voyager 1 'hồi sinh' nhờ giải pháp từ 45 năm trước",
+      "link": "https://vnexpress.net/tau-voyager-1-hoi-sinh-nho-giai-phap-tu-45-nam-truoc-5160171.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2026-12-26T00:00+07:00",
+      "excerpt": "Voyager 1, tàu vũ trụ bay xa Trái Đất nhất của NASA, khôi phục truyền dữ liệu khoa học về Trái Đất sau hơn một tháng bị gián đoạn.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/VNEVoyager1-1798182749-4202-1798182783.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_82amy7tc6qadlcppmluMw",
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "5 tính năng mới có trên Android dịp cuối năm",
@@ -51,28 +73,6 @@
     },
     {
       "category": "Công nghệ",
-      "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
-      "link": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-25T19:00+07:00",
-      "excerpt": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/20260629t000000z2040865915mt1n-4335-9736-1798171589.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2lYQguD07fFuSBoIK74rag",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "VNeID thêm tiện ích tìm lộ trình, đặt vé phương tiện giao thông",
-      "link": "https://vnexpress.net/vneid-them-tien-ich-tim-lo-trinh-dat-ve-phuong-tien-giao-thong-5160282.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2026-12-25T18:34+07:00",
-      "excerpt": "Nền tảng giao thông tập trung trên VNeID cho phép người dân tìm lộ trình liên hoàn, tra cứu và đặt vé nhiều loại phương tiện, hướng tới kết nối các chặng di chuyển trên một ứng dụng.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-07932-2-1798195029-7842-1798195673.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EYZgSKmeC0Gj0xM9aggkzw",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
       "title": "YouTube gặp sự cố khiến video liên tục bị giật, giảm chất lượng",
       "link": "https://thanhnien.vn/youtube-gap-su-co-khien-video-lien-tuc-bi-giat-giam-chat-luong-185261225151240168.htm",
       "source": "Thanh Niên Công nghệ",
@@ -115,6 +115,17 @@
       "published": "2026-12-25T16:09+07:00",
       "excerpt": "(Dân trí) - Một bài viết trên blog chính thức của Google thừa nhận công cụ tìm kiếm AI khiến ngày càng ít người nhấp vào website nguồn. Tuy nhiên, bài viết nhanh chóng bị gỡ bỏ sau khi gây chú ý.",
       "image": "https://cdnphoto.dantri.com.vn/bPkXwtliztbR1-XyldC9OwA2kp4=/2026/12/24/the-verge-1798088963159.png",
+      "used": false
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
+      "link": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
+      "source": "VnExpress Khoa học",
+      "lang": "vi",
+      "published": "2026-12-25T19:00+07:00",
+      "excerpt": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/20260629t000000z2040865915mt1n-4335-9736-1798171589.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=2lYQguD07fFuSBoIK74rag",
       "used": false
     },
     {
@@ -231,19 +242,6 @@
       "used": false
     },
     {
-      "category": "AI",
-      "title": "Video giám sát liên bang có thể tiết lộ sự thật về những cái chết ở biên giới Nhưng các nhà điều tra địa phương không nhìn thấy điều đó.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review AI",
-      "lang": "en",
-      "published": "2026-12-24T00:00+07:00",
-      "excerpt": "Sau cái chết của con trai, Armando Ramírez nhận được cuộc gọi từ Văn phòng Giám định Y khoa Quận San Diego. Điều tra viên qua điện thoại đã hướng dẫn Ramírez xem kết quả khám nghiệm tử thi. Ramírez biết con trai ông…",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-      "title_original": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "translated": true,
-      "used": false
-    },
-    {
       "category": "Du lịch",
       "title": "Chuyến bay charter Thẩm Quyến - Phù Cát đầu tiên đưa khách Trung Quốc đến Gia Lai",
       "link": "https://thanhnien.vn/chuyen-bay-charter-tham-quyen-phu-cat-dau-tien-dua-khach-trung-quoc-den-gia-lai-185261225201213435.htm",
@@ -355,6 +353,50 @@
     },
     {
       "category": "Tài chính",
+      "title": "Cuối năm, lãi vay cao vẫn khó tiếp cận vốn",
+      "link": "https://thanhnien.vn/cuoi-nam-lai-vay-cao-van-kho-tiep-can-von-185261225213952844.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-26T06:00+07:00",
+      "excerpt": "Những ngày cuối năm, nhu cầu vay vốn cấp bách sẽ khó được giải ngân ngay do hạn mức tín dụng của nhiều nhà băng đã cạn.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/tnw-anh-1-1798209476780764461754-0-0-1600-2560-crop-17982094932631088613093.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Tính toán kỹ trước khi khôi phục thuế xăng dầu",
+      "link": "https://thanhnien.vn/tinh-toan-ky-truoc-khi-khoi-phuc-thue-xang-dau-185261225213749638.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-26T06:00+07:00",
+      "excerpt": "Bộ Tài chính đề xuất khôi phục thuế giá trị gia tăng từ đầu năm 2027 đối với xăng dầu và thuế tiêu thụ đặc biệt với xăng sau quý 1 nhằm từng bước khôi phục nguồn thu. Tuy nhiên, các chuyên gia cho rằng cần thận trọng về…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/tnw-1-1798209334189110329398-106-0-1706-2560-crop-17982093546831617135770.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Số hóa quản lý vật liệu xây dựng",
+      "link": "https://thanhnien.vn/so-hoa-quan-ly-vat-lieu-xay-dung-185261225213642468.htm",
+      "source": "Thanh Niên Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-26T06:00+07:00",
+      "excerpt": "Việc dùng phần mềm quản lý dữ liệu nguồn cung, nhu cầu vật liệu xây dựng thực tế của từng công trình được xem là yếu tố quan trọng để hạn chế tình trạng nơi thừa, nơi thiếu vật liệu.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/tnw-1-17982092568131974135375-34-0-834-1280-crop-1798209399622596589074.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Chính phủ ban hành chính sách đặc thù nhằm tháo gỡ khó khăn cho người nộp thuế",
+      "link": "https://www.vietnamplus.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-nham-thao-go-kho-khan-cho-nguoi-nop-thue-post1156825.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2026-12-26T05:22+07:00",
+      "excerpt": "Nghị quyết 51/2026/NQ-CP quy định chính sách đặc thù về hồ sơ thuế, mức phạt, mã số thuế tồn đọng và tạm hoãn xuất cảnh, áp dụng đến 30/6/2028. Chuyên gia thuế kiến nghị cần có hướng dẫn đồng bộ và gỡ độ vênh chính sách…",
+      "image": "https://media.vietnamplus.vn/images/UgzqAxPCwnUSi929yUMYvdGRY_5B6H7xeTfjVcOvffyc26nNnY0zQMaiduJ_O9Xz/khach-bay-noi-bai.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
       "title": "Giám đốc AFC Vietnam Fund kể về lần mua cổ phiếu ngân hàng lỗ tới 90%, phải mất 11 năm giá mới trở lại điểm mua",
       "link": "https://cafef.vn/giam-doc-afc-vietnam-fund-ke-ve-lan-mua-co-phieu-ngan-hang-lo-toi-90-phai-mat-11-nam-gia-moi-tro-lai-diem-mua-188261225221159516.chn",
       "source": "CafeF Chứng khoán",
@@ -410,57 +452,46 @@
     },
     {
       "category": "Tài chính",
-      "title": "Cục Thuế yêu cầu khẩn trương gỡ tạm hoãn xuất cảnh cho các trường hợp đủ điều kiện",
-      "link": "https://dantri.com.vn/kinh-doanh/cuc-thue-yeu-cau-khan-truong-go-tam-hoan-xuat-canh-cho-cac-truong-hop-du-dieu-kien-20261225230623354.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-25T23:19+07:00",
-      "excerpt": "(Dân trí) - Triển khai Nghị quyết 51, Cục Thuế yêu cầu các đơn vị rà soát dữ liệu, xác định đúng đối tượng, ngưỡng nợ và trường hợp loại trừ, đồng thời không được đặt thêm điều kiện, thủ tục ngoài quy định.",
-      "image": "https://cdnphoto.dantri.com.vn/_95MvptN-EGi5mMfSiZyl7u1odU=/2026/12/11/auto-gate-noi-bai-19-1703261352506-1796923438310.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Tạm dừng hoãn xuất cảnh với một số trường hợp nợ thuế đến giữa năm 2028",
-      "link": "https://vnexpress.net/tam-dung-hoan-xuat-canh-voi-mot-so-truong-hop-no-thue-den-giua-nam-2028-5160360.html",
-      "source": "VnExpress Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-25T22:59+07:00",
-      "excerpt": "Một số trường hợp không hoạt động tại địa chỉ đăng ký, có nợ thuế gốc dưới ngưỡng quy định, được tạm dừng hoãn xuất cảnh đến hết tháng 6/2028.",
-      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-dsc2571-1798213327-8901-1798214099.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gm-04Dap3Z0EJf1zMNV_kg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
-      "link": "https://dantri.com.vn/kinh-doanh/ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261225224756480.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-25T22:51+07:00",
-      "excerpt": "(Dân trí) - Phó Thủ tướng Nguyễn Văn Thắng vừa ký ban hành Nghị quyết số 51/2026/NQ-CP ngày 25/12 về chính sách đặc thù trong thực hiện pháp luật quản lý thuế để tháo gỡ khó khăn cho người nộp thuế.",
-      "image": "https://cdnphoto.dantri.com.vn/wyhBLKxgpUxycfI6eglljzNAPP0=/2026/12/25/auto-gate-noi-bai-3-1703260973037-1798213439563.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Xuất khẩu thủy sản hướng tới tăng trưởng bằng chất lượng và giá trị",
-      "link": "https://www.vietnamplus.vn/xuat-khau-thuy-san-huong-toi-tang-truong-bang-chat-luong-va-gia-tri-post1156812.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2026-12-25T21:37+07:00",
-      "excerpt": "Tổng kim ngạch xuất khẩu năm 2026 đạt 1,9 tỷ USD, gần như đi ngang nhưng cơ cấu ngành hàng phân hóa rõ rệt: xuất khẩu tôm giảm 19%, cá tra giảm 7%; ngược lại, cá ngừ tăng 13% và cua, ghẹ tăng 84%. Nuôi biển công nghiệp…",
-      "image": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMdoWqKJTgRR4FBUqsLU0Cztj5xhTpMjysZY5MuESJAPTdIzY1gJlWOLB5BfSAh2Ijxq-_P6H32E66_oqk9eI4Klf677bHLIUl8ktt5cMeNtf/ttxvn_hoi-nghi-tong-ket-xuat-khau-thuy-san-nam-2026-9246752-1.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "TP.HCM quản lý hơn 5.500 thiết bị bức xạ, nguồn phóng xạ: Vi phạm có thể bị phạt tới 2 tỉ đồng",
-      "link": "https://tuoitre.vn/tphcm-quan-ly-hon-5500-thiet-bi-buc-xa-nguon-phong-xa-vi-pham-co-the-bi-phat-toi-2-ti-dong-100261225193023841.htm",
+      "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
+      "link": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
       "source": "Tuổi Trẻ Kinh doanh",
       "lang": "vi",
-      "published": "2026-12-25T21:20+07:00",
-      "excerpt": "TP.HCM hiện có 1.375 cơ sở sử dụng 4.047 thiết bị X-quang, cùng 145 cơ sở quản lý 1.460 nguồn phóng xạ và máy gia tốc phục vụ y tế, công nghiệp và nghiên cứu.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/hoi-thao-phong-xa-edit-17982087224531832175946-557-943-1370-2244-crop-179820891342347324502-0-0-777-1243-crop-1798208931212301230704.jpg",
+      "published": "2026-12-25T23:25+07:00",
+      "excerpt": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà…",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Tin tức sáng 26-12: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm",
+      "link": "https://tuoitre.vn/tin-tuc-sang-26-12-tphcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem-100261225223451818.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-26T01:29+07:00",
+      "excerpt": "Tin tức đáng chú ý: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm; Từ 1-4-2027, thống nhất một đầu mối quản lý nhà nước về an toàn thực phẩm; Hơn 191.000 người tìm hiểu chính sách dân số, thích ứng già hóa…",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/hien-dat-1717217340488799294824-0-0-1080-1728-crop-1798212443260747537574.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Mr Pips, Shark Bình và 170 bị cáo khác xin giảm án, bố mẹ Mr Pips xin hưởng án treo",
+      "link": "https://tuoitre.vn/mr-pips-shark-binh-va-170-bi-cao-khac-xin-giam-an-bo-me-mr-pips-xin-huong-an-treo-10026122523361698.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-26T01:26+07:00",
+      "excerpt": "Sau hơn một tháng bị tuyên án sơ thẩm, Mr Pips và Shark Bình đều kháng cáo xin giảm nhẹ hình phạt. Bố mẹ Mr Pips gửi đơn kháng cáo xin hưởng án treo, đề nghị hoàn trả nhiều tài sản.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/mr-pips-e-17947618351801049251129-15-149-353-689-crop-1798215797521665982668.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Phê chuẩn khởi tố đại gia buôn lợn Nguyễn Văn Chiến ở Hải Phòng về tội trốn thuế",
+      "link": "https://tuoitre.vn/phe-chuan-khoi-to-dai-gia-nguyen-van-chien-o-hai-phong-ve-toi-tron-thue-100261225195220174.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2026-12-26T01:23+07:00",
+      "excerpt": "Ông Nguyễn Văn Chiến, đại gia buôn lợn nổi tiếng với biệt thự dát vàng, bị Cơ quan điều tra Công an TP Hải Phòng khởi tố bị can để điều tra hành vi trốn thuế khoảng 8,7 tỉ đồng.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/dai-gia-chien-2-17982029536491438797270-33-0-433-640-crop-1798203022422304778492.png",
       "used": false
     },
     {
@@ -472,39 +503,6 @@
       "published": "2026-12-26T00:00+07:00",
       "excerpt": "Chu Châu, diễn viên Trung Quốc 8 lần vào danh sách \"Gương mặt đẹp nhất thế giới\", phối quần áo thu đông thanh lịch.",
       "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/top-chu-chau-4-1798186870.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vzrNgJys5C5KCk50FFIfXA",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Thảm kịch ngày Giáng sinh: 19 người chết vì chen nhau nhận đồ từ thiện",
-      "link": "https://tuoitre.vn/tham-kich-ngay-giang-sinh-19-nguoi-chet-vi-chen-nhau-nhan-do-tu-thien-100261225234741563.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-25T23:54+07:00",
-      "excerpt": "19 người đã thiệt mạng trong vụ giẫm đạp ở Nigeria, sau khi có tin đồn về chương trình phát gạo miễn phí dịp Giáng sinh.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/nigeria-dam-dap-edit-1798217941445518703896-111-0-1711-2560-crop-1798218016881148184406.png",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Chính thức tạm ngưng áp dụng biện pháp tạm hoãn xuất cảnh với kiều bào, người nợ thuế",
-      "link": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-25T23:25+07:00",
-      "excerpt": "Kiều bào nợ thuế gốc dưới 50 triệu đồng thuộc diện được gỡ tạm hoãn xuất cảnh đến hết tháng 6-2028. Ngay cả trường hợp nợ thuế gốc từ 50 triệu đồng trở lên cũng được tạm ngưng áp dụng biện pháp này trong 180 ngày để rà…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Đất Xanh Miền Nam liên quan gì khoản tiền hơn 735 tỉ để ngoài sổ sách trong vụ án nữ đại gia Phạm Thị Hường?",
-      "link": "https://tuoitre.vn/dat-xanh-mien-nam-lien-quan-gi-khoan-tien-hon-735-ti-de-ngoai-so-sach-trong-vu-an-nu-dai-gia-pham-thi-huong-100261225223854132.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2026-12-25T23:15+07:00",
-      "excerpt": "Theo kết luận điều tra, Tổng giám đốc Công ty Đất Xanh Miền Nam Đỗ Văn Mạnh đã chỉ đạo nhân viên ký hợp đồng đặt cọc với các công ty của bà Phạm Thị Hường chuyển tiền thu hộ của khách hàng vào tài khoản cá nhân của bà…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/screen-shot-2026-12-25-at-223350-1798212842539512211081-23-0-858-1336-crop-17982129438671347325733.png",
       "used": false
     },
     {
