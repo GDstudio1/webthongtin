@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 01:55:57",
+  "updated_at": "2026-12-30 07:47:17",
   "items": [
     {
       "id": "gold_sjc",
@@ -15,19 +15,19 @@
         "prev_value": 134.4
       },
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57",
+      "updated_at": "2026-12-30 07:47:17",
       "flat": true
     },
     {
       "id": "gold_xau",
       "name": "Vàng Thế Giới",
       "symbol": "XAU/USD",
-      "price": "$3.546,33",
-      "change": "-1,22%",
+      "price": "$3.545,24",
+      "change": "-1,25%",
       "is_up": false,
       "category": "Vàng & Kim loại",
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57"
+      "updated_at": "2026-12-30 07:47:17"
     },
     {
       "id": "oil_brent",
@@ -38,18 +38,18 @@
       "is_up": false,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57"
+      "updated_at": "2026-12-30 07:47:17"
     },
     {
       "id": "oil_wti",
       "name": "Dầu WTI",
       "symbol": "WTI",
-      "price": "$79,03",
-      "change": "-1,08%",
+      "price": "$78,70",
+      "change": "-0,29%",
       "is_up": false,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57"
+      "updated_at": "2026-12-30 07:47:17"
     },
     {
       "id": "xang_ron95",
@@ -66,7 +66,7 @@
       "change": "0",
       "is_up": true,
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57",
+      "updated_at": "2026-12-30 07:47:17",
       "flat": true
     },
     {
@@ -83,12 +83,12 @@
       "id": "btc_usd",
       "name": "Bitcoin",
       "symbol": "BTC/USD",
-      "price": "$47.813",
-      "change": "-1,40%",
+      "price": "$48.072",
+      "change": "-1,89%",
       "is_up": false,
       "category": "Tiền số",
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57"
+      "updated_at": "2026-12-30 07:47:17"
     },
     {
       "id": "usd_vnd",
@@ -104,7 +104,7 @@
         "prev_value": 26150.0
       },
       "source": "webgia.com",
-      "updated_at": "2026-12-30 01:55:57",
+      "updated_at": "2026-12-30 07:47:17",
       "flat": true
     }
   ]
