@@ -1,6 +1,91 @@
 {
-  "updated_at": "2027-01-01 01:52:05",
+  "updated_at": "2027-01-01 07:46:14",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Bệnh viện Tâm Anh đầu tư hàng nghìn tỷ đồng cho y tế công nghệ cao",
+      "link": "https://vnexpress.net/benh-vien-tam-anh-dau-tu-hang-nghin-ty-dong-cho-y-te-cong-nghe-cao-5162492.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2027-01-01T07:30+07:00",
+      "excerpt": "BVĐK Tâm Anh đầu tư gần 2.000 tỷ đồng cho hệ thống xạ trị proton của Mỹ, tiếp nhận công nghệ tế bào chữa ung thư, liên tục lập kỷ lục về số ca phẫu thuật với robot.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/1-1798730737-8668-1798731287.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c5M9EGt6ahAWaxFOeOyyHA",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Chính phủ siết thêm một cổ phần khởi nghiệp trước năm 2027",
+      "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2027-01-01T07:27+07:00",
+      "excerpt": "FAA đã trả tiền cho công ty khởi nghiệp AI này để giúp giải quyết vấn đề giao thông hàng không và giờ đây họ cũng có cơ hội sở hữu tới 10% trong số đó.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+      "title_original": "The government squeezes in one more startup stake before 2027",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Những chính sách khoa học công nghệ thay đổi trong năm 2027",
+      "link": "https://vnexpress.net/nhung-chinh-sach-khoa-hoc-cong-nghe-thay-doi-trong-nam-2027-5161724.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2027-01-01T07:00+07:00",
+      "excerpt": "Năm 2027, nhiều chính sách khoa học công nghệ bắt đầu có hiệu lực, tác động đến cả hoạt động nghiên cứu, sản xuất, kinh doanh và đời sống.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/image004-5410-1798617852.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1yvYChFVV3YRcEEbUM5-gA",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Tất cả người chơi Free Fire được nhận quà bất ngờ trong ngày 1.1",
+      "link": "https://thanhnien.vn/tat-ca-nguoi-choi-free-fire-duoc-nhan-qua-bat-ngo-trong-ngay-11-185261231224818164.htm",
+      "source": "Thanh Niên Công nghệ",
+      "lang": "vi",
+      "published": "2027-01-01T06:15+07:00",
+      "excerpt": "Ngày 1.1, tất cả người chơi game Free Fire đều có thể nhận súng nâng cấp, mở khóa các hiệu ứng hoạt ảnh, tùy chỉnh diện mạo và trang bị trong kho vũ khí.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/31/tnw-free-fire-1798732244557804305192-63-0-1563-2400-crop-17987323168491607324632.jpg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Cuộc chơi quyền lực lớn nhất năm 2026",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2027-01-01T05:50+07:00",
+      "excerpt": "Vào đầu năm, trung tâm dữ liệu AI mới của Meta ở vùng nông thôn Louisiana dự kiến ​​sẽ tiêu thụ lượng điện năng hàng năm gấp ba lần lượng điện mà Thành phố New Orleans sử dụng. Tiện ích địa phương Entergy dự định xây…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "2026’s biggest power play",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "AI đang nghĩ ra phép toán mà ngay cả các chuyên gia cũng thấy lạ",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2027-01-01T02:27+07:00",
+      "excerpt": "AI có thể đang nảy ra những ý tưởng của riêng mình, bao gồm cả một loại toán học mới lạ.",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "title_original": "AI is coming up with math that even experts find strange",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Điều gì đã khiến bão California trở nên tồi tệ đến mức phải hoãn cuộc diễu hành Hoa hồng",
+      "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2027-01-01T02:24+07:00",
+      "excerpt": "California đang quay cuồng vì mưa không ngớt cùng với hàng loạt cơn bão tấn công bang này trong suốt Ngày đầu năm mới. Với dự báo của Cơ quan Thời tiết Quốc gia (NWS) \"lượng mưa cực lớn có khả năng mang lại [ing]…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "What made California storms bad enough to postpone the Rose Parade",
+      "translated": true,
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "Nghĩa địa AI: danh sách các dự án và công ty khởi nghiệp không thành công",
@@ -11,19 +96,6 @@
       "excerpt": "Từ việc Apple liên tục trì hoãn Siri AI đến việc ra mắt \"siêu ứng dụng\" lộn xộn của OpenAI, dưới đây là những dự án AI đã ngừng hoạt động hoặc không đạt được kỳ vọng.",
       "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
       "title_original": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Elizabeth Holmes bước sang năm 2027 vẫn đấu tranh với niềm tin của mình",
-      "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2027-01-01T01:13+07:00",
-      "excerpt": "Elizabeth Holmes muốn làm lại, nhưng cô ấy sẽ phải đợi đến năm mới để biết liệu mình có nhận được hay không.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
-      "title_original": "Elizabeth Holmes heads into 2027 still fighting her conviction",
       "translated": true,
       "used": false
     },
@@ -50,10 +122,10 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Thế giới công nghệ sẽ thay đổi ra sao năm 2027",
+      "category": "AI",
+      "title": "Thế giới công nghệ sẽ thay đổi ra sao năm 2027?",
       "link": "https://vnexpress.net/the-gioi-cong-nghe-se-thay-doi-ra-sao-nam-2027-5161887.html",
-      "source": "VnExpress Số hóa",
+      "source": "VnExpress Khoa học",
       "lang": "vi",
       "published": "2027-01-01T00:00+07:00",
       "excerpt": "AI làm việc theo nhóm, tham gia khám phá khoa học và thay đổi cách con người dùng Internet, trong khi ranh giới thật - giả ngày càng mong manh.",
@@ -61,23 +133,10 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Làn sóng khởi nghiệp năng lượng nhiệt hạch tiếp theo hứa hẹn sẽ làm điều đó rẻ hơn và nhanh hơn",
-      "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-31T23:10+07:00",
-      "excerpt": "AI hứa hẹn sẽ tạo điều kiện cho một làn sóng khởi nghiệp nhiệt hạch mới đạt được tiến bộ nhanh chóng trong kế hoạch xây dựng các nhà máy điện thương mại của họ.",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
-      "title_original": "The next wave of fusion power startups promise to do it cheaper and faster",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
+      "category": "AI",
       "title": "Mô hình AI Xiaomi giúp robot hình người tự thích nghi",
       "link": "https://vnexpress.net/mo-hinh-ai-xiaomi-giup-robot-hinh-nguoi-tu-thich-nghi-5162185.html",
-      "source": "VnExpress Số hóa",
+      "source": "VnExpress Khoa học",
       "lang": "vi",
       "published": "2026-12-31T21:00+07:00",
       "excerpt": "Mô hình AI Xiaomi-Robotics-2 giúp robot hình người hoàn thành hơn 200 nhiệm vụ trong môi trường mới không cần phải huấn luyện trước.",
@@ -85,34 +144,10 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Một năm chao đảo của tiền số với hơn 10 tỉ USD 'bốc hơi'",
-      "link": "https://thanhnien.vn/mot-nam-chao-dao-cua-tien-so-voi-hon-10-ti-usd-boc-hoi-18526122111411457.htm",
-      "source": "Thanh Niên Công nghệ",
-      "lang": "vi",
-      "published": "2026-12-31T20:03+07:00",
-      "excerpt": "Năm 2026 ghi nhận thiệt hại lớn nhất lịch sử tiền số khi hơn 10 tỉ USD bị đánh cắp, gấp hơn hai lần năm 2025.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/21/bitcoin-1797828362181104720810-0-40-941-1546-crop-179783077088391727330.jpg",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "“Bánh mì bản địa” của Amazon, được cho là một loại nấm, thực ra là bánh mì",
-      "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "published": "2026-12-31T20:00+07:00",
-      "excerpt": "Bị xác định nhầm là nấm, con người rõ ràng đã chuẩn bị chúng và lưu trữ chúng trong đất.",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-      "title_original": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
+      "category": "AI",
       "title": "Công ty Mỹ - Na Uy bắt đầu giao robot hình người giúp việc",
       "link": "https://vnexpress.net/cong-ty-my-na-uy-bat-dau-giao-robot-hinh-nguoi-giup-viec-5162385.html",
-      "source": "VnExpress Số hóa",
+      "source": "VnExpress Khoa học",
       "lang": "vi",
       "published": "2026-12-31T20:00+07:00",
       "excerpt": "Công ty 1X mở đợt giao robot hình người NEO đầu tiên, giới hạn cho bạn bè, người thân, hướng đến thu thập phản hồi và cải tiến sản phẩm.",
@@ -159,29 +194,14 @@
       "used": false
     },
     {
-      "category": "AI",
-      "title": "Google lấy thêm một tính năng Pixel AI khác mà hãng đã quảng cáo rầm rộ khi ra mắt",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-30T18:00+07:00",
-      "excerpt": "Sau khi ra mắt lần đầu trên Pixel 10 vào năm ngoái, Google hiện đang loại bỏ tính năng Camera Coach được thiết kế để giúp bạn chụp những bức ảnh đẹp hơn. Trong email gửi tới người dùng Pixel, Google cho biết Camera…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Meta đã rao bán một câu chuyện đầy thú vị về AI, nhưng riêng tư, giám đốc AI của nó lại vẽ nên một bức tranh khác",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "published": "2026-12-30T07:02+07:00",
-      "excerpt": "Nếu bạn nghĩ bất cứ điều gì còn là riêng tư nữa, hãy hỏi Alexandr Wang ngày hôm nay của anh ấy diễn ra như thế nào.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "title_original": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "translated": true,
+      "category": "Du lịch",
+      "title": "Khách Việt \"tim đập chân run\" đi bộ trên cầu cao nhất thế giới ở Trung Quốc",
+      "link": "https://dantri.com.vn/du-lich/khach-viet-tim-dap-chan-run-di-bo-tren-cau-cao-nhat-the-gioi-o-trung-quoc-20261230200832555.htm",
+      "source": "Dân trí Du lịch",
+      "lang": "vi",
+      "published": "2027-01-01T06:10+07:00",
+      "excerpt": "(Dân trí) - Vắt ngang \"vết nứt Trái Đất\" tại tỉnh Quý Châu (Trung Quốc), cầu Hoa Giang lập kỷ lục Guinness với độ cao thực đo 626,01m, đưa du khách vào hành trình dạo bước giữa tầng mây và ngắm vực sâu thót tim.",
+      "image": "https://cdnphoto.dantri.com.vn/LBWcOAEM30FRBFdsgHscUD_jKQY=/2026/12/30/khach-viet-di-bo-giua-may-tren-cau-cao-nhat-the-gioi-vuot-vuc-sau-626m-o-trung-quoc-1-cropped-1798634613435.jpg",
       "used": false
     },
     {
@@ -215,17 +235,6 @@
       "published": "2026-12-31T21:35+07:00",
       "excerpt": "(Dân trí) - Đêm bế mạc Festival Hoa Đà Lạt, chào năm mới 2027, màn trình diễn dù lượn, mô tô nước, flyboard (ván bay phản lực nước) trên hồ Xuân Hương ở Đà Lạt, làm người dân, du khách thích thú.",
       "image": "https://cdnphoto.dantri.com.vn/eKIleyQ3QBB9IfjKuP1Aqvzwxdk=/2026/12/31/motonuoc-cropped-1798726943934.jpg",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
-      "title": "9 trào lưu ăn uống gây sốt tại Việt Nam năm 2026",
-      "link": "https://vnexpress.net/9-trao-luu-an-uong-gay-sot-tai-viet-nam-nam-2026-5162370.html",
-      "source": "VnExpress Du lịch",
-      "lang": "vi",
-      "published": "2026-12-31T21:18+07:00",
-      "excerpt": "Sữa tuyết Vân Nam, bánh ram ít Huế, trà sữa vú sữa gạo rang là những món ăn, thức uống tạo trào lưu trên mạng xã hội, thu hút thực khách trong năm qua.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/31/la-lung-trao-luu-an-banh-phu-k-9973-6235-1798707621.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6H3FNyeD901LUlhRMi09Fw",
       "used": false
     },
     {
@@ -267,28 +276,6 @@
     },
     {
       "category": "Du lịch",
-      "title": "Vé Hà Nội - Phú Quốc hết bay thẳng, nối chuyến lên tới 7 triệu",
-      "link": "https://vnexpress.net/ve-ha-noi-phu-quoc-het-bay-thang-noi-chuyen-len-toi-7-trieu-5162343.html",
-      "source": "VnExpress Du lịch",
-      "lang": "vi",
-      "published": "2026-12-31T19:33+07:00",
-      "excerpt": "Vé bay thẳng Hà Nội - Phú Quốc tối 31/12 đã hết, khách phải nối chuyến 9-11 tiếng với giá 5-7 triệu đồng một chiều, gần bằng vé khứ hồi ba tuần trước.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/31/tansonnhat-1798704991-8428-1798705098.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Siuen0Upaps2QN22_6Uh5g",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
-      "title": "18 chuyến bay năm mới đưa hành khách về năm 2026",
-      "link": "https://vnexpress.net/18-chuyen-bay-nam-moi-dua-hanh-khach-ve-nam-2026-5161874.html",
-      "source": "VnExpress Du lịch",
-      "lang": "vi",
-      "published": "2026-12-31T18:15+07:00",
-      "excerpt": "18 chuyến bay dự kiến cất cánh ngày 1/1/2027 nhưng hạ cánh ngày 31/12/2026, mở ra cơ hội đón giao thừa hai lần cho hành khách.",
-      "image": "https://vcdn1-dulich.vnecdn.net/2026/12/30/maybay1-jpeg-1798625338-3758-1798625354.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=LEyInqECj2SWNruD6u2x2Q",
-      "used": false
-    },
-    {
-      "category": "Du lịch",
       "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
       "link": "https://tuoitre.vn/nhieu-khu-dat-vang-dat-kim-cuong-o-trung-tam-da-nang-duoc-chuyen-lam-cong-vien-100261231162735911.htm",
       "source": "Tuổi Trẻ Du lịch",
@@ -299,126 +286,196 @@
       "used": false
     },
     {
-      "category": "Tài chính",
-      "title": "Petrolimex, PV Oil, SaigonPetro tăng gần 1.900 đồng/lít xăng E10RON95-III từ 0h00 ngày 1-1-2027",
-      "link": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T00:22+07:00",
-      "excerpt": "Việc áp dụng chính sách thuế VAT khiến cho các hãng kinh doanh xăng dầu đồng loạt công bố điều chỉnh giá bán kể từ 0h00 ngày 1-1-2027.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/hhxang-e10-17799304319242025601799-0-0-1600-2560-crop-1798710392179960158427.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Kinh tế Trung Quốc năm qua: Robot nở rộ, điện mặt trời sa mạc là điểm nhấn",
-      "link": "https://dantri.com.vn/kinh-doanh/kinh-te-trung-quoc-nam-qua-robot-no-ro-dien-mat-troi-sa-mac-la-diem-nhan-20270101001514657.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T00:15+07:00",
-      "excerpt": "(Dân trí) - Nền kinh tế Trung Quốc năm 2026 xanh và thông minh hơn với robot dùng AI trên dây chuyền sản xuất, \"kinh tế cuống vé\" và những trang trại điện mặt trời giữa sa mạc...",
-      "image": "https://cdnphoto.dantri.com.vn/DE9HS5jbUVLqzeQCcfcq2qF5w2M=/2027/01/01/robot-1798737140210.jpeg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1",
-      "link": "https://cafef.vn/hai-nam-lien-tiep-mot-ong-lon-nganh-duoc-viet-nam-thay-nguoi-dieu-hanh-dung-ngay-1-1-188261231235332999.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2027-01-01T00:10+07:00",
-      "excerpt": "Cách đây đúng một năm, doanh nghiệp này cũng thực hiện một cuộc chuyển giao quyền điều hành giữa hai lãnh đạo người Nhật Bản.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798735983685-1798735984151768580684.png",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
-      "link": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2027-01-01T00:06+07:00",
-      "excerpt": "Trong kịch bản bất lợi được công ty chứng khoán đưa ra, lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống còn khoảng 9.000 tỷ đồng.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798735075072-179873507573360799918.jpeg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Tăng gần 2.000 đồng từ 0h ngày 1/1, giá xăng E10 lên gần 21.000 đồng/lít",
-      "link": "https://dantri.com.vn/kinh-doanh/tang-gan-2000-dong-tu-0h-ngay-11-gia-xang-e10-len-gan-21000-donglit-20261231205553898.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T00:05+07:00",
-      "excerpt": "(Dân trí) - Từ 0h ngày 1/1/2027, giá xăng E5 RON 92 lên gần 20.000 đồng/lít, E10 RON 95 vượt 20.700 đồng/lít, dầu diesel lên 23.660 đồng/lít khi thuế VAT trở lại 10%.",
-      "image": "https://cdnphoto.dantri.com.vn/Lu2IzV91uPz0rMZYtWSQPWP5yFk=/2026/11/05/xangdau-petro-tphcmnamanh0d7a6686-1793862222637.jpg?watermark=v1",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, tăng hơn 70% so với năm trước",
-      "link": "https://cafef.vn/dien-may-xanh-uoc-lai-10500-ty-dong-nam-2026-tang-hon-70-so-voi-nam-truoc-188261231231126527.chn",
-      "source": "CafeF Chứng khoán",
-      "lang": "vi",
-      "published": "2027-01-01T00:04+07:00",
-      "excerpt": "Bước sang năm 2027, Điện Máy Xanh đặt mục tiêu doanh thu 155.000 tỷ đồng và lợi nhuận sau thuế 12.600 tỷ đồng.",
-      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798733458374-1798733458789659029081.png",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Tôn nhựa lấy sáng SATA SMART tại Australia, khẳng định thương hiệu Việt ra thế giới",
-      "link": "https://thanhnien.vn/ton-nhua-lay-sang-sata-smart-tai-australia-khang-dinh-thuong-hieu-viet-ra-the-gioi-185261230104059097.htm",
-      "source": "Thanh Niên Kinh tế",
-      "lang": "vi",
-      "published": "2027-01-01T00:00+07:00",
-      "excerpt": "Sự có mặt của tôn nhựa lấy sáng SATA SMART tại thị trường Australia đã đánh dấu sự phát triển lớn trong chiến lược phát triển thị trường quốc tế của SATA, mở ra cơ hội quảng bá sản phẩm vật liệu xây dựng mang thương…",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/a4-17986017744971993815918-0-0-941-1506-crop-1798602038544103594937.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Thuế VAT trở lại 10%, người dùng tính toán lại túi tiền",
-      "link": "https://tuoitre.vn/thue-vat-tro-lai-10-nguoi-dung-tinh-toan-lai-tui-tien-100261231175658713.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-31T23:19+07:00",
-      "excerpt": "Thuế giá trị gia tăng chính thức được điều chỉnh trở lại về mức 10% với nhiều hàng hóa, dịch vụ từ ngày 1-1-2027 thay mức 8%. Các nhà bán lẻ, đơn vị kinh doanh đẩy mạnh triển khai chương trình kích cầu tiêu dùng để giữ…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/sieu-thi-1798643665603889023444-0-0-1600-2560-crop-17987305607962082951431.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "HoSE chính thức công bố quy tắc hai chỉ số mới VNPrime và VNStandard",
-      "link": "https://tuoitre.vn/hose-chinh-thuc-cong-bo-quy-tac-hai-chi-so-moi-vnprime-va-vnstandard-10026123122301455.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2026-12-31T23:06+07:00",
-      "excerpt": "Hai chỉ số VNPrime và VNStandard được xây dựng nhằm phản ánh diễn biến giá cổ phiếu tại bảng chính và bảng tiêu chuẩn trên HoSE. Cả hai cùng lấy mốc cơ sở 1.000 điểm tại ngày 31-12-2026.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/qdi6376-17987297521782021025674-162-171-1508-2325-crop-17987307846341279466593.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Vì sao Mỹ cấm xe Trung Quốc?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
+      "category": "Du lịch",
+      "title": "Bên trong thỏa thuận Yatra của Ixigo và khoản giữ lại 18 triệu đô la",
+      "link": "https://skift.com/2026/12/30/inside-ixigos-yatra-deal-and-the-18-million-holdback/",
+      "source": "Skift",
       "lang": "en",
-      "published": "2026-12-31T22:16+07:00",
-      "excerpt": "Ôtô Trung Quốc hiện đại hơn ô tô sản xuất tại Mỹ hay trợ cấp của nhà nước khiến chúng rẻ hơn?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "title_original": "Why has the US banned Chinese cars?",
+      "published": "2026-12-31T11:44+07:00",
+      "excerpt": "Ixigo đã đạt được các cuộc đàm phán độc quyền với Yatra khi nói với các nhà đầu tư rằng họ đang khám phá các chuyến du lịch của công ty. Các điều khoản mà nó thương lượng cho thấy ai sẽ trả tiền nếu khách hàng chậm…",
+      "image": "https://skift.com/wp-content/uploads/2025/02/Dhruv-Shringi-Yatra-SIS-2024_scaled.jpg?w=1024",
+      "title_original": "Inside Ixigo’s Yatra Deal and the $18 Million Holdback",
       "translated": true,
       "used": false
     },
     {
+      "category": "Du lịch",
+      "title": "Bên trong nhà ga phượng hoàng đón APEC: Lột xác ngoạn mục sau hơn một năm thi công",
+      "link": "https://thanhnien.vn/ben-trong-nha-ga-phuong-hoang-don-apec-lot-xac-ngoan-muc-sau-hon-mot-nam-thi-cong-185261231111859548.htm",
+      "source": "Thanh Niên Du lịch",
+      "lang": "vi",
+      "published": "2026-12-31T11:26+07:00",
+      "excerpt": "Những mảng trần uốn cong gợi rừng nhiệt đới và biển đảo, kiosk nhận diện khuôn mặt, dây chuyền hành lý dài hơn 8 km đang chạy thử: bên trong nhà ga T2 sân bay Phú Quốc, diện mạo một cửa ngõ hàng không hiện đại đã hiện…",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/31/08-man-hinh-thong-tin-chuyen-bay-17986897993831854002225-75-0-1355-2048-crop-1798690684947245117976.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Dự báo bất ngờ về chứng khoán",
+      "link": "https://cafef.vn/du-bao-bat-ngo-ve-chung-khoan-188270101062044792.chn",
+      "source": "CafeF Chứng khoán",
+      "lang": "vi",
+      "published": "2027-01-01T07:35+07:00",
+      "excerpt": "VinaCapital khẳng định, xu hướng đầu tư từ trên xuống đối với chứng khoán Việt Nam trong năm tới là khá rõ ràng. Dự kiến, VN-Index sẽ tăng khoảng 10-13% trong năm 2027, tương đồng với tăng trưởng lợi nhuận, thị trường…",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798759165724-17987591659472089454986.webp",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Ngày 1/1, người có tài khoản chứng khoán tại các công ty sau cần đặc biệt lưu ý",
+      "link": "https://cafef.vn/ngay-1-1-nguoi-co-tai-khoan-chung-khoan-tai-cac-cong-ty-sau-can-dac-biet-luu-y-188270101002523231.chn",
+      "source": "CafeF Chứng khoán",
+      "lang": "vi",
+      "published": "2027-01-01T07:25+07:00",
+      "excerpt": "Nhà đầu tư cần lưu ý thời điểm dịch vụ rút tiền hoạt động trở lại cũng như lịch nhận tiền bán cổ phiếu trong những phiên giao dịch cuối cùng của năm 2026.",
+      "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798737913307-1798737913705387558204.png",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%",
+      "link": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-01T07:16+07:00",
+      "excerpt": "Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/anhmanhinh20270101luc070708-17-7392-9653-1798762179.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=fZE27N2ZLAyEI4z_bkQg3A",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Giờ đây, các doanh nghiệp phải giúp việc hủy đăng ký không mong muốn trở nên dễ dàng hơn - đây là cách thực hiện",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2027-01-01T07:15+07:00",
+      "excerpt": "Các công ty phải cảnh báo khách hàng khi đến hạn thanh toán gia hạn, để họ có thời gian quyết định có nên chấm dứt hợp đồng hay không.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg",
+      "title_original": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Năm người Việt bận tâm về giá cả",
+      "link": "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-01T07:06+07:00",
+      "excerpt": "Từ thịt rau đến từng bịch tã sữa, những biến động giá trở thành mối bận tâm chính của nhiều hộ gia đình Việt năm 2026.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/td5-1798701418-3270-1798702528.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mfwja7bsUk-JYkH2_UE-KA",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Hóa đơn năng lượng tăng lên hàng triệu người khi mức giá trần mới có hiệu lực",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2027-01-01T07:03+07:00",
+      "excerpt": "Chi phí đang tăng 26% nhưng hơn 20 triệu hộ gia đình sẽ nhận được khoản thanh toán 100 bảng một lần.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+      "title_original": "Energy bills rise for millions as new price cap kicks in",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Loạt ngân hàng tăng phí SMS Banking từ hôm nay",
+      "link": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-tang-phi-sms-banking-tu-hom-nay-20261231215233126.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-01T07:00+07:00",
+      "excerpt": "(Dân trí) - Từ hôm nay (1/1/2027), loạt ngân hàng áp dụng biểu phí SMS Banking mới với một số nhóm khách hàng.",
+      "image": "https://cdnphoto.dantri.com.vn/f7vIpw0Pt_jH18YCBH3AVOEwSYE=/2026/12/11/tai-khoan-ngan-hang-3-nam-khong-hoat-dong-co-the-bi-dong-edited-1780595524675-1796979620942.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Cổ phiếu Nvidia mất 28% trong năm 2026, vốn hóa thị trường giảm 1.300 tỷ USD",
+      "link": "https://www.vietnamplus.vn/co-phieu-nvidia-mat-28-trong-nam-2026-von-hoa-thi-truong-giam-1300-ty-usd-post1157800.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2027-01-01T06:50+07:00",
+      "excerpt": "Theo số liệu giao dịch ngày 31/12, vốn hóa Nvidia giảm từ khoảng 4.500 tỷ USD đầu năm xuống còn 3.200 tỷ USD, sau khi từng đạt mức kỷ lục gần 5.800 tỷ USD hồi tháng 10. CEO Nvidia đề xuất sử dụng AI mã nguồn mở để tăng…",
+      "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFUDRKQr_Jd2zdpAjoj54JCYXZvnyuobrIt98DVKLSzvK/ttxvn_tru-so-nvidia.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Ngành tài chính châu Á đối phó tin tặc bằng giao dịch thủ công",
+      "link": "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-01T06:32+07:00",
+      "excerpt": "Trước làn sóng tấn công mạng bằng AI, một số tổ chức tài chính châu Á hạn chế dịch vụ số, quay lại giao dịch qua điện thoại, ký tay.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/31/growthnumberlinegreenmoneymark-4694-3160-1798714934.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QUrM0KEwB6VsZQMeFQ3Etg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Thuế VAT trở lại 10%: Mặt hàng nào chịu điều chỉnh, mặt hàng nào không?",
+      "link": "https://dantri.com.vn/kinh-doanh/thue-vat-tro-lai-10-mat-hang-nao-chiu-dieu-chinh-mat-hang-nao-khong-20261231212606601.htm",
+      "source": "Dân trí Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-01T06:30+07:00",
+      "excerpt": "(Dân trí) - Từ ngày 1/1/2027, nhiều hàng hóa, dịch vụ đang chịu thuế VAT 8% trở lại mức 10%. Gạo, rau, củ, thịt, cá tươi sống chưa qua chế biến không thuộc nhóm này.",
+      "image": "https://cdnphoto.dantri.com.vn/McBcCUre9CbdzGpCevO5TN6_fUs=/2026/12/31/nk-gao-2-1779414662421-1798726918197.jpg",
+      "used": false
+    },
+    {
       "category": "Trending",
-      "title": "Tin tức sáng 1-1: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm",
-      "link": "https://tuoitre.vn/tin-tuc-sang-1-1-tphcm-lap-to-cong-tac-xay-dung-ke-hoach-ve-quy-hoach-tam-nhin-100-nam-100270101000044279.htm",
+      "title": "Người vẽ 'Chiếc đèn ông sao', 'Cánh én tuổi thơ' trong lòng nhiều thế hệ",
+      "link": "https://vnexpress.net/nguoi-ve-chiec-den-ong-sao-canh-en-tuoi-tho-trong-long-nhieu-the-he-5162358.html",
+      "source": "VnExpress Giải trí",
+      "lang": "vi",
+      "published": "2027-01-01T07:00+07:00",
+      "excerpt": "Nhạc sĩ Phạm Tuyên đưa những câu chuyện bình dị về mái trường, gia đình, quê hương vào ca khúc thiếu nhi, gắn bó với tuổi thơ nhiều thế hệ người Việt.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/Nha-c-si-Pha-m-Tuye-n-2-webp-1-5076-2336-1798711492.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C2Z77nP1gqZDRxxe-KRQNw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Tin tức thế giới 1-1-2027: Chủ tịch Cuba nói về đối thoại với Mỹ; Tổng thống Ukraine kêu gọi người dân tiếp tục chiến đấu",
+      "link": "https://tuoitre.vn/tin-tuc-the-gioi-1-1-2027-chu-tich-cuba-noi-ve-doi-thoai-voi-my-tong-thong-ukraine-keu-goi-nguoi-dan-tiep-tuc-chien-dau-100270101051902049.htm",
       "source": "Tuổi Trẻ Tin mới nhất",
       "lang": "vi",
-      "published": "2027-01-01T00:39+07:00",
-      "excerpt": "Tin tức đáng chú ý: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm; Toàn bộ 103 quỹ cổ phiếu có hiệu suất âm, dòng tiền bị rút ròng tháng thứ 25 liên tiếp; Ra mắt website hỗ trợ cai nghiện thuốc…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/mot-goc-do-thi-binh-duong-hien-dai-xanh-mat-nhieu-tien-ich-17986217453391138614017.jpg",
+      "published": "2027-01-01T06:36+07:00",
+      "excerpt": "Ông Zelensky gọi Ukraine là 'con sư tử bị thương'; Bé gái 9 tuổi bị sát hại ở Hungary, gây chấn động cả nước.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/1000021106-1798438195825369447645-28-0-1228-1920-crop-17987554891821731227407.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "10 dấu ấn nổi bật của TP.HCM năm 2026",
+      "link": "https://tuoitre.vn/10-dau-an-noi-bat-cua-tphcm-nam-2026-100261224212026283.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2027-01-01T06:30+07:00",
+      "excerpt": "Trên cơ sở kết quả bình chọn, UBND TP.HCM công bố '10 dấu ấn nổi bật của TP.HCM năm 2026'.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/cau-di-bo-17963983331001102485027-54-0-2223-3471-crop-1798122520771872764482.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "'Thần đồng' của Arsenal mừng sinh nhật 17 bằng bản hợp đồng chuyên nghiệp đầu tiên",
+      "link": "https://tuoitre.vn/than-dong-cua-arsenal-mung-sinh-nhat-17-bang-ban-hop-dong-chuyen-nghiep-dau-tien-10027010105543359.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2027-01-01T06:23+07:00",
+      "excerpt": "Max Dowman đã kỷ niệm sinh nhật lần thứ 17 của mình vào ngày 31-12, bằng việc ký kết bản hợp đồng chuyên nghiệp đầu tiên với nhà vô địch Premier League Arsenal.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/capture-1798757141112477004868.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Những cuốn sách nổi bật 2026",
+      "link": "https://vnexpress.net/nhung-cuon-sach-noi-bat-2026-5162130.html",
+      "source": "VnExpress Giải trí",
+      "lang": "vi",
+      "published": "2027-01-01T03:06+07:00",
+      "excerpt": "Bộ \"Người lính phi công kể chuyện\" của nhà văn Nguyễn Công Huy, \"Chuyện tình thị trấn\" do nhà văn Nguyễn Nhật Ánh viết là những đầu sách được chú ý năm qua.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/nguoi-linh-phi-cong-ke-chuyen-5964-8470-1798697010.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VgZHV1M5yjm4vQpPsvT6yQ",
       "used": false
     },
     {
@@ -430,39 +487,6 @@
       "published": "2027-01-01T00:22+07:00",
       "excerpt": "Sơn Tùng M-TP, Hoàng Thùy Linh, Hiếu Thứ Hai thể hiện những bản nhạc sôi động, khuấy động không khí lễ hội countdown đón năm mới 2027.",
       "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/1798734668359-g7630434240015491367c8e1047cde5294d2da17a0d6043-1798736716.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VuPuNF9u6cGRXYz3U4S3_Q",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Tiger Remix - City Of Dreams khuấy động phố đi bộ Nguyễn Huệ đêm cuối cùng 2026, chào 2027",
-      "link": "https://tuoitre.vn/tiger-remix-city-of-dreams-khuay-dong-pho-di-bo-nguyen-hue-dem-cuoi-cung-2026-chao-2027-100261231143133236.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2027-01-01T00:12+07:00",
-      "excerpt": "Tối 31-12, hàng chục nghìn khán giả đổ về phố đi bộ Nguyễn Huệ (phường Sài Gòn, TP.HCM) hòa mình vào đêm nhạc 'Tiger Remix - City of Dreams' quy tụ nhiều nghệ sĩ như SOOBIN, Tóc Tiên, Hoàng Thùy Linh... và cùng đếm…",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/base64-17987309302981170553435-0-0-1250-2000-crop-17987378530001554280084.jpeg",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Bản nhạc ra đời dưới hầm trú bom của nhạc sĩ Phạm Tuyên",
-      "link": "https://vnexpress.net/ban-nhac-ra-doi-duoi-ham-tru-bom-cua-nhac-si-pham-tuyen-5162238.html",
-      "source": "VnExpress Giải trí",
-      "lang": "vi",
-      "published": "2027-01-01T00:00+07:00",
-      "excerpt": "Giữa ngày Hà Nội chìm trong bom đạn cuối 1972, nhạc sĩ Phạm Tuyên viết ca khúc ''Hà Nội - Điện Biên Phủ'' - một dấu ấn âm nhạc gắn với lịch sử thủ đô.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/ban-nhac-pham-tuyen-mo-rong-ne-4096-7914-1798692869.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zJAjOGDv5xUiDddgmIZ3bA",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Hồng Đào động viên Steven Nguyễn",
-      "link": "https://vnexpress.net/hong-dao-dong-vien-steven-nguyen-5162153.html",
-      "source": "VnExpress Giải trí",
-      "lang": "vi",
-      "published": "2026-12-31T21:24+07:00",
-      "excerpt": "Nghệ sĩ Hồng Đào nói chia sẻ áp lực với Steven Nguyễn khi hai phim liên tiếp thất bại doanh thu, đánh giá cao tinh thần làm việc của anh.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/hong-dao-steven-nguyen-1798685-7548-1547-1798686345.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_jd3zZ0PE5tdLQZ3lCH0HA",
       "used": false
     },
     {
@@ -499,5 +523,11 @@
       "used": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "VnExpress Du lịch",
+      "url": "https://vnexpress.net/rss/du-lich.rss",
+      "error": "HTTPSConnectionPool(host='vnexpress.net', port=443): Read timed out. (read timeout=20)"
+    }
+  ]
 }
