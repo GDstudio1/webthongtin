@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:46:46",
+  "updated_at": "2027-01-01 15:30:23",
   "items": [
     {
       "id": "gold_sjc",
@@ -15,7 +15,7 @@
         "prev_value": 133.1
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46",
+      "updated_at": "2027-01-01 15:30:23",
       "flat": true
     },
     {
@@ -23,11 +23,11 @@
       "name": "Vàng Thế Giới",
       "symbol": "XAU/USD",
       "price": "$3.577,32",
-      "change": "+1,55%",
-      "is_up": true,
+      "change": "-0,16%",
+      "is_up": false,
       "category": "Vàng & Kim loại",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46"
+      "updated_at": "2027-01-01 15:30:23"
     },
     {
       "id": "oil_brent",
@@ -38,18 +38,18 @@
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46"
+      "updated_at": "2027-01-01 15:30:23"
     },
     {
       "id": "oil_wti",
       "name": "Dầu WTI",
       "symbol": "WTI",
-      "price": "$80,87",
-      "change": "+5,91%",
+      "price": "$80,64",
+      "change": "+5,61%",
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46"
+      "updated_at": "2027-01-01 15:30:23"
     },
     {
       "id": "xang_ron95",
@@ -66,7 +66,7 @@
       "change": "+1.890",
       "is_up": true,
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46"
+      "updated_at": "2027-01-01 15:30:23"
     },
     {
       "id": "vnindex",
@@ -82,12 +82,12 @@
       "id": "btc_usd",
       "name": "Bitcoin",
       "symbol": "BTC/USD",
-      "price": "$49.336",
-      "change": "-2,62%",
+      "price": "$49.351",
+      "change": "-3,55%",
       "is_up": false,
       "category": "Tiền số",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46"
+      "updated_at": "2027-01-01 15:30:23"
     },
     {
       "id": "usd_vnd",
@@ -103,7 +103,7 @@
         "prev_value": 26200.0
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-01 07:46:46",
+      "updated_at": "2027-01-01 15:30:23",
       "flat": true
     }
   ]
