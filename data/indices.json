@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:30:23",
+  "updated_at": "2027-01-02 00:33:13",
   "items": [
     {
       "id": "gold_sjc",
@@ -10,12 +10,12 @@
       "is_up": true,
       "category": "Vàng & Kim loại",
       "_baseline": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "value": 133.1,
         "prev_value": 133.1
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23",
+      "updated_at": "2027-01-02 00:33:13",
       "flat": true
     },
     {
@@ -27,7 +27,7 @@
       "is_up": false,
       "category": "Vàng & Kim loại",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23"
+      "updated_at": "2027-01-02 00:33:13"
     },
     {
       "id": "oil_brent",
@@ -38,7 +38,7 @@
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23"
+      "updated_at": "2027-01-02 00:33:13"
     },
     {
       "id": "oil_wti",
@@ -49,7 +49,7 @@
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23"
+      "updated_at": "2027-01-02 00:33:13"
     },
     {
       "id": "xang_ron95",
@@ -59,14 +59,15 @@
       "category": "Năng lượng",
       "price": "20.790",
       "_baseline": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "value": 20790.0,
-        "prev_value": 18900.0
+        "prev_value": 20790.0
       },
-      "change": "+1.890",
+      "change": "0",
       "is_up": true,
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23"
+      "updated_at": "2027-01-02 00:33:13",
+      "flat": true
     },
     {
       "id": "vnindex",
@@ -82,12 +83,12 @@
       "id": "btc_usd",
       "name": "Bitcoin",
       "symbol": "BTC/USD",
-      "price": "$49.351",
-      "change": "-3,55%",
-      "is_up": false,
+      "price": "$49.229",
+      "change": "+0,14%",
+      "is_up": true,
       "category": "Tiền số",
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23"
+      "updated_at": "2027-01-02 00:33:13"
     },
     {
       "id": "usd_vnd",
@@ -98,12 +99,12 @@
       "is_up": true,
       "category": "Ngoại tệ",
       "_baseline": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "value": 26200.0,
         "prev_value": 26200.0
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-01 15:30:23",
+      "updated_at": "2027-01-02 00:33:13",
       "flat": true
     }
   ]
