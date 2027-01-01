@@ -1,6 +1,69 @@
 {
-  "updated_at": "2027-01-02 00:32:27",
+  "updated_at": "2027-01-02 06:48:05",
   "items": [
+    {
+      "category": "Công nghệ",
+      "title": "Không cần máy EUV, Trung Quốc thử nghiệm công nghệ chế tạo chip 4 nm",
+      "link": "https://thanhnien.vn/khong-can-may-euv-trung-quoc-thu-nghiem-cong-nghe-che-tao-chip-4-nm-185270101212714311.htm",
+      "source": "Thanh Niên Công nghệ",
+      "lang": "vi",
+      "published": "2027-01-02T06:26+07:00",
+      "excerpt": "Công nghệ quang khắc mới của Trung Quốc được cho là có thể tạo ra các cấu trúc bán dẫn 4 nm mà không cần hệ thống EUV phức tạp, theo Wccftech.",
+      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/1-17988135081351910339826-0-0-600-960-crop-179881358973067789671.jpg",
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Plaud cho biết tin tặc có thể đã truy cập các bản ghi âm và cuộc trò chuyện riêng tư của bạn",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2027-01-02T04:55+07:00",
+      "excerpt": "Có ai đó đã từng ghi âm bạn bằng máy ghi âm Plaud AI chưa? Rất có thể hacker hiện đã có bản ghi âm, phiên âm và/hoặc tóm tắt AI hoàn chỉnh về những điều bạn nói. Plaud vừa công bố một vụ vi phạm dữ liệu, một…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Các xoáy lượng tử kỳ lạ có thể được mô hình hóa bằng bong bóng xà phòng",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "published": "2027-01-02T02:01+07:00",
+      "excerpt": "Toán học mô tả dung dịch xà phòng chảy qua chướng ngại vật phù hợp với hành vi lượng tử.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "title_original": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Google tăng giá Pixel 11 lên tới 350 USD",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "lang": "en",
+      "published": "2027-01-02T01:03+07:00",
+      "excerpt": "Google đã tăng giá trên toàn bộ dòng Pixel 11 của mình, với model 512GB tăng từ 1.019 USD lên 1.099 USD, như Tom's Guide và Droid Life đã phát hiện trước đó. Việc tăng giá ảnh hưởng nhiều nhất đến các mẫu Pixel 11 Pro…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "title_original": "Google raises Pixel 11 prices by up to $350",
+      "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Cách lấy lại quyền kiểm soát nguồn cấp dữ liệu của bạn nếu bạn đang gắn bó với mạng xã hội",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2027-01-02T01:00+07:00",
+      "excerpt": "Từ bỏ mạng xã hội nói dễ hơn làm. Tuy nhiên, nếu bạn cảm thấy mệt mỏi với nguồn cấp dữ liệu của mình và chưa sẵn sàng từ bỏ hoàn toàn mạng xã hội, bạn có thể thực hiện các bước để lấy lại nguồn cấp dữ liệu của mình và…",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "title_original": "How to regain control of your feed if you’re sticking with social media",
+      "translated": true,
+      "used": false
+    },
     {
       "category": "Công nghệ",
       "title": "Mảnh vụn vi khuẩn có thể thiết lập lại đồng hồ bên trong tế bào",
@@ -12,6 +75,17 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
       "title_original": "Bacterial debris can reset cells' internal clocks",
       "translated": true,
+      "used": false
+    },
+    {
+      "category": "Công nghệ",
+      "title": "Những đột phá khoa học đáng chờ đợi năm 2027",
+      "link": "https://vnexpress.net/nhung-dot-pha-khoa-hoc-dang-cho-doi-nam-2027-5157997.html",
+      "source": "VnExpress Số hóa",
+      "lang": "vi",
+      "published": "2027-01-02T00:00+07:00",
+      "excerpt": "Năm 2027 hứa hẹn trở thành một năm sôi động với nhiều thành tựu trong lĩnh vực AI, y học di truyền, khám phá Mặt Trăng và sản xuất điện nhiệt hạch.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/19/VNEPath-1797675502-8077-1797675573.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zPherUlNFXIxonI_JuBMaw",
       "used": false
     },
     {
@@ -54,73 +128,14 @@
       "used": false
     },
     {
-      "category": "Công nghệ",
-      "title": "Disney chào đón năm mới với trailer đầy đủ của Ahsoka S2",
-      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "published": "2027-01-01T21:11+07:00",
-      "excerpt": "\"Tôi đã có một tầm nhìn. Tôi nhìn thấy các vị thần, chiến tranh và mặt tối.\"",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "title_original": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Phát hiện bêtông 132 năm tuổi vẫn còn khả năng tự phục hồi",
-      "link": "https://vnexpress.net/phat-hien-betong-132-nam-tuoi-van-con-kha-nang-tu-phuc-hoi-5162669.html",
-      "source": "VnExpress Số hóa",
-      "lang": "vi",
-      "published": "2027-01-01T20:37+07:00",
-      "excerpt": "Các nhà khoa học phân tích mẫu bêtông cốt thép do kỹ sư người Pháp François Hennebique phát triển sau 132 năm tuổi phát hiện chúng vẫn có thể tự lành các vết nứt.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/betong-1798797135-8330-1798797688.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KRKiBqnENwEupRaHZ4mTWw",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Những gì mong đợi ở CES 2027",
-      "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "source": "The Verge",
-      "lang": "en",
-      "published": "2027-01-01T20:25+07:00",
-      "excerpt": "Triển lãm công nghệ lớn nhất trong năm sẽ diễn ra vào tuần tới, quy tụ những người chơi chính trong ngành đến Las Vegas. Chúng tôi sẽ có mặt tại chỗ để xem các bản demo sản phẩm tốt nhất, các tiện ích mới độc đáo nhất…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "What to expect at CES 2027",
-      "translated": true,
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "5 thói quen công nghệ lỗi thời đã đến lúc từ bỏ",
-      "link": "https://thanhnien.vn/5-thoi-quen-cong-nghe-loi-thoi-da-den-luc-tu-bo-185270101170735979.htm",
-      "source": "Thanh Niên Công nghệ",
-      "lang": "vi",
-      "published": "2027-01-01T20:24+07:00",
-      "excerpt": "Nhiều thói quen công nghệ từng được xem là hữu ích nhưng nay đã lỗi thời, thậm chí khiến thiết bị gặp thêm rắc rối.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/1-1798797697900778423844-0-72-756-1282-crop-17987977041261288731178.jpg",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
+      "category": "AI",
       "title": "Quyết tâm năm mới của các CEO công nghệ",
       "link": "https://vnexpress.net/quyet-tam-nam-moi-cua-cac-ceo-cong-nghe-5162646.html",
-      "source": "VnExpress Số hóa",
+      "source": "VnExpress Khoa học",
       "lang": "vi",
       "published": "2027-01-01T19:00+07:00",
       "excerpt": "Các CEO công nghệ chia sẻ kế hoạch cho năm 2027, từ tăng cường an ninh AI, thúc đẩy mã nguồn mở đến cân bằng công việc và gia đình.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/ap26337552927634-1798789843-1514-1798790264.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Dz3-dwwUh5SntpQZUDNRMw",
-      "used": false
-    },
-    {
-      "category": "Công nghệ",
-      "title": "Bản đồ số 'Made in Việt Nam' có cảnh báo giao thông, cạnh tranh Google Maps",
-      "link": "https://thanhnien.vn/ban-do-so-made-in-viet-nam-co-canh-bao-giao-thong-canh-tranh-google-maps-185270101152015553.htm",
-      "source": "Thanh Niên Công nghệ",
-      "lang": "vi",
-      "published": "2027-01-01T17:45+07:00",
-      "excerpt": "Từ ngày 1.1.2027, Cốc Cốc mở thử nghiệm miễn phí ứng dụng Cốc Cốc Maps trên App Store và Google Play, hỗ trợ tìm địa điểm, dẫn đường và cảnh báo giao thông.",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/tnw-7b9349e9-360a-4218-9870-27d2639a93dd-17987917736111438290839-101-0-1701-2560-crop-179879189020583785123.jpg",
       "used": false
     },
     {
@@ -132,17 +147,6 @@
       "published": "2027-01-01T15:00+07:00",
       "excerpt": "Công ty Agibot giới thiệu Nora, robot hình người nữ có khả năng biểu diễn trên sân khấu, phục vụ các hoạt động giải trí và quảng bá.",
       "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/nora-1798742284-6589-1798743021.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=BfVnbWzJQ8bUDJ-C5JDlLA",
-      "used": false
-    },
-    {
-      "category": "AI",
-      "title": "Mạng lưới chuyên gia AI Việt Nam toàn cầu mở đăng ký hoạt động đầu tiên",
-      "link": "https://vnexpress.net/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-hoat-dong-dau-tien-5162597.html",
-      "source": "VnExpress Khoa học",
-      "lang": "vi",
-      "published": "2027-01-01T12:18+07:00",
-      "excerpt": "Bộ Khoa học và Công nghệ bắt đầu tiếp nhận đề xuất của các nhà khoa học, chuyên gia Việt Nam trong và ngoài nước nghiên cứu về AI và tham gia giảng dạy, hướng dẫn.",
-      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/wm1-dien-dan-ai-4-1797598709-9-9180-1314-1798779383.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JUsWSlfF5Fix97qzpWKZpA",
       "used": false
     },
     {
@@ -185,28 +189,26 @@
       "used": false
     },
     {
-      "category": "AI",
-      "title": "Bộ văn phòng của Claude là một bước hợp lý hướng tới sự cẩu thả ở nơi làm việc",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "lang": "en",
-      "published": "2026-12-30T23:07+07:00",
-      "excerpt": "Phiên bản Google Docs của Claude hoàn toàn hợp lý. Nếu bạn dành nhiều thời gian với Claude tại nơi làm việc và tôi biết những người như vậy, thì tại sao không có một nơi thuận tiện để xây dựng các tài liệu có thể chia…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
-      "title_original": "Claude’s office suite is a logical step toward workplace slopification",
-      "translated": true,
+      "category": "Du lịch",
+      "title": "Khách Mỹ kinh ngạc khi lần đầu thử massage vỉa hè ở Việt Nam",
+      "link": "https://dantri.com.vn/du-lich/khach-my-kinh-ngac-khi-lan-dau-thu-massage-via-he-o-viet-nam-20261230104526334.htm",
+      "source": "Dân trí Du lịch",
+      "lang": "vi",
+      "published": "2027-01-02T06:00+07:00",
+      "excerpt": "(Dân trí) - Từng trải nghiệm massage tại hơn 10 quốc gia và vùng lãnh thổ, anh Elliott Reed (40 tuổi, người Mỹ) lần đầu nằm trên tấm bạt trải ở vỉa hè để được massage toàn thân, giác hơi.",
+      "image": "https://cdnphoto.dantri.com.vn/NCV_6SLgzhMlUWfKcq85Zbnydm4=/2026/12/30/massagetphcm-1798601260161.gif",
       "used": false
     },
     {
-      "category": "AI",
-      "title": "Cách tắt cửa sổ bật lên AI trong Google Docs của bạn",
-      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
+      "category": "Du lịch",
+      "title": "Làm thế nào tôi khám phá ra tính kinh tế kỳ lạ của tình trạng không trọng lượng sau 15 năm trôi qua",
+      "link": "https://skift.com/2027/01/01/how-i-discovered-the-strange-economics-of-weightlessness-15-years-into-skift/",
+      "source": "Skift",
       "lang": "en",
-      "published": "2026-12-30T22:27+07:00",
-      "excerpt": "Đây là những gì bạn cần làm để loại bỏ những cửa sổ bật lên \"viết với Song Tử\" phiền toái đó.",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
-      "title_original": "How to get the AI pop-ups in your Google Docs to go away",
+      "published": "2027-01-02T04:19+07:00",
+      "excerpt": "Mười lăm năm tham gia Skift, tôi muốn dành nhiều thời gian hơn trong năm 2027 để suy nghĩ về những khả năng sáng tạo của du lịch. Tôi nghi ngờ rất nhiều khả năng đó nằm ngoài giới hạn của những gì chúng ta gọi là ngành…",
+      "image": "https://skift.com/wp-content/uploads/2027/01/image-a4fb4b38.png?w=1024",
+      "title_original": "How I Discovered the Strange Economics of Weightlessness, 15 Years Into Skift",
       "translated": true,
       "used": false
     },
@@ -301,25 +303,80 @@
       "used": false
     },
     {
-      "category": "Du lịch",
-      "title": "Đêm giao thừa kéo dài hơn 9 tiếng ở Phú Quốc có gì?",
-      "link": "https://thanhnien.vn/dem-giao-thua-keo-dai-hon-9-tieng-o-phu-quoc-co-gi-185270101182142194.htm",
-      "source": "Thanh Niên Du lịch",
+      "category": "Tài chính",
+      "title": "BMW và Mercedes triệu hồi hơn 772.000 ôtô tại Trung Quốc do lỗi kỹ thuật",
+      "link": "https://www.vietnamplus.vn/bmw-va-mercedes-trieu-hoi-hon-772000-oto-tai-trung-quoc-do-loi-ky-thuat-post1157949.vnp",
+      "source": "VietnamPlus Kinh tế",
       "lang": "vi",
-      "published": "2027-01-01T19:16+07:00",
-      "excerpt": "Gần 3 vạn lượt khách, trong đó có đông đảo du khách quốc tế, đã cùng đón những giây phút đầu tiên của năm 2027 dưới bầu trời rực sáng với 4.000 đơn vị pháo hoa tại Thị trấn Hoàng Hôn, Nam Phú Quốc. Đêm hội Phu Quoc Mega…",
-      "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/16-khong-khi-le-hoi-17987783941972005505542-36-0-1316-2048-crop-1798802432882181349027.jpg",
+      "published": "2027-01-02T06:18+07:00",
+      "excerpt": "Cơ quan chức năng Trung Quốc cho biết cả BMW và Mercedes-Benz đều cam kết sửa chữa miễn phí những khiếm khuyết kỹ thuật trên các phương tiện thuộc diện triệu hồi. Honda và Toyota triệu hồi 1,6 triệu xe do nguy cơ vỡ bộ…",
+      "image": "https://media.vietnamplus.vn/images/N_91QpNRX-YO8_sVnygp1-OpIIAVE1gkXchPn4M7WBwdF1BY2aWdTiEQDdtBxUxF/ttxvn_bmw.jpg.avif",
       "used": false
     },
     {
-      "category": "Du lịch",
-      "title": "Đà Lạt hút khách, lọt top điểm đến có giá cả hợp lý nhất châu Á dịp năm mới",
-      "link": "https://dantri.com.vn/du-lich/da-lat-hut-khach-lot-top-diem-den-co-gia-ca-hop-ly-nhat-chau-a-dip-nam-moi-20270101110656665.htm",
-      "source": "Dân trí Du lịch",
+      "category": "Tài chính",
+      "title": "18 hành vi kinh doanh casino bị nghiêm cấm từ 15/1",
+      "link": "https://dantri.com.vn/kinh-doanh/18-hanh-vi-kinh-doanh-casino-bi-nghiem-cam-tu-151-20270101215258267.htm",
+      "source": "Dân trí Kinh doanh",
       "lang": "vi",
-      "published": "2027-01-01T17:57+07:00",
-      "excerpt": "(Dân trí) - Giữa nhiều lựa chọn du lịch trong và ngoài nước, Đà Lạt vẫn chiếm vị trí đầu tiên trong tìm kiếm của khách Việt dịp Tết Dương lịch.",
-      "image": "https://cdnphoto.dantri.com.vn/enLhabKsyY-n2baCh_yHbUhvz6M=/2026/12/29/dalat-edited-cropped-1798547216269.jpg",
+      "published": "2027-01-02T06:00+07:00",
+      "excerpt": "(Dân trí) - Từ ngày 15/1/2027, doanh nghiệp casino bị cấm sang nhượng, cho thuê điểm kinh doanh, máy trò chơi, bàn chơi và lợi dụng hoạt động này để rửa tiền, tổ chức trò chơi trái phép qua mạng.",
+      "image": "https://cdnphoto.dantri.com.vn/ZcgFKc4Duk0HeJA7LSQgFb23BZA=/2026/11/16/casino-crop-1676113454896-1794832308627.png",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Dệt may Việt Nam: Dệt tương lai bằng tay nghề và công nghệ số",
+      "link": "https://www.vietnamplus.vn/det-may-viet-nam-det-tuong-lai-bang-tay-nghe-va-cong-nghe-so-post1156523.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2027-01-02T06:00+07:00",
+      "excerpt": "Từ những lớp học ngay trên chuyền may đến tự phát triển công cụ trí tuệ nhân tạo, doanh nghiệp dệt may đang nâng tầm kỹ năng người lao động, mở thêm dư địa tăng năng suất và sức cạnh tranh. Vinatex dự kiến thưởng Tết…",
+      "image": "https://media.vietnamplus.vn/images/xrurV8n_NCTzWd2V6MCJ8AhD4yhoj4Es4KDg8Cwvb4k7rwqiTf1XER6BGktEJl54/dsc09110.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Nvidia trước sức ép giữ vững vị thế trong ngành trí tuệ nhân tạo",
+      "link": "https://www.vietnamplus.vn/nvidia-truoc-suc-ep-giu-vung-vi-the-trong-nganh-tri-tue-nhan-tao-post1157932.vnp",
+      "source": "VietnamPlus Kinh tế",
+      "lang": "vi",
+      "published": "2027-01-02T05:58+07:00",
+      "excerpt": "Hoạt động đầu tư và hỗ trợ tài chính của Nvidia cho các doanh nghiệp trong hệ sinh thái trí tuệ nhân tạo tạo mối liên hệ chặt chẽ giữa nguồn vốn và nhu cầu mua chip. Cổ phiếu Nvidia mất 28% trong năm 2026, vốn hóa thị…",
+      "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFUDRKQr_Jd2zdpAjoj54JCYXZvnyuobrIt98DVKLSzvK/ttxvn_tru-so-nvidia.jpg.avif",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Tin tức sáng 2-1: TP.HCM phấn đấu vào top 5 địa phương dẫn đầu về cải cách hành chính năm 2027",
+      "link": "https://tuoitre.vn/tin-tuc-sang-2-1-tphcm-phan-dau-vao-top-5-dia-phuong-dan-dau-ve-cai-cach-hanh-chinh-nam-2027-100270101220341065.htm",
+      "source": "Tuổi Trẻ Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-02T04:37+07:00",
+      "excerpt": "Một số tin tức đáng chú ý: Cấp nước Chợ Lớn bị truy thu thuế và chậm nộp; Công ty dệt may 69 năm tuổi chính thức đổi tên thành doanh nghiệp bất động sản; 103 quỹ cổ phiếu có hiệu suất âm, dòng tiền bị rút ròng tháng thứ…",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/tphcm-ruc-ro-chao-don-nam-moi-2027-anh-huu-duy-17987393498371376646647-116-164-718-1127-crop-17988156745361778435736.jpg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Elon Musk có thêm gần 227 tỷ USD năm 2026",
+      "link": "https://vnexpress.net/elon-musk-co-them-gan-227-ty-usd-nam-2026-5162694.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-02T00:12+07:00",
+      "excerpt": "Hết năm 2026, tỷ phú Elon Musk sở hữu 953,2 tỷ USD, tăng gần 227 tỷ USD so với đầu năm và vượt quy mô GDP dự báo của một số quốc gia.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/2026t162337z-rc26znau7izn-rtrm-6582-5119-1798811117.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wwPk8KwRtFKvN6OevniSqg",
+      "used": false
+    },
+    {
+      "category": "Tài chính",
+      "title": "Năm mới, bạn hợp với kênh đầu tư nào?",
+      "link": "https://vnexpress.net/nam-moi-ban-hop-voi-kenh-dau-tu-nao-5161529.html",
+      "source": "VnExpress Kinh doanh",
+      "lang": "vi",
+      "published": "2027-01-02T00:05+07:00",
+      "excerpt": "7 câu hỏi về thời gian, tài chính và phản ứng trước thua lỗ giúp bạn xác định nên tìm hiểu kênh đầu tư nào phù hợp cho năm mới.",
+      "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/wm1-wm1-00567b5df0c0dcc54aa89e29d2-2581-9434-1798536868.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=k-7bplOH5527r174rJx8ww",
       "used": false
     },
     {
@@ -356,131 +413,98 @@
       "used": false
     },
     {
-      "category": "Tài chính",
-      "title": "Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm",
-      "link": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T23:01+07:00",
-      "excerpt": "Lãi suất tiết kiệm trực tuyến bất ngờ vượt 9%/năm ngay ngày đầu năm 2027 tại một số ngân hàng nhờ các chương trình ưu đãi. Trong đó, mức cao nhất lên tới 9,5%/năm đối với tiền gửi kỳ hạn 12-13 tháng.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/tien-gui-edit-17988196602151643650934-10-0-1210-1920-crop-1798819693704154521606.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Giá dầu thế giới tăng mạnh phiên cuối năm, kịch bản nào cho 2027?",
-      "link": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-tang-manh-phien-cuoi-nam-kich-ban-nao-cho-2027-20270101173150381.htm",
-      "source": "Dân trí Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T22:52+07:00",
-      "excerpt": "(Dân trí) - Dù kho dầu Mỹ tăng thêm 5 triệu thùng, giá dầu thế giới vẫn bật tăng hơn 7% trong phiên cuối năm 2026, mức tăng năm mạnh nhất kể từ năm 2021 vì nỗi lo nghẽn nguồn cung.",
-      "image": "https://cdnphoto.dantri.com.vn/8KY0Ud9hnh5DamYUHT-_405HnlA=/2026/12/23/crude-oil-per-barrel-price-cropped-1798010181239.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "RCEP: Động lực thương mại khu vực giữa sóng gió kinh tế toàn cầu",
-      "link": "https://www.vietnamplus.vn/rcep-dong-luc-thuong-mai-khu-vuc-giua-song-gio-kinh-te-toan-cau-post1157939.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2027-01-01T22:30+07:00",
-      "excerpt": "Sau 5 năm có hiệu lực, RCEP tiếp tục khẳng định vai trò thúc đẩy thương mại tự do, tăng cường liên kết chuỗi cung ứng và củng cố khả năng chống chịu kinh tế khu vực châu Á-Thái Bình Dương. RCEP trở thành trụ cột cho…",
-      "image": "https://media.vietnamplus.vn/images/XYcVGR54G-FLXrshPLIAl2gs8G8rFDHhYNhuemTxNKsNho-FEfr-bq1WAAhX_Xd2DNTGqzMD0jGwJgE0yOIv8x0XUFjZpZ1OIRAN20HFTEU/ttxvn-kinh-te-singapore-tang-truong-0505.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Ấn Độ miễn thuế lợi nhuận bất thường đối với dầu diesel xuất khẩu",
-      "link": "https://www.vietnamplus.vn/an-do-mien-thue-loi-nhuan-bat-thuong-doi-voi-dau-diesel-xuat-khau-post1157935.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2027-01-01T22:15+07:00",
-      "excerpt": "Ấn Độ rà soát thuế xuất khẩu nhiên liệu định kỳ hai tuần một lần và điều chỉnh mức thuế phù hợp với biến động giá dầu thô và các sản phẩm dầu mỏ trên thị trường thế giới. Ấn Độ đẩy mạnh khai thác dầu khí sau cú sốc năng…",
-      "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc7_pHSyL4xuY7SIQ9A-9ciJVh0I74noBPgdF7FDoC_IFzIue1lYYt9YwvfM2R8XSxs21f-uQGuqGjlbopAI1anM/ttxvn-trung-quoc-xang-dau-diesel-1309.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Thu ngân sách vượt 1 triệu tỉ đồng, TP.HCM có thêm dư địa để phát triển",
-      "link": "https://tuoitre.vn/thu-ngan-sach-vuot-1-trieu-ti-dong-tphcm-co-them-du-dia-de-phat-trien-10027010119433013.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T21:49+07:00",
-      "excerpt": "Tổng thu ngân sách nhà nước trên địa bàn TP.HCM năm 2026 đã cán mốc kỷ lục: 1.001.158 tỉ đồng. Trong đó có đến 31 doanh nghiệp nộp thuế trên 3.000 tỉ đồng, trong khi năm 2025 chỉ có 16 doanh nghiệp đạt mức này.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/h2-1788837253490133459838-1798805684285148983016-0-31-411-689-crop-1798805693542787024801.jpg",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Những rủi ro có thể làm đảo chiều thị trường tài chính",
-      "link": "https://www.vietnamplus.vn/nhung-rui-ro-co-the-lam-dao-chieu-thi-truong-tai-chinh-post1157929.vnp",
-      "source": "VietnamPlus Kinh tế",
-      "lang": "vi",
-      "published": "2027-01-01T21:40+07:00",
-      "excerpt": "Năm 2027 có thể xuất hiện những cú sốc khó lường, từ sự cố liên quan đến trí tuệ nhân tạo, khủng hoảng nợ công Mỹ đến nguy cơ suy giảm tính độc lập của Cục Dự trữ liên bang Mỹ. Kinh tế 2026, dự báo 2027: AI sẽ tiếp tục…",
-      "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eds2dwTJwk_W8TjLB08x5ennUDYgIndYA0sMZeQI7CkrgNqui4CPA1RLktgRknMXGtl6Qm1Kjmp223-Xx0pcOJzNxiASa7nHZV894_qdzc0RDTUSBViqumwbLbVNK4NZPg/ttxvn_imf-du-bao-kinh-te-my-tang-truong-26-trong-nam-2026-8608155-resize.jpg.avif",
-      "used": false
-    },
-    {
-      "category": "Tài chính",
-      "title": "Đã đến lúc doanh nghiệp công nghệ Việt bứt phá ra toàn cầu",
-      "link": "https://tuoitre.vn/da-den-luc-doanh-nghiep-cong-nghe-viet-but-pha-ra-toan-cau-100270101161129739.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "lang": "vi",
-      "published": "2027-01-01T21:13+07:00",
-      "excerpt": "Chưa bao giờ cơ hội để doanh nghiệp công nghệ Việt Nam vươn ra toàn cầu lại rộng mở và cấp bách như lúc này.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/doanh-nghiep-cong-nghe-dthien-17987941983202069629408-0-0-1600-2560-crop-1798794358222915579714.jpg",
-      "used": false
-    },
-    {
       "category": "Trending",
-      "title": "Tổng thống Trump khẳng định chưa có kế hoạch tấn công Iran",
-      "link": "https://tuoitre.vn/tong-thong-trump-khang-dinh-chua-co-ke-hoach-tan-cong-iran-100270101221531981.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2027-01-01T22:31+07:00",
-      "excerpt": "Tổng thống Trump cho biết Mỹ chưa có kế hoạch tấn công Iran, song ông chỉ trích Tehran đang \"hành xử không đúng mực\".",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/image-3-17928967959831406531889-0-0-381-609-crop-17988144718781256535211.png",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "Tokyo Godfathers là kiệt tác anime đáng xem mỗi dịp năm mới",
-      "link": "https://tuoitre.vn/tokyo-godfathers-la-kiet-tac-anime-dang-xem-moi-dip-nam-moi-100270101172322417.htm",
-      "source": "Tuổi Trẻ Tin mới nhất",
-      "lang": "vi",
-      "published": "2027-01-01T22:05+07:00",
-      "excerpt": "Ra mắt hơn hai thập kỷ trước, Tokyo Godfathers của đạo diễn Satoshi Kon vẫn được xem là một trong những tác phẩm anime đáng xem nhất dịp Giáng sinh và năm mới.",
-      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/images-17987981481191169588593-0-12-407-663-crop-17987988736745770908.jpg",
-      "used": false
-    },
-    {
-      "category": "Trending",
-      "title": "7 kiểu trang phục có thể lỗi mốt năm 2027",
-      "link": "https://vnexpress.net/7-kieu-trang-phuc-co-the-loi-mot-nam-2027-5161901.html",
+      "title": "Đào Tử A1J, rapper Gen Z đa năng",
+      "link": "https://vnexpress.net/dao-tu-a1j-rapper-gen-z-da-nang-5154122.html",
       "source": "VnExpress Giải trí",
       "lang": "vi",
-      "published": "2027-01-01T20:00+07:00",
-      "excerpt": "Blazer quá khổ dễ dìm dáng trở nên lỗi thời, nhường chỗ cho kiểu áo chiết eo, hướng tới vẻ gọn gàng và thanh lịch.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/kieu-mot-loi-thoi-2027-1798624949.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NVvlEUoUOfW1DjlXw0t7AQ",
+      "published": "2027-01-02T06:00+07:00",
+      "excerpt": "Rapper gốc Việt Đào Tử A1J, 27 tuổi, viết nhạc bằng nhiều thứ tiếng để kể câu chuyện về cô gái trẻ lớn lên giữa hai nền văn hóa.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/dao-tu-a1j6332-1798814488-1332-1798814697.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dYWziyrOCfhn-yEXpOp99w",
       "used": false
     },
     {
       "category": "Trending",
-      "title": "Hàng chục chó nghiệp vụ trình diễn tại festival 'Sao nhập ngũ'",
-      "link": "https://vnexpress.net/hang-chuc-cho-nghiep-vu-trinh-dien-tai-festival-sao-nhap-ngu-5162660.html",
+      "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
+      "link": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2027-01-02T04:46+07:00",
+      "excerpt": "Sau hơn 3 tháng dưỡng thương, tiền đạo Nguyễn Xuân Son có cơ hội ra mắt CLB Công An Nhân Dân khi đội bóng này gặp Sông Lam Nghệ An trên sân Vinh lúc 18h ngày 2-1-2027.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/xuan-son-5-edit-17874629954021169409102-17911891916621522377015-86-82-486-723-crop-1798732026690996342821.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Lịch trực tiếp bóng đá châu Âu ngày 2-1: Man United đấu Brighton, Arsenal và Barca ra sân",
+      "link": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-2-1-man-united-dau-brighton-arsenal-va-barca-ra-san-100270101212153734.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2027-01-02T04:44+07:00",
+      "excerpt": "Man United đấu Brighton, các trận đấu có sự hiện diện của Arsenal và Barca sẽ là tâm điểm của loạt trận bóng đá châu Âu đêm 2-1 rạng sáng 3-1.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/man-united-sunderland-bruno-fernandes-2-1798666255585787100432-18-0-595-924-crop-17988132289141439882858.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Gian lận thi cử: Cá nhân có thể bị phạt đến 50 triệu đồng, tổ chức bị phạt đến 100 triệu đồng",
+      "link": "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm",
+      "source": "Tuổi Trẻ Tin mới nhất",
+      "lang": "vi",
+      "published": "2027-01-02T04:44+07:00",
+      "excerpt": "Nghị định 466 quy định phạt đến 50 triệu đồng với cá nhân sửa bài thi, đánh tráo bài thi, số phách hoặc điểm thi; tổ chức vi phạm cùng hành vi bị phạt đến 100 triệu đồng.",
+      "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/178706132074219419126194383734941910541791840378051fba7cf132a3b966466f9dee202871e-17988165004651448295601-67-0-1667-2560-crop-1798816521693770809905.jpg",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Nét xuân sắc một thời của nghệ sĩ Bạch Tuyết",
+      "link": "https://vnexpress.net/net-xuan-sac-mot-thoi-cua-nghe-si-bach-tuyet-5162558.html",
       "source": "VnExpress Giải trí",
       "lang": "vi",
-      "published": "2027-01-01T17:15+07:00",
-      "excerpt": "Màn trình diễn quân khuyển thuộc Trường Trung cấp 24 Biên phòng thu hút đông đảo khách tham quan tại festival \"Sao nhập ngũ\", chiều 1/1.",
-      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/d-t09881-1798794957-8422-1798795570.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=N5is-oec6BxmCWQKIG52OA",
+      "published": "2027-01-02T00:00+07:00",
+      "excerpt": "Thời trẻ, bên cạnh tài năng, nghệ sĩ Bạch Tuyết còn ghi dấu trên sân khấu và màn ảnh nhờ vẻ đẹp nền nã cùng đôi mắt giàu biểu cảm.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/280b219dca6-b5bee5c437087dc-1798789014.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=RZxgms0jfRi2pqlFYlXG5w",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Nhà văn Hữu Mai: Một đời cần mẫn viết",
+      "link": "https://vnexpress.net/nha-van-huu-mai-mot-doi-can-man-viet-5162050.html",
+      "source": "VnExpress Giải trí",
+      "lang": "vi",
+      "published": "2027-01-02T00:00+07:00",
+      "excerpt": "Hữu Mai, tác giả \"Cao điểm cuối cùng\", \"Vùng trời\", \"Ông cố vấn\", trầm lặng giữa đời, khắt khe với chữ, thức trắng nhiều đêm viết lại bản thảo bị mối ăn.",
+      "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/dai-tuong-vo-nguyen-giap-va-nh-7780-7982-1798651223.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=g57ZG-7lsg8VkTtPvvCQGw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Nhiều điểm miễn phí vé ở Hà Nội đông nghịt khách ngày đầu năm",
+      "link": "https://vnexpress.net/nhieu-diem-mien-phi-ve-o-ha-noi-dong-nghit-khach-ngay-dau-nam-5162611.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2027-01-01T16:38+07:00",
+      "excerpt": "Khách xếp hàng khoảng 300 m chờ vào Nhà tù Hỏa Lò, nối nhau qua cầu Thê Húc khi Hà Nội miễn phí vé 17 điểm tham quan ngày 1/1.",
+      "image": "https://vcdn1-dulich.vnecdn.net/2027/01/01/cauthehuc-1798797341.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QAPEIxAy8HNNaxOLYPmqrw",
+      "used": false
+    },
+    {
+      "category": "Trending",
+      "title": "Hơn 1,3 tấn giấy được thả xuống Quảng trường Thời đại đón năm mới",
+      "link": "https://vnexpress.net/hon-1-3-tan-giay-duoc-tha-xuong-quang-truong-thoi-dai-don-nam-moi-5162641.html",
+      "source": "VnExpress Tin nổi bật",
+      "lang": "vi",
+      "published": "2027-01-01T16:12+07:00",
+      "excerpt": "Đúng thời khắc giao thừa, 100 tình nguyện viên đồng loạt tung giấy màu xuống đám đông, mang theo hàng chục nghìn điều ước từ khắp thế giới.",
+      "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/Sequence02ezgifcomoptimize-179-4091-4672-1798787949.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=WnWVhmzvG7wvqx-p9cIMZA&t=image",
       "used": false
     },
     {
       "category": "Trending",
       "title": "Huỳnh Hiểu Minh hát 'Bến Thượng Hải' đón 2027",
       "link": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html",
-      "source": "VnExpress Giải trí",
+      "source": "VnExpress Tin nổi bật",
       "lang": "vi",
       "published": "2027-01-01T15:42+07:00",
       "excerpt": "Tài tử Trung Quốc Huỳnh Hiểu Minh làm mới \"Bến Thượng Hải\", ca khúc chủ đề phim do anh đóng chính, trong đêm nhạc tạm biệt 2026.",
@@ -488,11 +512,5 @@
       "used": false
     }
   ],
-  "errors": [
-    {
-      "source": "VnExpress Tin nổi bật",
-      "url": "https://vnexpress.net/rss/tin-noi-bat.rss",
-      "error": "HTTPSConnectionPool(host='vnexpress.net', port=443): Read timed out. (read timeout=20)"
-    }
-  ]
+  "errors": []
 }
