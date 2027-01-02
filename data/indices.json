@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 13:37:58",
+  "updated_at": "2027-01-02 21:37:40",
   "items": [
     {
       "id": "gold_sjc",
@@ -15,7 +15,7 @@
         "prev_value": 133.1
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58"
+      "updated_at": "2027-01-02 21:37:40"
     },
     {
       "id": "gold_xau",
@@ -26,7 +26,7 @@
       "is_up": false,
       "category": "Vàng & Kim loại",
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58"
+      "updated_at": "2027-01-02 21:37:40"
     },
     {
       "id": "oil_brent",
@@ -37,7 +37,7 @@
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58"
+      "updated_at": "2027-01-02 21:37:40"
     },
     {
       "id": "oil_wti",
@@ -48,7 +48,7 @@
       "is_up": true,
       "category": "Năng lượng",
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58"
+      "updated_at": "2027-01-02 21:37:40"
     },
     {
       "id": "xang_ron95",
@@ -65,7 +65,7 @@
       "change": "0",
       "is_up": true,
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58",
+      "updated_at": "2027-01-02 21:37:40",
       "flat": true
     },
     {
@@ -82,12 +82,12 @@
       "id": "btc_usd",
       "name": "Bitcoin",
       "symbol": "BTC/USD",
-      "price": "$46.935",
-      "change": "-4,74%",
+      "price": "$46.756",
+      "change": "-4,94%",
       "is_up": false,
       "category": "Tiền số",
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58"
+      "updated_at": "2027-01-02 21:37:40"
     },
     {
       "id": "usd_vnd",
@@ -103,7 +103,7 @@
         "prev_value": 26200.0
       },
       "source": "webgia.com",
-      "updated_at": "2027-01-02 13:37:58",
+      "updated_at": "2027-01-02 21:37:40",
       "flat": true
     }
   ]
